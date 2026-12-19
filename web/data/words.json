@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "direction",
+    "order": 1,
+    "word": "direction",
+    "pos": "isim",
+    "meaning": "yön; yönetim",
+    "sentences": [
+      {
+        "en": "Which ___ is the station?",
+        "answer": "direction",
+        "tr": "İstasyon hangi yönde?"
+      },
+      {
+        "en": "The wind changed ___ during the match.",
+        "answer": "direction",
+        "tr": "Maç sırasında rüzgârın yönü değişti."
+      },
+      {
+        "en": "We drove in the wrong ___ and got lost.",
+        "answer": "direction",
+        "tr": "Yanlış yöne gittik ve kaybolduk."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "in the direction of",
+        "en": "Walk in the direction of the sea.",
+        "tr": "Deniz yönünde yürü."
+      },
+      {
+        "pattern": "give directions",
+        "en": "Can you give me directions to the station?",
+        "tr": "Bana istasyona yol tarifi verebilir misin?"
+      },
+      {
+        "pattern": "direction (film)",
+        "en": "The film's direction was excellent.",
+        "tr": "Filmin yönetmenliği mükemmeldi."
+      }
+    ],
+    "verb": {
+      "v1": "direct",
+      "v2": "directed",
+      "v3": "directed",
+      "meaning": "yönlendirmek, yönetmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "director",
+        "tr": "yönetmen, müdür"
+      },
+      {
+        "word": "direct",
+        "tr": "doğrudan (sıfat)"
+      }
+    ]
+  },
+  {
+    "id": "sanitation",
+    "order": 2,
+    "word": "sanitation",
+    "pos": "isim",
+    "meaning": "temizlik, kanalizasyon altyapısı",
+    "sentences": [
+      {
+        "en": "Good ___ prevents disease.",
+        "answer": "sanitation",
+        "tr": "İyi bir hijyen altyapısı hastalıkları önler."
+      },
+      {
+        "en": "Many villages still have no clean water or ___.",
+        "answer": "sanitation",
+        "tr": "Birçok köyde hâlâ temiz su ya da kanalizasyon altyapısı yok."
+      },
+      {
+        "en": "The city is spending money on better ___.",
+        "answer": "sanitation",
+        "tr": "Şehir daha iyi hijyen altyapısına para harcıyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "poor sanitation",
+        "en": "Poor sanitation causes many diseases.",
+        "tr": "Kötü hijyen koşulları birçok hastalığa yol açar."
+      },
+      {
+        "pattern": "water and sanitation",
+        "en": "Every village needs water and sanitation.",
+        "tr": "Her köyün suya ve kanalizasyona ihtiyacı var."
+      }
+    ],
+    "verb": {
+      "v1": "sanitize",
+      "v2": "sanitized",
+      "v3": "sanitized",
+      "meaning": "dezenfekte etmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "sanitary",
+        "tr": "sıhhi"
+      },
+      {
+        "word": "sanitizer",
+        "tr": "dezenfektan"
+      }
+    ]
+  },
+  {
+    "id": "agencies",
+    "order": 3,
+    "word": "agencies",
+    "pos": "isim (çoğul)",
+    "meaning": "ajanslar, kurumlar",
+    "sentences": [
+      {
+        "en": "Travel ___ sell holiday packages.",
+        "answer": "agencies",
+        "tr": "Seyahat acenteleri tatil paketleri satar."
+      },
+      {
+        "en": "Many government ___ work with schools.",
+        "answer": "agencies",
+        "tr": "Birçok devlet kurumu okullarla birlikte çalışıyor."
+      },
+      {
+        "en": "She compared prices at three travel ___.",
+        "answer": "agencies",
+        "tr": "Üç seyahat acentesinin fiyatlarını karşılaştırdı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "travel agency",
+        "en": "We booked the hotel through a travel agency.",
+        "tr": "Oteli bir seyahat acentesi üzerinden ayırttık."
+      },
+      {
+        "pattern": "government agency",
+        "en": "NASA is a government agency.",
+        "tr": "NASA bir devlet kurumudur."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "agency",
+        "tr": "tekil hali"
+      },
+      {
+        "word": "agent",
+        "tr": "temsilci, ajan"
+      }
+    ]
+  },
+  {
+    "id": "unremarkable",
+    "order": 4,
+    "word": "unremarkable",
+    "pos": "sıfat",
+    "meaning": "sıradan, dikkat çekmeyen",
+    "sentences": [
+      {
+        "en": "It was an ___ day. Nothing happened.",
+        "answer": "unremarkable",
+        "tr": "Sıradan bir gündü. Hiçbir şey olmadı."
+      },
+      {
+        "en": "The food was ___, but the service was great.",
+        "answer": "unremarkable",
+        "tr": "Yemek sıradandı ama servis harikaydı."
+      },
+      {
+        "en": "He is an ___ student who sits quietly in class.",
+        "answer": "unremarkable",
+        "tr": "O, sınıfta sessizce oturan sıradan bir öğrenci."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "an unremarkable + noun",
+        "en": "It was an unremarkable film.",
+        "tr": "Sıradan bir filmdi."
+      },
+      {
+        "pattern": "remarkable",
+        "en": "She made remarkable progress.",
+        "tr": "Dikkat çekici bir ilerleme kaydetti."
+      }
+    ],
+    "verb": {
+      "v1": "remark",
+      "v2": "remarked",
+      "v3": "remarked",
+      "meaning": "yorum yapmak, belirtmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "remarkable",
+        "tr": "dikkat çekici"
+      },
+      {
+        "word": "—",
+        "tr": "un- olumsuz yapar."
+      }
+    ]
+  },
+  {
+    "id": "employ",
+    "order": 5,
+    "word": "employ",
+    "pos": "fiil",
+    "meaning": "istihdam etmek; kullanmak",
+    "sentences": [
+      {
+        "en": "The factory ___ 500 people.",
+        "answer": "employs",
+        "tr": "Fabrika 500 kişi çalıştırıyor."
+      },
+      {
+        "en": "The shop ___ five students last summer.",
+        "answer": "employed",
+        "tr": "Dükkân geçen yaz beş öğrenci çalıştırdı."
+      },
+      {
+        "en": "They ___ many young people in the new game studio.",
+        "answer": "employ",
+        "tr": "Yeni oyun stüdyosunda birçok genç insan çalıştırıyorlar."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "employ workers",
+        "en": "The company employs 200 workers.",
+        "tr": "Şirket 200 işçi çalıştırıyor."
+      },
+      {
+        "pattern": "employ a method",
+        "en": "We employed a new method in class.",
+        "tr": "Derste yeni bir yöntem kullandık."
+      }
+    ],
+    "verb": {
+      "v1": "employ",
+      "v2": "employed",
+      "v3": "employed",
+      "meaning": "çalıştırmak, kullanmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "employee",
+        "tr": "çalışan"
+      },
+      {
+        "word": "employer",
+        "tr": "işveren"
+      },
+      {
+        "word": "employment",
+        "tr": "istihdam"
+      }
+    ]
+  },
+  {
+    "id": "profound",
+    "order": 6,
+    "word": "profound",
+    "pos": "sıfat",
+    "meaning": "derin, köklü",
+    "sentences": [
+      {
+        "en": "The internet had a ___ effect on society.",
+        "answer": "profound",
+        "tr": "İnternetin toplum üzerinde derin bir etkisi oldu."
+      },
+      {
+        "en": "Her words had a ___ meaning for me.",
+        "answer": "profound",
+        "tr": "Sözlerinin benim için derin bir anlamı vardı."
+      },
+      {
+        "en": "Moving to a new country is a ___ change.",
+        "answer": "profound",
+        "tr": "Yeni bir ülkeye taşınmak köklü bir değişimdir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "profound effect on",
+        "en": "Music had a profound effect on me.",
+        "tr": "Müziğin üzerimde derin bir etkisi oldu."
+      },
+      {
+        "pattern": "profound change",
+        "en": "AI is bringing profound changes.",
+        "tr": "Yapay zekâ köklü değişimler getiriyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "profoundly",
+        "tr": "derinden"
+      }
+    ]
+  },
+  {
+    "id": "tandem",
+    "order": 7,
+    "word": "tandem",
+    "pos": "isim",
+    "meaning": "birlikte, el ele",
+    "sentences": [
+      {
+        "en": "The two systems work in ___.",
+        "answer": "tandem",
+        "tr": "İki sistem birlikte çalışıyor."
+      },
+      {
+        "en": "The two friends worked in ___ on the project.",
+        "answer": "tandem",
+        "tr": "İki arkadaş proje üzerinde birlikte çalıştı."
+      },
+      {
+        "en": "The couple rode a ___ bicycle in the park.",
+        "answer": "tandem",
+        "tr": "Çift parkta iki kişilik bisiklete bindi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "in tandem with",
+        "en": "The app works in tandem with the website.",
+        "tr": "Uygulama web sitesiyle birlikte çalışıyor."
+      },
+      {
+        "pattern": "tandem bicycle",
+        "en": "We rode a tandem bicycle by the sea.",
+        "tr": "Deniz kenarında iki kişilik bisiklete bindik."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "—",
+        "tr": "Çoğunlukla \"in tandem\" kalıbıyla çıkar."
+      }
+    ]
+  },
+  {
+    "id": "revolutionize",
+    "order": 8,
+    "word": "revolutionize",
+    "pos": "fiil",
+    "meaning": "kökten değiştirmek, devrim yaratmak",
+    "sentences": [
+      {
+        "en": "AI will ___ the way we work.",
+        "answer": "revolutionize",
+        "tr": "Yapay zekâ çalışma şeklimizi kökten değiştirecek."
+      },
+      {
+        "en": "New apps may ___ how we learn languages.",
+        "answer": "revolutionize",
+        "tr": "Yeni uygulamalar dil öğrenme şeklimizi kökten değiştirebilir."
+      },
+      {
+        "en": "The printing press ___ how people shared ideas.",
+        "answer": "revolutionized",
+        "tr": "Matbaa insanların fikirleri paylaşma şeklini kökten değiştirdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "revolutionize an industry",
+        "en": "Smartphones revolutionized photography.",
+        "tr": "Akıllı telefonlar fotoğrafçılığı kökten değiştirdi."
+      },
+      {
+        "pattern": "revolutionize the way",
+        "en": "The internet revolutionized the way we learn.",
+        "tr": "İnternet öğrenme şeklimizi kökten değiştirdi."
+      }
+    ],
+    "verb": {
+      "v1": "revolutionize",
+      "v2": "revolutionized",
+      "v3": "revolutionized",
+      "meaning": "kökten değiştirmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "revolution",
+        "tr": "devrim"
+      },
+      {
+        "word": "revolutionary",
+        "tr": "devrimci"
+      }
+    ]
+  },
+  {
+    "id": "reality",
+    "order": 9,
+    "word": "reality",
+    "pos": "isim",
+    "meaning": "gerçeklik",
+    "sentences": [
+      {
+        "en": "Virtual ___ headsets are popular.",
+        "answer": "reality",
+        "tr": "Sanal gerçeklik gözlükleri popüler."
+      },
+      {
+        "en": "In ___, the test was easier than I thought.",
+        "answer": "reality",
+        "tr": "Aslında test sandığımdan daha kolaydı."
+      },
+      {
+        "en": "Her dream finally became a ___.",
+        "answer": "reality",
+        "tr": "Hayali sonunda gerçek oldu."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "in reality",
+        "en": "It looks easy, but in reality it's hard.",
+        "tr": "Kolay görünüyor ama aslında zor."
+      },
+      {
+        "pattern": "virtual reality",
+        "en": "I tried a virtual reality game.",
+        "tr": "Bir sanal gerçeklik oyunu denedim."
+      },
+      {
+        "pattern": "become a reality",
+        "en": "His dream became a reality.",
+        "tr": "Hayali gerçek oldu."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "real",
+        "tr": "gerçek"
+      },
+      {
+        "word": "realistic",
+        "tr": "gerçekçi"
+      }
+    ]
+  },
+  {
+    "id": "augmented",
+    "order": 10,
+    "word": "augmented",
+    "pos": "sıfat",
+    "meaning": "artırılmış",
+    "sentences": [
+      {
+        "en": "___ reality adds digital images to the real world.",
+        "answer": "Augmented",
+        "tr": "Artırılmış gerçeklik gerçek dünyaya dijital görüntüler ekler."
+      },
+      {
+        "en": "Some museums use ___ reality apps.",
+        "answer": "augmented",
+        "tr": "Bazı müzeler artırılmış gerçeklik uygulamaları kullanır."
+      },
+      {
+        "en": "He ___ his pocket money by walking dogs.",
+        "answer": "augmented",
+        "tr": "Köpek gezdirerek harçlığını artırdı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "augmented reality",
+        "en": "Some games use augmented reality.",
+        "tr": "Bazı oyunlar artırılmış gerçeklik kullanır."
+      },
+      {
+        "pattern": "augment (fiil)",
+        "en": "He works on weekends to augment his income.",
+        "tr": "Gelirini artırmak için hafta sonları çalışıyor."
+      }
+    ],
+    "verb": {
+      "v1": "augment",
+      "v2": "augmented",
+      "v3": "augmented",
+      "meaning": "artırmak",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "augmentation",
+        "tr": "artırma"
+      }
+    ]
+  },
+  {
+    "id": "adoption",
+    "order": 11,
+    "word": "adoption",
+    "pos": "isim",
+    "meaning": "benimsenme; evlat edinme",
+    "sentences": [
+      {
+        "en": "The ___ of new technology takes time.",
+        "answer": "adoption",
+        "tr": "Yeni teknolojinin benimsenmesi zaman alır."
+      },
+      {
+        "en": "The ___ of electric buses is growing in big cities.",
+        "answer": "adoption",
+        "tr": "Büyük şehirlerde elektrikli otobüslerin benimsenmesi artıyor."
+      },
+      {
+        "en": "Our class supports the ___ of stray dogs.",
+        "answer": "adoption",
+        "tr": "Sınıfımız sokak köpeklerinin sahiplenilmesini destekliyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "adoption of",
+        "en": "The adoption of AI is growing fast.",
+        "tr": "Yapay zekânın benimsenmesi hızla artıyor."
+      },
+      {
+        "pattern": "adoption (child)",
+        "en": "The adoption of a child takes a long time.",
+        "tr": "Bir çocuğu evlat edinmek uzun sürer."
+      }
+    ],
+    "verb": {
+      "v1": "adopt",
+      "v2": "adopted",
+      "v3": "adopted",
+      "meaning": "benimsemek, evlat edinmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "adoptive",
+        "tr": "evlat edinen"
+      }
+    ]
+  },
+  {
+    "id": "retrieved",
+    "order": 12,
+    "word": "retrieve",
+    "pos": "fiil",
+    "meaning": "geri almak; (veri) çekmek",
+    "sentences": [
+      {
+        "en": "The robot ___ the box from the shelf.",
+        "answer": "retrieved",
+        "tr": "Robot kutuyu raftan alıp getirdi."
+      },
+      {
+        "en": "Can you ___ the file from the cloud?",
+        "answer": "retrieve",
+        "tr": "Dosyayı buluttan geri alabilir misin?"
+      },
+      {
+        "en": "The dog ___ the ball from the lake.",
+        "answer": "retrieved",
+        "tr": "Köpek topu gölden alıp getirdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "retrieve data",
+        "en": "The app retrieves data from the server.",
+        "tr": "Uygulama sunucudan veri çekiyor."
+      },
+      {
+        "pattern": "retrieve from",
+        "en": "He retrieved his phone from the car.",
+        "tr": "Telefonunu arabadan geri aldı."
+      }
+    ],
+    "verb": {
+      "v1": "retrieve",
+      "v2": "retrieved",
+      "v3": "retrieved",
+      "meaning": "geri almak, (veri) çekmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "retrieval",
+        "tr": "geri alma, erişim"
+      }
+    ]
+  },
+  {
+    "id": "interiors",
+    "order": 13,
+    "word": "interiors",
+    "pos": "isim (çoğul)",
+    "meaning": "iç mekânlar",
+    "sentences": [
+      {
+        "en": "The hotel has beautiful ___.",
+        "answer": "interiors",
+        "tr": "Otelin iç mekânları çok güzel."
+      },
+      {
+        "en": "The magazine shows modern ___ of small flats.",
+        "answer": "interiors",
+        "tr": "Dergi küçük dairelerin modern iç mekânlarını gösteriyor."
+      },
+      {
+        "en": "Which of these cars has the best ___?",
+        "answer": "interior",
+        "tr": "Bu arabalardan hangisinin iç mekânı en iyi?"
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "interior design",
+        "en": "She studies interior design.",
+        "tr": "İç mimarlık okuyor."
+      },
+      {
+        "pattern": "the interior of",
+        "en": "The interior of the car is black.",
+        "tr": "Arabanın içi siyah."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "interior",
+        "tr": "tekil hali"
+      },
+      {
+        "word": "exterior",
+        "tr": "dış"
+      }
+    ]
+  },
+  {
+    "id": "approach",
+    "order": 14,
+    "word": "approach",
+    "pos": "isim / fiil",
+    "meaning": "yaklaşım; yaklaşmak",
+    "sentences": [
+      {
+        "en": "We need a new ___ to learning maths.",
+        "answer": "approach",
+        "tr": "Matematik öğrenmeye yeni bir yaklaşım lazım."
+      },
+      {
+        "en": "The coach has a different ___ to training.",
+        "answer": "approach",
+        "tr": "Antrenörün antrenmana farklı bir yaklaşımı var."
+      },
+      {
+        "en": "A storm is ___ the coast.",
+        "answer": "approaching",
+        "tr": "Bir fırtına kıyıya yaklaşıyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "approach to + -ing",
+        "en": "I like her approach to teaching.",
+        "tr": "Onun öğretme yaklaşımını seviyorum."
+      },
+      {
+        "pattern": "approach (fiil)",
+        "en": "The train is approaching the station.",
+        "tr": "Tren istasyona yaklaşıyor."
+      }
+    ],
+    "verb": {
+      "v1": "approach",
+      "v2": "approached",
+      "v3": "approached",
+      "meaning": "yaklaşmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "a different approach",
+        "tr": "farklı bir yaklaşım"
+      }
+    ]
+  },
+  {
+    "id": "adapted",
+    "order": 15,
+    "word": "adapt",
+    "pos": "fiil",
+    "meaning": "uyum sağlamak; uyarlamak",
+    "sentences": [
+      {
+        "en": "The animals ___ to the cold climate.",
+        "answer": "adapted",
+        "tr": "Hayvanlar soğuk iklime uyum sağladı."
+      },
+      {
+        "en": "Kids ___ quickly to new places.",
+        "answer": "adapt",
+        "tr": "Çocuklar yeni yerlere çabuk uyum sağlar."
+      },
+      {
+        "en": "This game was ___ from a book.",
+        "answer": "adapted",
+        "tr": "Bu oyun bir kitaptan uyarlandı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "adapt to",
+        "en": "It took me a week to adapt to the new school.",
+        "tr": "Yeni okula uyum sağlamam bir hafta sürdü."
+      },
+      {
+        "pattern": "adapted from",
+        "en": "The film is adapted from a novel.",
+        "tr": "Film bir romandan uyarlanmış."
+      }
+    ],
+    "verb": {
+      "v1": "adapt",
+      "v2": "adapted",
+      "v3": "adapted",
+      "meaning": "uyum sağlamak, uyarlamak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "adaptation",
+        "tr": "uyarlama"
+      },
+      {
+        "word": "adaptable",
+        "tr": "uyum sağlayabilen"
+      }
+    ]
+  },
+  {
+    "id": "enthusiastically",
+    "order": 16,
+    "word": "enthusiastically",
+    "pos": "zarf",
+    "meaning": "coşkuyla, hevesle",
+    "sentences": [
+      {
+        "en": "The fans cheered ___.",
+        "answer": "enthusiastically",
+        "tr": "Taraftarlar coşkuyla tezahürat yaptı."
+      },
+      {
+        "en": "She answered the question ___.",
+        "answer": "enthusiastically",
+        "tr": "Soruyu hevesle yanıtladı."
+      },
+      {
+        "en": "The dog ran ___ to the door.",
+        "answer": "enthusiastically",
+        "tr": "Köpek kapıya coşkuyla koştu."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "clap enthusiastically",
+        "en": "The crowd clapped enthusiastically.",
+        "tr": "Kalabalık coşkuyla alkışladı."
+      },
+      {
+        "pattern": "enthusiastic about",
+        "en": "He is enthusiastic about coding.",
+        "tr": "Kodlama konusunda çok hevesli."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "enthusiasm",
+        "tr": "coşku"
+      },
+      {
+        "word": "enthusiastic",
+        "tr": "hevesli (sıfat)"
+      }
+    ]
+  },
+  {
+    "id": "realize",
+    "order": 17,
+    "word": "realize",
+    "pos": "fiil",
+    "meaning": "farkına varmak; gerçekleştirmek",
+    "sentences": [
+      {
+        "en": "I didn't ___ it was so late.",
+        "answer": "realize",
+        "tr": "Bu kadar geç olduğunu fark etmedim."
+      },
+      {
+        "en": "Do you ___ how late it is?",
+        "answer": "realize",
+        "tr": "Ne kadar geç olduğunu fark ediyor musun?"
+      },
+      {
+        "en": "She ___ her mistake after the exam.",
+        "answer": "realized",
+        "tr": "Hatasını sınavdan sonra fark etti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "realize that",
+        "en": "I realized that I had forgotten my keys.",
+        "tr": "Anahtarlarımı unuttuğumu fark ettim."
+      },
+      {
+        "pattern": "realize a dream",
+        "en": "She realized her dream of becoming a doctor.",
+        "tr": "Doktor olma hayalini gerçekleştirdi."
+      }
+    ],
+    "verb": {
+      "v1": "realize",
+      "v2": "realized",
+      "v3": "realized",
+      "meaning": "fark etmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "realization",
+        "tr": "farkındalık"
+      },
+      {
+        "word": "real",
+        "tr": "gerçek"
+      },
+      {
+        "word": "—",
+        "tr": "İngiliz yazımında -ise ile yazılır."
+      }
+    ]
+  },
+  {
+    "id": "address",
+    "order": 18,
+    "word": "address",
+    "pos": "fiil / isim",
+    "meaning": "ele almak; adres",
+    "sentences": [
+      {
+        "en": "We need to ___ this problem now.",
+        "answer": "address",
+        "tr": "Bu sorunu hemen ele almamız gerekiyor."
+      },
+      {
+        "en": "The teacher will ___ the class after the break.",
+        "answer": "address",
+        "tr": "Öğretmen teneffüsten sonra sınıfa hitap edecek."
+      },
+      {
+        "en": "Please write your ___ on the form.",
+        "answer": "address",
+        "tr": "Lütfen adresini forma yaz."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "address a problem",
+        "en": "The school must address this problem.",
+        "tr": "Okul bu sorunu ele almalı."
+      },
+      {
+        "pattern": "address (isim)",
+        "en": "What's your home address?",
+        "tr": "Ev adresin ne?"
+      },
+      {
+        "pattern": "address sb",
+        "en": "The teacher addressed the class.",
+        "tr": "Öğretmen sınıfa hitap etti."
+      }
+    ],
+    "verb": {
+      "v1": "address",
+      "v2": "addressed",
+      "v3": "addressed",
+      "meaning": "ele almak, hitap etmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "—",
+        "tr": "B2'de çoğunlukla \"ele almak\" anlamında çıkar."
+      }
+    ]
+  },
+  {
+    "id": "warehouse",
+    "order": 19,
+    "word": "warehouse",
+    "pos": "isim",
+    "meaning": "depo, ambar",
+    "sentences": [
+      {
+        "en": "The boxes are stored in a big ___.",
+        "answer": "warehouse",
+        "tr": "Kutular büyük bir depoda saklanıyor."
+      },
+      {
+        "en": "Dad works in a ___ near the port.",
+        "answer": "warehouse",
+        "tr": "Babam limanın yakınındaki bir depoda çalışıyor."
+      },
+      {
+        "en": "The online shop has three ___ in Turkey.",
+        "answer": "warehouses",
+        "tr": "Online mağazanın Türkiye'de üç deposu var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "in a warehouse",
+        "en": "The products are kept in a warehouse.",
+        "tr": "Ürünler bir depoda tutuluyor."
+      },
+      {
+        "pattern": "warehouse worker",
+        "en": "He got a job as a warehouse worker.",
+        "tr": "Depo işçisi olarak iş buldu."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "warehouses",
+        "tr": "çoğul hali"
+      }
+    ]
+  },
+  {
+    "id": "increasingly",
+    "order": 20,
+    "word": "increasingly",
+    "pos": "zarf",
+    "meaning": "giderek artan şekilde",
+    "sentences": [
+      {
+        "en": "Life is becoming ___ digital.",
+        "answer": "increasingly",
+        "tr": "Hayat giderek daha dijital hale geliyor."
+      },
+      {
+        "en": "It is ___ difficult to find a parking space.",
+        "answer": "increasingly",
+        "tr": "Park yeri bulmak giderek zorlaşıyor."
+      },
+      {
+        "en": "Teens are ___ worried about the climate.",
+        "answer": "increasingly",
+        "tr": "Gençler iklim konusunda giderek daha çok endişeleniyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "increasingly popular",
+        "en": "Electric cars are increasingly popular.",
+        "tr": "Elektrikli arabalar giderek daha popüler."
+      },
+      {
+        "pattern": "become increasingly + adj.",
+        "en": "The city is becoming increasingly crowded.",
+        "tr": "Şehir giderek kalabalıklaşıyor."
+      }
+    ],
+    "verb": {
+      "v1": "increase",
+      "v2": "increased",
+      "v3": "increased",
+      "meaning": "artmak, artırmak",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "increasing",
+        "tr": "artan"
+      },
+      {
+        "word": "increase (isim)",
+        "tr": "artış"
+      }
+    ]
+  },
+  {
+    "id": "autonomous",
+    "order": 21,
+    "word": "autonomous",
+    "pos": "sıfat",
+    "meaning": "otonom, kendi kendine işleyen",
+    "sentences": [
+      {
+        "en": "___ cars can drive without a driver.",
+        "answer": "Autonomous",
+        "tr": "Otonom arabalar sürücü olmadan gidebilir."
+      },
+      {
+        "en": "The robot is ___, so nobody controls it.",
+        "answer": "autonomous",
+        "tr": "Robot otonom, yani onu kimse kontrol etmiyor."
+      },
+      {
+        "en": "Many companies are testing ___ delivery drones.",
+        "answer": "autonomous",
+        "tr": "Birçok şirket otonom kargo dronlarını test ediyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "autonomous vehicle",
+        "en": "Autonomous vehicles use many cameras.",
+        "tr": "Otonom araçlar birçok kamera kullanır."
+      },
+      {
+        "pattern": "autonomous region",
+        "en": "The island is an autonomous region.",
+        "tr": "Ada özerk bir bölgedir."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "autonomy",
+        "tr": "özerklik"
+      },
+      {
+        "word": "autonomously",
+        "tr": "kendi başına"
+      }
+    ]
+  },
+  {
+    "id": "alongside",
+    "order": 22,
+    "word": "alongside",
+    "pos": "edat",
+    "meaning": "yanında, birlikte",
+    "sentences": [
+      {
+        "en": "Robots work ___ humans in factories.",
+        "answer": "alongside",
+        "tr": "Fabrikalarda robotlar insanların yanında çalışıyor."
+      },
+      {
+        "en": "I walked ___ my best friend to school.",
+        "answer": "alongside",
+        "tr": "Okula en yakın arkadaşımla yan yana yürüdüm."
+      },
+      {
+        "en": "She plays football ___ her brother.",
+        "answer": "alongside",
+        "tr": "O, erkek kardeşiyle birlikte futbol oynuyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "work alongside",
+        "en": "I work alongside my classmates on projects.",
+        "tr": "Projelerde sınıf arkadaşlarımla birlikte çalışıyorum."
+      },
+      {
+        "pattern": "alongside",
+        "en": "I study English alongside coding.",
+        "tr": "Kodlamanın yanı sıra İngilizce çalışıyorum."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "along",
+        "tr": "boyunca"
+      },
+      {
+        "word": "side",
+        "tr": "yan"
+      }
+    ]
+  },
+  {
+    "id": "manufacturing",
+    "order": 23,
+    "word": "manufacturing",
+    "pos": "isim",
+    "meaning": "üretim, imalat",
+    "sentences": [
+      {
+        "en": "He works in car ___.",
+        "answer": "manufacturing",
+        "tr": "Araba üretiminde çalışıyor."
+      },
+      {
+        "en": "Many factories moved their ___ to other countries.",
+        "answer": "manufacturing",
+        "tr": "Birçok fabrika üretimini başka ülkelere taşıdı."
+      },
+      {
+        "en": "The ___ of phones needs rare metals.",
+        "answer": "manufacturing",
+        "tr": "Telefon üretimi nadir metaller gerektirir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "manufacturing industry",
+        "en": "Turkey has a big manufacturing industry.",
+        "tr": "Türkiye'nin büyük bir imalat sanayisi var."
+      },
+      {
+        "pattern": "manufacturing process",
+        "en": "The manufacturing process takes two weeks.",
+        "tr": "Üretim süreci iki hafta sürüyor."
+      }
+    ],
+    "verb": {
+      "v1": "manufacture",
+      "v2": "manufactured",
+      "v3": "manufactured",
+      "meaning": "üretmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "manufacturer",
+        "tr": "üretici firma"
+      }
+    ]
+  },
+  {
+    "id": "indispensable",
+    "order": 24,
+    "word": "indispensable",
+    "pos": "sıfat",
+    "meaning": "vazgeçilmez, olmazsa olmaz",
+    "sentences": [
+      {
+        "en": "Water is ___ for life.",
+        "answer": "indispensable",
+        "tr": "Su hayat için vazgeçilmezdir."
+      },
+      {
+        "en": "A phone has become ___ for many teenagers.",
+        "answer": "indispensable",
+        "tr": "Telefon birçok genç için vazgeçilmez hale geldi."
+      },
+      {
+        "en": "Our goalkeeper is ___ to the team.",
+        "answer": "indispensable",
+        "tr": "Kalecimiz takım için vazgeçilmez."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "indispensable for",
+        "en": "A laptop is indispensable for programmers.",
+        "tr": "Laptop programcılar için vazgeçilmezdir."
+      },
+      {
+        "pattern": "indispensable to",
+        "en": "She is indispensable to the team.",
+        "tr": "O, takım için vazgeçilmez."
+      }
+    ],
+    "verb": {
+      "v1": "dispense",
+      "v2": "dispensed",
+      "v3": "dispensed",
+      "meaning": "dağıtmak; dispense with: -sız idare etmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "dispensable",
+        "tr": "vazgeçilebilir"
+      }
+    ]
+  },
+  {
+    "id": "bring",
+    "order": 25,
+    "word": "bring",
+    "pos": "fiil",
+    "meaning": "getirmek",
+    "sentences": [
+      {
+        "en": "Can you ___ your laptop tomorrow?",
+        "answer": "bring",
+        "tr": "Yarın laptopunu getirebilir misin?"
+      },
+      {
+        "en": "She always ___ snacks to class.",
+        "answer": "brings",
+        "tr": "Derse hep atıştırmalık getirir."
+      },
+      {
+        "en": "He ___ his brother to the party.",
+        "answer": "brought",
+        "tr": "Kardeşini partiye getirdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "bring sth to sb",
+        "en": "Bring the book to me.",
+        "tr": "Kitabı bana getir."
+      },
+      {
+        "pattern": "bring back",
+        "en": "Please bring back my charger tomorrow.",
+        "tr": "Lütfen şarj aletimi yarın geri getir."
+      },
+      {
+        "pattern": "bring up",
+        "en": "Don't bring up that topic again.",
+        "tr": "O konuyu tekrar açma."
+      }
+    ],
+    "verb": {
+      "v1": "bring",
+      "v2": "brought",
+      "v3": "brought",
+      "meaning": "getirmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "—",
+        "tr": "Düzensiz fiil: brought'u ezberle."
+      }
+    ]
+  },
+  {
+    "id": "pedals",
+    "order": 26,
+    "word": "pedals",
+    "pos": "isim (çoğul)",
+    "meaning": "pedallar",
+    "sentences": [
+      {
+        "en": "Push the ___ to ride the bike.",
+        "answer": "pedals",
+        "tr": "Bisiklete binmek için pedallara bas."
+      },
+      {
+        "en": "My bike has two red ___.",
+        "answer": "pedals",
+        "tr": "Bisikletimin iki kırmızı pedalı var."
+      },
+      {
+        "en": "My foot slipped off the ___.",
+        "answer": "pedal",
+        "tr": "Ayağım pedaldan kaydı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "push the pedals",
+        "en": "Push the pedals harder to go up the hill.",
+        "tr": "Yokuşu çıkmak için pedallara daha sert bas."
+      },
+      {
+        "pattern": "pedal (fiil)",
+        "en": "She pedaled fast to catch the bus.",
+        "tr": "Otobüse yetişmek için hızlı pedal çevirdi."
+      }
+    ],
+    "verb": {
+      "v1": "pedal",
+      "v2": "pedaled",
+      "v3": "pedaled",
+      "meaning": "pedal çevirmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "pedal",
+        "tr": "tekil hali"
+      },
+      {
+        "word": "—",
+        "tr": "İngiliz yazımında pedalled yazılır."
+      }
+    ]
+  },
+  {
+    "id": "commonplace",
+    "order": 27,
+    "word": "commonplace",
+    "pos": "sıfat",
+    "meaning": "sıradan, yaygın",
+    "sentences": [
+      {
+        "en": "Smartphones are now ___ everywhere.",
+        "answer": "commonplace",
+        "tr": "Akıllı telefonlar artık her yerde sıradan bir şey."
+      },
+      {
+        "en": "Video calls are ___ in schools today.",
+        "answer": "commonplace",
+        "tr": "Video görüşmeleri bugün okullarda sıradan."
+      },
+      {
+        "en": "Fast internet is ___ in big cities.",
+        "answer": "commonplace",
+        "tr": "Hızlı internet büyük şehirlerde yaygındır."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "become commonplace",
+        "en": "Online shopping has become commonplace.",
+        "tr": "İnternetten alışveriş yaygınlaştı."
+      },
+      {
+        "pattern": "it is commonplace to + verb",
+        "en": "It is commonplace to work from home now.",
+        "tr": "Artık evden çalışmak olağan."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "common",
+        "tr": "yaygın"
+      },
+      {
+        "word": "commonly",
+        "tr": "genellikle"
+      }
+    ]
+  },
+  {
+    "id": "nearly",
+    "order": 28,
+    "word": "nearly",
+    "pos": "zarf",
+    "meaning": "neredeyse, hemen hemen",
+    "sentences": [
+      {
+        "en": "It's ___ midnight.",
+        "answer": "nearly",
+        "tr": "Neredeyse gece yarısı oldu."
+      },
+      {
+        "en": "I ___ missed the bus this morning.",
+        "answer": "nearly",
+        "tr": "Bu sabah neredeyse otobüsü kaçırıyordum."
+      },
+      {
+        "en": "The match is ___ over.",
+        "answer": "nearly",
+        "tr": "Maç neredeyse bitti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "nearly + time",
+        "en": "It's nearly 10 o'clock.",
+        "tr": "Saat neredeyse 10."
+      },
+      {
+        "pattern": "nearly finished",
+        "en": "My project is nearly finished.",
+        "tr": "Projem neredeyse bitti."
+      },
+      {
+        "pattern": "not nearly enough",
+        "en": "We don't have nearly enough time.",
+        "tr": "Yeterli zamanımız hiç yok."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "near",
+        "tr": "yakın"
+      },
+      {
+        "word": "nearby",
+        "tr": "yakındaki"
+      }
+    ]
+  },
+  {
+    "id": "access",
+    "order": 29,
+    "word": "access",
+    "pos": "isim / fiil",
+    "meaning": "erişim; erişmek",
+    "sentences": [
+      {
+        "en": "Students have ___ to the library all day.",
+        "answer": "access",
+        "tr": "Öğrenciler gün boyu kütüphaneyi kullanabiliyor."
+      },
+      {
+        "en": "You need a password to ___ the game.",
+        "answer": "access",
+        "tr": "Oyuna girmek için şifre gerekir."
+      },
+      {
+        "en": "Many villages have no ___ to fast internet.",
+        "answer": "access",
+        "tr": "Birçok köyde hızlı internete erişim yok."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "have access to",
+        "en": "We have access to the internet at school.",
+        "tr": "Okulda internete erişimimiz var."
+      },
+      {
+        "pattern": "access (fiil)",
+        "en": "You can access your account online.",
+        "tr": "Hesabına internetten girebilirsin."
+      }
+    ],
+    "verb": {
+      "v1": "access",
+      "v2": "accessed",
+      "v3": "accessed",
+      "meaning": "erişmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "accessible",
+        "tr": "erişilebilir"
+      },
+      {
+        "word": "inaccessible",
+        "tr": "erişilemez"
+      }
+    ]
+  },
+  {
+    "id": "rather",
+    "order": 30,
+    "word": "rather",
+    "pos": "zarf",
+    "meaning": "tercihen, -den ziyade, oldukça",
+    "sentences": [
+      {
+        "en": "I'd ___ stay home tonight.",
+        "answer": "rather",
+        "tr": "Bu akşam evde kalmayı tercih ederim."
+      },
+      {
+        "en": "It's ___ hot in this room.",
+        "answer": "rather",
+        "tr": "Bu odada hava oldukça sıcak."
+      },
+      {
+        "en": "I'd stay home ___ than go to the party.",
+        "answer": "rather",
+        "tr": "Partiye gitmektense evde kalırım."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "would rather + verb",
+        "en": "I'd rather walk home.",
+        "tr": "Eve yürümeyi tercih ederim."
+      },
+      {
+        "pattern": "rather than",
+        "en": "I drink tea rather than coffee.",
+        "tr": "Kahve yerine çay içerim."
+      },
+      {
+        "pattern": "rather + adj.",
+        "en": "It's rather cold today.",
+        "tr": "Bugün hava oldukça soğuk."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "—",
+        "tr": "Zarf, hali değişmez."
+      }
+    ]
+  }
+]
