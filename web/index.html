@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelime Koşusu</title>
+<meta name="description" content="Duolingo tarzı, Türkçe arayüzlü İngilizce kelime çalışma uygulaması. Boşluk doldur, dinle, eşleştir; aralıklı tekrarla kelimeleri kalıcı öğren.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section id="home">
+  <div id="hero" class="band">
+    <div class="wrap">
+      <h1>Kelime Koşusu</h1>
+      <p>Boşluğu doldur, cümlenin ne dediğini gör, kelimenin hallerini öğren.</p>
+      <div class="stats">
+        <div class="stat hot"><b id="sStreak">0</b><span>günlük seri</span></div>
+        <div class="stat"><b id="sXp">0</b><span>XP</span></div>
+        <div class="stat"><b id="sDue">0</b><span>bugün bekleyen</span></div>
+        <div class="stat"><b id="sLearn">0</b><span>öğrenilen</span></div>
+      </div>
+      <button id="start" class="btn" disabled>Yükleniyor…</button>
+      <div id="note"></div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>Kelimelerin</h2>
+      <p class="legend">Yeşil çubuklar seviyeyi gösterir. 3 çubuk ve üstü öğrenildi sayılır.</p>
+      <input id="search" class="search" type="search" placeholder="Kelime ya da anlam ara" aria-label="Kelime ara" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <div id="filters" class="filters">
+        <button class="pill on" data-filter="all">Tümü</button>
+        <button class="pill" data-filter="new">Yeni</button>
+        <button class="pill" data-filter="learning">Öğreniliyor</button>
+        <button class="pill" data-filter="learned">Öğrenildi</button>
+      </div>
+      <p id="wordCount" class="legend"></p>
+      <div id="words" class="grid"></div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>Ayarlar</h2>
+      <div class="settings">
+        <label class="setrow" for="limit">
+          <span>Günlük yeni kelime sayısı (5–100)</span>
+          <input id="limit" type="number" min="5" max="100" step="1" inputmode="numeric">
+        </label>
+        <label class="setrow" for="sound">
+          <span>Ses</span>
+          <input id="sound" type="checkbox" class="check">
+        </label>
+        <label class="setrow" for="theme">
+          <span>Tema</span>
+          <select id="theme">
+            <option value="auto">Otomatik</option>
+            <option value="light">Açık</option>
+            <option value="dark">Koyu</option>
+          </select>
+        </label>
+        <div class="row">
+          <button id="export" class="btn ghost small">İlerlemeyi dışa aktar</button>
+          <button id="importBtn" class="btn ghost small">İlerlemeyi içe aktar</button>
+          <input id="importFile" type="file" accept="application/json,.json" hidden>
+        </div>
+        <p id="settingsMsg" class="legend" role="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="band footer">
+    <div class="wrap">
+      <p>Yasin Koçak · <a href="https://github.com/yasinkocakdev/word-sprint" rel="noopener">Kaynak kod</a></p>
+    </div>
+  </footer>
+</section>
+
+<section id="lesson" class="band" hidden>
+  <div class="wrap">
+    <div class="top">
+      <button class="x" id="quit" aria-label="Dersten çık">×</button>
+      <div class="bar"><div id="prog"></div></div>
+      <div class="combo" id="combo"></div>
+    </div>
+
+    <div id="q">
+      <span class="tag" id="qTag"></span>
+      <p class="sent" id="qSent"></p>
+      <p class="hint" id="qHint"></p>
+      <div id="opts" class="opts"></div>
+      <form id="typeform" hidden autocomplete="off">
+        <input id="typed" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Kelimeyi yaz" aria-label="Cevabın">
+        <div id="listenRow" class="row listen" hidden>
+          <button type="button" class="say" id="listen">Dinle</button>
+          <button type="button" class="say" id="slow">Yavaş</button>
+        </div>
+      </form>
+      <div id="match" class="match" hidden>
+        <div id="matchLeft" class="mcol"></div>
+        <div id="matchRight" class="mcol"></div>
+      </div>
+      <div class="row" id="qBtns">
+        <button class="btn ghost" id="skip">Bilmiyorum</button>
+        <button class="btn" id="check" disabled>Kontrol et</button>
+      </div>
+    </div>
+
+    <div id="fb" hidden>
+      <p class="verdict" id="fVerdict"></p>
+      <p id="fAnswer"></p>
+      <div id="fWordSecs">
+        <div class="sec"><h3>Ne diyor?</h3><p class="en" id="fEn"></p><p id="fTr"></p><button class="say" id="say" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>Dinle</button></div>
+        <div class="sec"><h3>Anlamı</h3><p id="fMean"></p></div>
+        <div class="sec"><h3>Kullanımı</h3><ul class="use" id="fUse"></ul></div>
+        <div class="sec"><h3 id="fFormsT"></h3><div class="forms" id="fForms"></div><p class="chain" id="fChain"></p><p class="fam" id="fFam"></p></div>
+      </div>
+      <div class="sec" id="fPairsBox" hidden><h3>Çiftler</h3><ul class="use" id="fPairs"></ul></div>
+      <button class="btn" id="next">Devam</button>
+    </div>
+  </div>
+</section>
+
+<section id="done" class="band" hidden>
+  <div class="wrap big">
+    <div class="trophy">+<span id="dXp">0</span> XP</div>
+    <h2 id="dTitle" class="doneTitle">Ders bitti</h2>
+    <div class="stats">
+      <div class="stat"><b id="dAcc">0%</b><span>doğruluk</span></div>
+      <div class="stat"><b id="dCnt">0</b><span>kelime</span></div>
+      <div class="stat"><b id="dStreak">0</b><span>günlük seri</span></div>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="home2">Ana sayfa</button>
+      <button class="btn" id="again">Yeni ders</button>
+    </div>
+    <p class="foot" id="dNote"></p>
+  </div>
+</section>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
