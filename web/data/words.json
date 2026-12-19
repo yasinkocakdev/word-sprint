@@ -3925,5 +3925,2520 @@
         "tr": "göz kamaştırıcı"
       }
     ]
+  },
+  {
+    "id": "discovers",
+    "order": 81,
+    "word": "discover",
+    "pos": "fiil",
+    "meaning": "keşfetmek; fark etmek",
+    "sentences": [
+      {
+        "en": "Scientists ___ new planets almost every year.",
+        "answer": "discover",
+        "tr": "Bilim insanları neredeyse her yıl yeni gezegenler keşfeder."
+      },
+      {
+        "en": "She ___ a secret door in the old house.",
+        "answer": "discovered",
+        "tr": "Eski evde gizli bir kapı buldu."
+      },
+      {
+        "en": "He ___ that he lost his keys on the bus.",
+        "answer": "discovered",
+        "tr": "Anahtarlarını otobüste kaybettiğini fark etti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "discover that",
+        "en": "I discovered that I love drawing.",
+        "tr": "Resim yapmayı sevdiğimi fark ettim."
+      },
+      {
+        "pattern": "discover a place",
+        "en": "They discovered a beautiful beach on their trip.",
+        "tr": "Gezilerinde güzel bir plaj keşfettiler."
+      }
+    ],
+    "verb": {
+      "v1": "discover",
+      "v2": "discovered",
+      "v3": "discovered",
+      "meaning": "keşfetmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "discovery",
+        "tr": "keşif"
+      },
+      {
+        "word": "discoverer",
+        "tr": "kaşif"
+      }
+    ]
+  },
+  {
+    "id": "cost",
+    "order": 82,
+    "word": "cost",
+    "pos": "isim / fiil",
+    "meaning": "fiyat, maliyet; (para) tutmak",
+    "sentences": [
+      {
+        "en": "The ___ of this phone is too high.",
+        "answer": "cost",
+        "tr": "Bu telefonun fiyatı çok yüksek."
+      },
+      {
+        "en": "How much does a ticket ___?",
+        "answer": "cost",
+        "tr": "Bir bilet kaç para tutar?"
+      },
+      {
+        "en": "The repair ___ me fifty dollars.",
+        "answer": "cost",
+        "tr": "Tamir bana elli dolara mal oldu."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "cost sb sth",
+        "en": "The new bike cost him two hundred dollars.",
+        "tr": "Yeni bisiklet ona iki yüz dolara mal oldu."
+      },
+      {
+        "pattern": "the cost of living",
+        "en": "The cost of living is going up every year.",
+        "tr": "Yaşam maliyeti her yıl artıyor."
+      },
+      {
+        "pattern": "at all costs",
+        "en": "We must win this game at all costs.",
+        "tr": "Bu oyunu ne pahasına olursa olsun kazanmalıyız."
+      }
+    ],
+    "verb": {
+      "v1": "cost",
+      "v2": "cost",
+      "v3": "cost",
+      "meaning": "mal olmak, tutmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "costly",
+        "tr": "pahalı, maliyetli"
+      },
+      {
+        "word": "—",
+        "tr": "Düzensiz fiil: cost, cost, cost"
+      }
+    ]
+  },
+  {
+    "id": "adventure",
+    "order": 83,
+    "word": "adventure",
+    "pos": "isim",
+    "meaning": "macera",
+    "sentences": [
+      {
+        "en": "Our trip to the forest was a real ___.",
+        "answer": "adventure",
+        "tr": "Ormana yaptığımız gezi tam bir maceraydı."
+      },
+      {
+        "en": "I love reading ___ stories before bed.",
+        "answer": "adventure",
+        "tr": "Yatmadan önce macera hikâyeleri okumayı severim."
+      },
+      {
+        "en": "Are you ready for a new ___?",
+        "answer": "adventure",
+        "tr": "Yeni bir maceraya hazır mısın?"
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "go on an adventure",
+        "en": "Let's go on an adventure this weekend.",
+        "tr": "Bu hafta sonu bir maceraya çıkalım."
+      },
+      {
+        "pattern": "adventure movie",
+        "en": "This adventure movie is full of surprises.",
+        "tr": "Bu macera filmi sürprizlerle dolu."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "adventurous",
+        "tr": "maceracı, cesur"
+      },
+      {
+        "word": "adventurer",
+        "tr": "maceraperest"
+      }
+    ]
+  },
+  {
+    "id": "bustling",
+    "order": 84,
+    "word": "bustling",
+    "pos": "sıfat",
+    "meaning": "hareketli, kalabalık ve canlı",
+    "sentences": [
+      {
+        "en": "The ___ market was full of people.",
+        "answer": "bustling",
+        "tr": "Hareketli pazar insanlarla doluydu."
+      },
+      {
+        "en": "I like living in a ___ city.",
+        "answer": "bustling",
+        "tr": "Canlı ve kalabalık bir şehirde yaşamayı severim."
+      },
+      {
+        "en": "The streets are ___ with tourists in summer.",
+        "answer": "bustling",
+        "tr": "Yazın sokaklar turistlerle dolup taşar."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a bustling city",
+        "en": "New York is a bustling city.",
+        "tr": "New York hareketli bir şehirdir."
+      },
+      {
+        "pattern": "bustling with",
+        "en": "The station was bustling with travelers.",
+        "tr": "İstasyon yolcularla dolup taşıyordu."
+      }
+    ],
+    "verb": {
+      "v1": "bustle",
+      "v2": "bustled",
+      "v3": "bustled",
+      "meaning": "telaşla hareket etmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "bustle",
+        "tr": "telaş, hareketlilik"
+      },
+      {
+        "word": "busy",
+        "tr": "meşgul"
+      }
+    ]
+  },
+  {
+    "id": "diverse",
+    "order": 85,
+    "word": "diverse",
+    "pos": "sıfat",
+    "meaning": "çeşitli, farklı",
+    "sentences": [
+      {
+        "en": "Our class is very ___, with students from many countries.",
+        "answer": "diverse",
+        "tr": "Sınıfımız çok çeşitli; birçok ülkeden öğrenci var."
+      },
+      {
+        "en": "She has a ___ group of friends.",
+        "answer": "diverse",
+        "tr": "Çok farklı kişilerden oluşan bir arkadaş grubu var."
+      },
+      {
+        "en": "The shop sells ___ kinds of snacks.",
+        "answer": "diverse",
+        "tr": "Dükkân çok çeşitli atıştırmalıklar satıyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a diverse group",
+        "en": "We are a diverse group of learners.",
+        "tr": "Biz farklı özelliklere sahip öğrencilerden oluşan bir grubuz."
+      },
+      {
+        "pattern": "culturally diverse",
+        "en": "London is a culturally diverse city.",
+        "tr": "Londra kültürel olarak çeşitli bir şehirdir."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "diversity",
+        "tr": "çeşitlilik"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: similar"
+      }
+    ]
+  },
+  {
+    "id": "colonies",
+    "order": 86,
+    "word": "colonies",
+    "pos": "isim (çoğul)",
+    "meaning": "koloniler; sömürgeler",
+    "sentences": [
+      {
+        "en": "Ants live in large ___ under the ground.",
+        "answer": "colonies",
+        "tr": "Karıncalar yer altında büyük kolonilerde yaşar."
+      },
+      {
+        "en": "Britain once had many ___ around the world.",
+        "answer": "colonies",
+        "tr": "İngiltere bir zamanlar dünyanın her yerinde birçok sömürgeye sahipti."
+      },
+      {
+        "en": "Bees build ___ in hollow trees.",
+        "answer": "colonies",
+        "tr": "Arılar içi boş ağaçlarda koloniler kurar."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a colony of ants",
+        "en": "We found a colony of ants in the garden.",
+        "tr": "Bahçede bir karınca kolonisi bulduk."
+      },
+      {
+        "pattern": "former colonies",
+        "en": "Many former colonies became independent countries.",
+        "tr": "Birçok eski sömürge bağımsız ülke oldu."
+      }
+    ],
+    "verb": {
+      "v1": "colonize",
+      "v2": "colonized",
+      "v3": "colonized",
+      "meaning": "sömürgeleştirmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "colony",
+        "tr": "koloni (tekil)"
+      },
+      {
+        "word": "colonial",
+        "tr": "sömürge ile ilgili"
+      }
+    ]
+  },
+  {
+    "id": "immigrants",
+    "order": 87,
+    "word": "immigrants",
+    "pos": "isim (çoğul)",
+    "meaning": "göçmenler",
+    "sentences": [
+      {
+        "en": "Many ___ come to this city to find work.",
+        "answer": "immigrants",
+        "tr": "Birçok göçmen iş bulmak için bu şehre gelir."
+      },
+      {
+        "en": "My neighbors are ___ from Germany.",
+        "answer": "immigrants",
+        "tr": "Komşularım Almanya'dan gelen göçmenler."
+      },
+      {
+        "en": "The school helps young ___ learn the language.",
+        "answer": "immigrants",
+        "tr": "Okul, genç göçmenlerin dili öğrenmesine yardım eder."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "immigrants from",
+        "en": "There are many immigrants from Syria in this town.",
+        "tr": "Bu kasabada Suriye'den gelen birçok göçmen var."
+      },
+      {
+        "pattern": "immigrant families",
+        "en": "Immigrant families often work very hard.",
+        "tr": "Göçmen aileler çoğu zaman çok çalışır."
+      }
+    ],
+    "verb": {
+      "v1": "immigrate",
+      "v2": "immigrated",
+      "v3": "immigrated",
+      "meaning": "göç etmek (bir ülkeye)",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "immigrant",
+        "tr": "göçmen (tekil)"
+      },
+      {
+        "word": "immigration",
+        "tr": "göç, göçmenlik"
+      }
+    ]
+  },
+  {
+    "id": "painkiller",
+    "order": 88,
+    "word": "painkiller",
+    "pos": "isim",
+    "meaning": "ağrı kesici",
+    "sentences": [
+      {
+        "en": "I took a ___ for my headache.",
+        "answer": "painkiller",
+        "tr": "Baş ağrım için bir ağrı kesici aldım."
+      },
+      {
+        "en": "The doctor gave him a strong ___.",
+        "answer": "painkiller",
+        "tr": "Doktor ona güçlü bir ağrı kesici verdi."
+      },
+      {
+        "en": "You can buy this ___ at any pharmacy.",
+        "answer": "painkiller",
+        "tr": "Bu ağrı kesiciyi her eczanede bulabilirsin."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "take a painkiller",
+        "en": "Take a painkiller if your back hurts.",
+        "tr": "Sırtın ağrıyorsa bir ağrı kesici al."
+      },
+      {
+        "pattern": "a mild painkiller",
+        "en": "This is a mild painkiller for kids.",
+        "tr": "Bu, çocuklar için hafif bir ağrı kesicidir."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "pain",
+        "tr": "ağrı"
+      },
+      {
+        "word": "killer",
+        "tr": "öldüren, yok eden"
+      }
+    ]
+  },
+  {
+    "id": "terrify",
+    "order": 89,
+    "word": "terrify",
+    "pos": "fiil",
+    "meaning": "çok korkutmak, dehşete düşürmek",
+    "sentences": [
+      {
+        "en": "Spiders ___ me, even small ones.",
+        "answer": "terrify",
+        "tr": "Örümcekler beni çok korkutur, küçük olanlar bile."
+      },
+      {
+        "en": "The loud thunder ___ the little dog.",
+        "answer": "terrified",
+        "tr": "Gürleyen gök gürültüsü küçük köpeği çok korkuttu."
+      },
+      {
+        "en": "Scary movies can ___ young children.",
+        "answer": "terrify",
+        "tr": "Korkunç filmler küçük çocukları çok korkutabilir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "terrify sb",
+        "en": "The dark basement used to terrify me.",
+        "tr": "Karanlık bodrum beni eskiden çok korkuturdu."
+      },
+      {
+        "pattern": "be terrified of",
+        "en": "I am terrified of heights.",
+        "tr": "Yükseklikten çok korkarım."
+      }
+    ],
+    "verb": {
+      "v1": "terrify",
+      "v2": "terrified",
+      "v3": "terrified",
+      "meaning": "çok korkutmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "terrified",
+        "tr": "dehşete düşmüş"
+      },
+      {
+        "word": "terrifying",
+        "tr": "korkunç, dehşet verici"
+      }
+    ]
+  },
+  {
+    "id": "similar",
+    "order": 90,
+    "word": "similar",
+    "pos": "sıfat",
+    "meaning": "benzer",
+    "sentences": [
+      {
+        "en": "My phone is ___ to yours, but a bit smaller.",
+        "answer": "similar",
+        "tr": "Telefonum seninkine benzer ama biraz daha küçük."
+      },
+      {
+        "en": "The two brothers have ___ voices.",
+        "answer": "similar",
+        "tr": "İki kardeşin sesleri benzer."
+      },
+      {
+        "en": "We have ___ ideas about music.",
+        "answer": "similar",
+        "tr": "Müzik hakkında benzer fikirlerimiz var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "similar to",
+        "en": "Your bag is similar to mine.",
+        "tr": "Çantan benimkine benziyor."
+      },
+      {
+        "pattern": "very similar",
+        "en": "The two words have a very similar meaning.",
+        "tr": "Bu iki kelimenin anlamı çok benzer."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "similarity",
+        "tr": "benzerlik"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: different"
+      }
+    ]
+  },
+  {
+    "id": "through",
+    "order": 91,
+    "word": "through",
+    "pos": "edat / zarf",
+    "meaning": "içinden, boyunca; aracılığıyla",
+    "sentences": [
+      {
+        "en": "The train goes ___ a long tunnel.",
+        "answer": "through",
+        "tr": "Tren uzun bir tünelin içinden geçer."
+      },
+      {
+        "en": "We walked ___ the park after school.",
+        "answer": "through",
+        "tr": "Okuldan sonra parkın içinden yürüdük."
+      },
+      {
+        "en": "I learned English ___ songs and games.",
+        "answer": "through",
+        "tr": "İngilizceyi şarkılar ve oyunlar aracılığıyla öğrendim."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "go through",
+        "en": "We had to go through a dark forest.",
+        "tr": "Karanlık bir ormanın içinden geçmemiz gerekti."
+      },
+      {
+        "pattern": "through the window",
+        "en": "The cat jumped in through the window.",
+        "tr": "Kedi pencereden içeri atladı."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "throughout",
+        "tr": "boyunca, her yerinde"
+      }
+    ]
+  },
+  {
+    "id": "crossing",
+    "order": 92,
+    "word": "crossing",
+    "pos": "isim",
+    "meaning": "geçit; geçiş; karşıdan karşıya geçme",
+    "sentences": [
+      {
+        "en": "Use the pedestrian ___ to cross the road.",
+        "answer": "crossing",
+        "tr": "Yolu geçmek için yaya geçidini kullan."
+      },
+      {
+        "en": "The sea ___ took three hours.",
+        "answer": "crossing",
+        "tr": "Deniz yolculuğu üç saat sürdü."
+      },
+      {
+        "en": "Stop at the railway ___ when the lights are red.",
+        "answer": "crossing",
+        "tr": "Işıklar kırmızıyken hemzemin geçitte dur."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a pedestrian crossing",
+        "en": "There is a pedestrian crossing near our school.",
+        "tr": "Okulumuzun yakınında bir yaya geçidi var."
+      },
+      {
+        "pattern": "a border crossing",
+        "en": "The border crossing was very busy.",
+        "tr": "Sınır kapısı çok kalabalıktı."
+      }
+    ],
+    "verb": {
+      "v1": "cross",
+      "v2": "crossed",
+      "v3": "crossed",
+      "meaning": "karşıdan karşıya geçmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "cross",
+        "tr": "geçmek; haç"
+      },
+      {
+        "word": "crossroads",
+        "tr": "kavşak"
+      }
+    ]
+  },
+  {
+    "id": "bringing",
+    "order": 93,
+    "word": "bringing",
+    "pos": "fiil (-ing hali)",
+    "meaning": "getiriyor; getirme (getirmek fiilinin -ing hali)",
+    "sentences": [
+      {
+        "en": "She is ___ her dog to the park today.",
+        "answer": "bringing",
+        "tr": "Bugün köpeğini parka getiriyor."
+      },
+      {
+        "en": "Thanks for ___ the pizza!",
+        "answer": "bringing",
+        "tr": "Pizzayı getirdiğin için teşekkürler!"
+      },
+      {
+        "en": "Are you ___ your friends to the party?",
+        "answer": "bringing",
+        "tr": "Arkadaşlarını partiye getiriyor musun?"
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "bringing sth with you",
+        "en": "Remember to bring your ID with you.",
+        "tr": "Kimliğini yanında getirmeyi unutma."
+      },
+      {
+        "pattern": "be bringing",
+        "en": "He is bringing some drinks tonight.",
+        "tr": "Bu akşam içecek getiriyor."
+      }
+    ],
+    "verb": {
+      "v1": "bring",
+      "v2": "brought",
+      "v3": "brought",
+      "meaning": "getirmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "bring",
+        "tr": "getirmek"
+      },
+      {
+        "word": "—",
+        "tr": "Düzensiz fiil: bring, brought, brought"
+      }
+    ]
+  },
+  {
+    "id": "portion",
+    "order": 94,
+    "word": "portion",
+    "pos": "isim",
+    "meaning": "porsiyon; pay, bölüm",
+    "sentences": [
+      {
+        "en": "This ___ of pasta is too big for me.",
+        "answer": "portion",
+        "tr": "Bu makarna porsiyonu benim için çok büyük."
+      },
+      {
+        "en": "A large ___ of the money goes to charity.",
+        "answer": "portion",
+        "tr": "Paranın büyük bir kısmı hayır kurumuna gider."
+      },
+      {
+        "en": "Can I have a small ___ of rice?",
+        "answer": "portion",
+        "tr": "Küçük bir porsiyon pilav alabilir miyim?"
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a portion of",
+        "en": "I only ate a portion of the cake.",
+        "tr": "Pastanın sadece bir kısmını yedim."
+      },
+      {
+        "pattern": "a large portion",
+        "en": "A large portion of the class passed the exam.",
+        "tr": "Sınıfın büyük bir kısmı sınavı geçti."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "proportion",
+        "tr": "oran"
+      },
+      {
+        "word": "—",
+        "tr": "Eş anlamlısı: part, share"
+      }
+    ]
+  },
+  {
+    "id": "descends",
+    "order": 95,
+    "word": "descend",
+    "pos": "fiil",
+    "meaning": "inmek, alçalmak",
+    "sentences": [
+      {
+        "en": "The plane slowly ___ toward the airport.",
+        "answer": "descends",
+        "tr": "Uçak havalimanına doğru yavaşça alçalır."
+      },
+      {
+        "en": "We ___ the hill carefully.",
+        "answer": "descended",
+        "tr": "Tepeden dikkatle indik."
+      },
+      {
+        "en": "The road ___ into a green valley.",
+        "answer": "descends",
+        "tr": "Yol yeşil bir vadiye iniyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "descend from",
+        "en": "The path descends from the top of the mountain.",
+        "tr": "Patika dağın tepesinden aşağı iniyor."
+      },
+      {
+        "pattern": "descend the stairs",
+        "en": "She descended the stairs slowly.",
+        "tr": "Merdivenleri yavaşça indi."
+      }
+    ],
+    "verb": {
+      "v1": "descend",
+      "v2": "descended",
+      "v3": "descended",
+      "meaning": "inmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "descent",
+        "tr": "iniş"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: ascend"
+      }
+    ]
+  },
+  {
+    "id": "ascends",
+    "order": 96,
+    "word": "ascend",
+    "pos": "fiil",
+    "meaning": "yükselmek, çıkmak",
+    "sentences": [
+      {
+        "en": "The balloon slowly ___ into the sky.",
+        "answer": "ascends",
+        "tr": "Balon gökyüzüne doğru yavaşça yükselir."
+      },
+      {
+        "en": "They ___ the mountain in the morning.",
+        "answer": "ascended",
+        "tr": "Sabah dağa tırmandılar."
+      },
+      {
+        "en": "The path ___ steeply to the old castle.",
+        "answer": "ascends",
+        "tr": "Patika eski kaleye doğru dik bir şekilde yükselir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "ascend to",
+        "en": "The climbers ascended to the top before noon.",
+        "tr": "Dağcılar öğleden önce zirveye çıktı."
+      },
+      {
+        "pattern": "ascend the stairs",
+        "en": "He ascended the stairs to the second floor.",
+        "tr": "İkinci kata çıkmak için merdivenleri çıktı."
+      }
+    ],
+    "verb": {
+      "v1": "ascend",
+      "v2": "ascended",
+      "v3": "ascended",
+      "meaning": "yükselmek, çıkmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "ascent",
+        "tr": "yükseliş, tırmanış"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: descend"
+      }
+    ]
+  },
+  {
+    "id": "majestic",
+    "order": 97,
+    "word": "majestic",
+    "pos": "sıfat",
+    "meaning": "görkemli, heybetli",
+    "sentences": [
+      {
+        "en": "We saw a ___ mountain from the window.",
+        "answer": "majestic",
+        "tr": "Pencereden heybetli bir dağ gördük."
+      },
+      {
+        "en": "The eagle is a ___ bird.",
+        "answer": "majestic",
+        "tr": "Kartal görkemli bir kuştur."
+      },
+      {
+        "en": "The ___ castle stands on a hill.",
+        "answer": "majestic",
+        "tr": "Görkemli kale bir tepenin üstünde duruyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a majestic view",
+        "en": "The hotel has a majestic view of the sea.",
+        "tr": "Otelin denize görkemli bir manzarası var."
+      },
+      {
+        "pattern": "look majestic",
+        "en": "The old oak tree looks majestic in autumn.",
+        "tr": "Yaşlı meşe ağacı sonbaharda görkemli görünür."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "majesty",
+        "tr": "görkem, ululuk"
+      },
+      {
+        "word": "magnificent",
+        "tr": "muhteşem"
+      }
+    ]
+  },
+  {
+    "id": "called",
+    "order": 98,
+    "word": "call",
+    "pos": "fiil",
+    "meaning": "aramak (telefonla); çağırmak; adlandırmak",
+    "sentences": [
+      {
+        "en": "I ___ you last night, but you did not answer.",
+        "answer": "called",
+        "tr": "Dün gece seni aradım ama açmadın."
+      },
+      {
+        "en": "Please ___ me when you arrive.",
+        "answer": "call",
+        "tr": "Lütfen vardığında beni ara."
+      },
+      {
+        "en": "They ___ their cat Max.",
+        "answer": "called",
+        "tr": "Kedilerine Max adını verdiler."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "call sb",
+        "en": "I will call you after school.",
+        "tr": "Okuldan sonra seni arayacağım."
+      },
+      {
+        "pattern": "be called",
+        "en": "This dish is called pide.",
+        "tr": "Bu yemeğe pide denir."
+      },
+      {
+        "pattern": "call back",
+        "en": "Can you call me back in ten minutes?",
+        "tr": "Beni on dakika sonra geri arayabilir misin?"
+      }
+    ],
+    "verb": {
+      "v1": "call",
+      "v2": "called",
+      "v3": "called",
+      "meaning": "aramak; çağırmak; adlandırmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "caller",
+        "tr": "arayan kişi"
+      },
+      {
+        "word": "call",
+        "tr": "arama; çağrı"
+      }
+    ]
+  },
+  {
+    "id": "such",
+    "order": 99,
+    "word": "such",
+    "pos": "belirleyici / zarf",
+    "meaning": "öyle, böyle; çok (vurgu)",
+    "sentences": [
+      {
+        "en": "It was ___ a nice day that we went swimming.",
+        "answer": "such",
+        "tr": "O kadar güzel bir gündü ki yüzmeye gittik."
+      },
+      {
+        "en": "She is ___ a kind person.",
+        "answer": "such",
+        "tr": "O çok nazik bir insan."
+      },
+      {
+        "en": "I have never seen ___ a big dog.",
+        "answer": "such",
+        "tr": "Hiç bu kadar büyük bir köpek görmedim."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "such a/an + noun",
+        "en": "It is such a good film.",
+        "tr": "Bu çok iyi bir film."
+      },
+      {
+        "pattern": "such as",
+        "en": "I like sports such as tennis and swimming.",
+        "tr": "Tenis ve yüzme gibi sporları severim."
+      },
+      {
+        "pattern": "such ... that",
+        "en": "It was such a hot day that we stayed inside.",
+        "tr": "O kadar sıcak bir gündü ki içeride kaldık."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "such as",
+        "tr": "gibi, örneğin"
+      },
+      {
+        "word": "so",
+        "tr": "çok (sıfatlarla kullanılır)"
+      }
+    ]
+  },
+  {
+    "id": "rivers",
+    "order": 100,
+    "word": "rivers",
+    "pos": "isim (çoğul)",
+    "meaning": "nehirler, ırmaklar",
+    "sentences": [
+      {
+        "en": "Many ___ flow into the Black Sea.",
+        "answer": "rivers",
+        "tr": "Birçok nehir Karadeniz'e dökülür."
+      },
+      {
+        "en": "We learned about the longest ___ in the world.",
+        "answer": "rivers",
+        "tr": "Dünyanın en uzun nehirlerini öğrendik."
+      },
+      {
+        "en": "Fish live in lakes and ___.",
+        "answer": "rivers",
+        "tr": "Balıklar göllerde ve nehirlerde yaşar."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "cross a river",
+        "en": "We crossed the river by boat.",
+        "tr": "Nehri tekneyle geçtik."
+      },
+      {
+        "pattern": "along the river",
+        "en": "They walked along the river in the evening.",
+        "tr": "Akşam nehir boyunca yürüdüler."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "river",
+        "tr": "nehir (tekil)"
+      },
+      {
+        "word": "riverbank",
+        "tr": "nehir kıyısı"
+      }
+    ]
+  },
+  {
+    "id": "instantly",
+    "order": 101,
+    "word": "instantly",
+    "pos": "zarf",
+    "meaning": "anında, hemen",
+    "sentences": [
+      {
+        "en": "The message was sent ___.",
+        "answer": "instantly",
+        "tr": "Mesaj anında gönderildi."
+      },
+      {
+        "en": "I ___ knew the answer.",
+        "answer": "instantly",
+        "tr": "Cevabı hemen bildim."
+      },
+      {
+        "en": "The coffee is ready ___ when you add hot water.",
+        "answer": "instantly",
+        "tr": "Sıcak su ekleyince kahve anında hazır olur."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "instantly recognize",
+        "en": "I instantly recognized his voice.",
+        "tr": "Sesini hemen tanıdım."
+      },
+      {
+        "pattern": "react instantly",
+        "en": "She reacted instantly to the noise.",
+        "tr": "Sese anında tepki verdi."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "instant",
+        "tr": "anlık, ani"
+      },
+      {
+        "word": "instant noodles",
+        "tr": "hazır noodle"
+      }
+    ]
+  },
+  {
+    "id": "worship",
+    "order": 102,
+    "word": "worship",
+    "pos": "fiil / isim",
+    "meaning": "tapmak, ibadet etmek; ibadet",
+    "sentences": [
+      {
+        "en": "People ___ in mosques, temples, and synagogues.",
+        "answer": "worship",
+        "tr": "İnsanlar camilerde, tapınaklarda ve sinagoglarda ibadet eder."
+      },
+      {
+        "en": "The place of ___ was quiet and peaceful.",
+        "answer": "worship",
+        "tr": "İbadet yeri sessiz ve huzurluydu."
+      },
+      {
+        "en": "Ancient people used to ___ the sun.",
+        "answer": "worship",
+        "tr": "Eski çağlarda insanlar Güneş'e tapardı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a place of worship",
+        "en": "A mosque is a place of worship.",
+        "tr": "Cami bir ibadet yeridir."
+      },
+      {
+        "pattern": "worship sb",
+        "en": "Some fans almost worship their favorite singer.",
+        "tr": "Bazı hayranlar en sevdikleri şarkıcıya neredeyse tapar."
+      }
+    ],
+    "verb": {
+      "v1": "worship",
+      "v2": "worshiped",
+      "v3": "worshiped",
+      "meaning": "ibadet etmek; tapmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "worshiper",
+        "tr": "ibadet eden kişi"
+      }
+    ]
+  },
+  {
+    "id": "covers",
+    "order": 103,
+    "word": "cover",
+    "pos": "fiil / isim",
+    "meaning": "örtmek, kaplamak; kapak",
+    "sentences": [
+      {
+        "en": "Snow ___ the mountains in winter.",
+        "answer": "covers",
+        "tr": "Kış aylarında dağları kar kaplar."
+      },
+      {
+        "en": "She ___ her face with her hands.",
+        "answer": "covers",
+        "tr": "Yüzünü elleriyle örter."
+      },
+      {
+        "en": "The book has a red ___.",
+        "answer": "cover",
+        "tr": "Kitabın kırmızı bir kapağı var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "cover sth with",
+        "en": "Cover the pot with a lid.",
+        "tr": "Tencerenin üstünü kapakla ört."
+      },
+      {
+        "pattern": "be covered in",
+        "en": "The car was covered in dust.",
+        "tr": "Araba toza bulanmıştı."
+      }
+    ],
+    "verb": {
+      "v1": "cover",
+      "v2": "covered",
+      "v3": "covered",
+      "meaning": "örtmek, kaplamak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "coverage",
+        "tr": "kapsam; haber yayını"
+      },
+      {
+        "word": "uncover",
+        "tr": "ortaya çıkarmak"
+      }
+    ]
+  },
+  {
+    "id": "mystical",
+    "order": 104,
+    "word": "mystical",
+    "pos": "sıfat",
+    "meaning": "gizemli, mistik",
+    "sentences": [
+      {
+        "en": "The forest had a ___ feeling at night.",
+        "answer": "mystical",
+        "tr": "Orman geceleri gizemli bir hava taşırdı."
+      },
+      {
+        "en": "She told us a ___ story about a magic lake.",
+        "answer": "mystical",
+        "tr": "Bize sihirli bir gölle ilgili gizemli bir hikâye anlattı."
+      },
+      {
+        "en": "The old temple is a ___ place.",
+        "answer": "mystical",
+        "tr": "Eski tapınak gizemli bir yerdir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a mystical experience",
+        "en": "The trip was a mystical experience for her.",
+        "tr": "Yolculuk onun için mistik bir deneyimdi."
+      },
+      {
+        "pattern": "mystical powers",
+        "en": "The wizard has mystical powers.",
+        "tr": "Büyücünün gizemli güçleri var."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "mystery",
+        "tr": "gizem"
+      },
+      {
+        "word": "mysterious",
+        "tr": "esrarengiz"
+      }
+    ]
+  },
+  {
+    "id": "permitted",
+    "order": 105,
+    "word": "permit",
+    "pos": "fiil",
+    "meaning": "izin vermek",
+    "sentences": [
+      {
+        "en": "Phones are not ___ in the exam room.",
+        "answer": "permitted",
+        "tr": "Sınav salonunda telefonlara izin verilmez."
+      },
+      {
+        "en": "The teacher ___ us to leave early.",
+        "answer": "permitted",
+        "tr": "Öğretmen erken çıkmamıza izin verdi."
+      },
+      {
+        "en": "Smoking is not ___ here.",
+        "answer": "permitted",
+        "tr": "Burada sigara içmek yasaktır."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "permit sb to do",
+        "en": "The school does not permit students to use phones.",
+        "tr": "Okul öğrencilerin telefon kullanmasına izin vermez."
+      },
+      {
+        "pattern": "be permitted to",
+        "en": "You are permitted to enter after 9 a.m.",
+        "tr": "Sabah dokuzdan sonra içeri girmenize izin verilir."
+      }
+    ],
+    "verb": {
+      "v1": "permit",
+      "v2": "permitted",
+      "v3": "permitted",
+      "meaning": "izin vermek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "permission",
+        "tr": "izin"
+      },
+      {
+        "word": "permit",
+        "tr": "izin belgesi"
+      }
+    ]
+  },
+  {
+    "id": "escorted",
+    "order": 106,
+    "word": "escort",
+    "pos": "fiil",
+    "meaning": "eşlik etmek; refakat etmek",
+    "sentences": [
+      {
+        "en": "A guard ___ the visitors to the hall.",
+        "answer": "escorted",
+        "tr": "Bir görevli ziyaretçilere salona kadar eşlik etti."
+      },
+      {
+        "en": "The police will ___ the bus through the city.",
+        "answer": "escort",
+        "tr": "Polis otobüse şehir boyunca eşlik edecek."
+      },
+      {
+        "en": "The teacher ___ us out of the building.",
+        "answer": "escorted",
+        "tr": "Öğretmen bizi binadan çıkardı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "escort sb to",
+        "en": "The waiter escorted us to our table.",
+        "tr": "Garson bizi masamıza kadar götürdü."
+      },
+      {
+        "pattern": "under escort",
+        "en": "The prisoner was moved under escort.",
+        "tr": "Mahkûm refakat altında nakledildi."
+      }
+    ],
+    "verb": {
+      "v1": "escort",
+      "v2": "escorted",
+      "v3": "escorted",
+      "meaning": "eşlik etmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "escort",
+        "tr": "eşlikçi; refakat"
+      }
+    ]
+  },
+  {
+    "id": "splendours",
+    "order": 107,
+    "word": "splendours",
+    "pos": "isim (çoğul)",
+    "meaning": "görkemler, ihtişamlar",
+    "sentences": [
+      {
+        "en": "We visited the ___ of the old palace.",
+        "answer": "splendours",
+        "tr": "Eski sarayın ihtişamını gezdik."
+      },
+      {
+        "en": "The tour shows the ___ of ancient Rome.",
+        "answer": "splendours",
+        "tr": "Tur, antik Roma'nın görkemini gösteriyor."
+      },
+      {
+        "en": "Tourists come to enjoy the natural ___ of the mountains.",
+        "answer": "splendours",
+        "tr": "Turistler dağların doğal güzelliklerinin tadını çıkarmaya gelir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "the splendours of",
+        "en": "The film shows the splendours of India.",
+        "tr": "Film Hindistan'ın görkemini gösteriyor."
+      },
+      {
+        "pattern": "natural splendours",
+        "en": "This park is famous for its natural splendours.",
+        "tr": "Bu park doğal güzellikleriyle ünlüdür."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "splendour",
+        "tr": "ihtişam (tekil)"
+      },
+      {
+        "word": "splendid",
+        "tr": "muhteşem"
+      }
+    ]
+  },
+  {
+    "id": "advertisement",
+    "order": 108,
+    "word": "advertisement",
+    "pos": "isim",
+    "meaning": "reklam, ilan",
+    "sentences": [
+      {
+        "en": "I saw an ___ for a new phone online.",
+        "answer": "advertisement",
+        "tr": "İnternette yeni bir telefonun reklamını gördüm."
+      },
+      {
+        "en": "The TV ___ was funny.",
+        "answer": "advertisement",
+        "tr": "Televizyon reklamı komikti."
+      },
+      {
+        "en": "They put an ___ in the paper to find a flat.",
+        "answer": "advertisement",
+        "tr": "Ev bulmak için gazeteye ilan verdiler."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "place an advertisement",
+        "en": "The shop placed an advertisement in the paper.",
+        "tr": "Dükkân gazeteye bir ilan verdi."
+      },
+      {
+        "pattern": "a TV advertisement",
+        "en": "That TV advertisement is very famous.",
+        "tr": "O televizyon reklamı çok ünlü."
+      }
+    ],
+    "verb": {
+      "v1": "advertise",
+      "v2": "advertised",
+      "v3": "advertised",
+      "meaning": "reklam yapmak",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "advertise",
+        "tr": "reklam yapmak"
+      },
+      {
+        "word": "ad",
+        "tr": "reklam (kısa hali)"
+      }
+    ]
+  },
+  {
+    "id": "widely",
+    "order": 109,
+    "word": "widely",
+    "pos": "zarf",
+    "meaning": "geniş çapta, yaygın olarak",
+    "sentences": [
+      {
+        "en": "English is ___ spoken around the world.",
+        "answer": "widely",
+        "tr": "İngilizce dünyanın her yerinde yaygın olarak konuşulur."
+      },
+      {
+        "en": "This singer is ___ known in Turkey.",
+        "answer": "widely",
+        "tr": "Bu şarkıcı Türkiye'de geniş çevrece tanınır."
+      },
+      {
+        "en": "She has traveled ___ in Europe.",
+        "answer": "widely",
+        "tr": "Avrupa'da çok geniş çapta seyahat etti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "widely used",
+        "en": "This app is widely used by students.",
+        "tr": "Bu uygulama öğrenciler tarafından yaygın olarak kullanılıyor."
+      },
+      {
+        "pattern": "widely known",
+        "en": "The story is widely known.",
+        "tr": "Hikâye herkesçe bilinir."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "wide",
+        "tr": "geniş"
+      },
+      {
+        "word": "widespread",
+        "tr": "yaygın"
+      }
+    ]
+  },
+  {
+    "id": "dictionary",
+    "order": 110,
+    "word": "dictionary",
+    "pos": "isim",
+    "meaning": "sözlük",
+    "sentences": [
+      {
+        "en": "I looked up the word in a ___.",
+        "answer": "dictionary",
+        "tr": "Kelimeye bir sözlükten baktım."
+      },
+      {
+        "en": "My ___ app has a voice button.",
+        "answer": "dictionary",
+        "tr": "Sözlük uygulamamın bir ses düğmesi var."
+      },
+      {
+        "en": "Please bring your English ___ to class.",
+        "answer": "dictionary",
+        "tr": "Lütfen İngilizce sözlüğünü derse getir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "look up in a dictionary",
+        "en": "Look it up in the dictionary.",
+        "tr": "Sözlükten bak."
+      },
+      {
+        "pattern": "an online dictionary",
+        "en": "I use an online dictionary every day.",
+        "tr": "Her gün çevrimiçi bir sözlük kullanıyorum."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "dictionaries",
+        "tr": "sözlükler"
+      },
+      {
+        "word": "word",
+        "tr": "kelime"
+      }
+    ]
+  },
+  {
+    "id": "antonym",
+    "order": 111,
+    "word": "antonym",
+    "pos": "isim",
+    "meaning": "zıt anlamlı kelime",
+    "sentences": [
+      {
+        "en": "The ___ of \"hot\" is \"cold\".",
+        "answer": "antonym",
+        "tr": "\"Hot\" kelimesinin zıt anlamlısı \"cold\"dur."
+      },
+      {
+        "en": "Can you give me an ___ for \"happy\"?",
+        "answer": "antonym",
+        "tr": "\"Happy\" için bana zıt anlamlı bir kelime söyleyebilir misin?"
+      },
+      {
+        "en": "We learned synonyms and ___ in class today.",
+        "answer": "antonyms",
+        "tr": "Bugün derste eş anlamlıları ve zıt anlamlıları öğrendik."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "an antonym of",
+        "en": "\"Small\" is an antonym of \"big\".",
+        "tr": "\"Small\", \"big\" kelimesinin zıt anlamlısıdır."
+      },
+      {
+        "pattern": "synonym and antonym",
+        "en": "A good dictionary shows each synonym and antonym.",
+        "tr": "İyi bir sözlük her eş anlamlıyı ve zıt anlamlıyı gösterir."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "synonym",
+        "tr": "eş anlamlı kelime"
+      },
+      {
+        "word": "—",
+        "tr": "Karşıtı: synonym (eş anlamlı kelime)"
+      }
+    ]
+  },
+  {
+    "id": "according",
+    "order": 112,
+    "word": "according",
+    "pos": "edat (according to)",
+    "meaning": "-e göre",
+    "sentences": [
+      {
+        "en": "___ to the news, it will rain tomorrow.",
+        "answer": "According",
+        "tr": "Haberlere göre yarın yağmur yağacak."
+      },
+      {
+        "en": "The test was easy, ___ to my friend.",
+        "answer": "according",
+        "tr": "Arkadaşıma göre sınav kolaydı."
+      },
+      {
+        "en": "We played ___ to the rules.",
+        "answer": "according",
+        "tr": "Kurallara göre oynadık."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "according to sb",
+        "en": "According to my sister, the movie is boring.",
+        "tr": "Ablama göre film sıkıcı."
+      },
+      {
+        "pattern": "according to plan",
+        "en": "Everything went according to plan.",
+        "tr": "Her şey plana göre gitti."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "accordingly",
+        "tr": "buna göre"
+      },
+      {
+        "word": "—",
+        "tr": "Hep \"according to\" kalıbıyla kullanılır"
+      }
+    ]
+  },
+  {
+    "id": "stability",
+    "order": 113,
+    "word": "stability",
+    "pos": "isim",
+    "meaning": "denge, istikrar",
+    "sentences": [
+      {
+        "en": "A wide base gives the chair more ___.",
+        "answer": "stability",
+        "tr": "Geniş taban sandalyeye daha çok denge verir."
+      },
+      {
+        "en": "The country wants peace and ___.",
+        "answer": "stability",
+        "tr": "Ülke barış ve istikrar istiyor."
+      },
+      {
+        "en": "A steady job gives the family ___.",
+        "answer": "stability",
+        "tr": "Düzenli bir iş aileye güvence sağlar."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "economic stability",
+        "en": "The country has strong economic stability.",
+        "tr": "Ülkenin ekonomik istikrarı güçlü."
+      },
+      {
+        "pattern": "lose stability",
+        "en": "The ladder lost stability on the wet floor.",
+        "tr": "Merdiven ıslak zeminde dengesini kaybetti."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "stable",
+        "tr": "sağlam, dengeli"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: instability"
+      }
+    ]
+  },
+  {
+    "id": "responsible",
+    "order": 114,
+    "word": "responsible",
+    "pos": "sıfat",
+    "meaning": "sorumlu",
+    "sentences": [
+      {
+        "en": "Who is ___ for this mess?",
+        "answer": "responsible",
+        "tr": "Bu dağınıklıktan kim sorumlu?"
+      },
+      {
+        "en": "She is a very ___ student.",
+        "answer": "responsible",
+        "tr": "O çok sorumluluk sahibi bir öğrenci."
+      },
+      {
+        "en": "You are ___ for your own homework.",
+        "answer": "responsible",
+        "tr": "Kendi ödevinden sen sorumlusun."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "responsible for",
+        "en": "Parents are responsible for their children.",
+        "tr": "Anne babalar çocuklarından sorumludur."
+      },
+      {
+        "pattern": "a responsible person",
+        "en": "He is a responsible person and always on time.",
+        "tr": "O sorumlu bir insandır ve her zaman zamanında gelir."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "responsibility",
+        "tr": "sorumluluk"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: irresponsible"
+      }
+    ]
+  },
+  {
+    "id": "reduce",
+    "order": 115,
+    "word": "reduce",
+    "pos": "fiil",
+    "meaning": "azaltmak, düşürmek",
+    "sentences": [
+      {
+        "en": "We must ___ the amount of plastic we use.",
+        "answer": "reduce",
+        "tr": "Kullandığımız plastik miktarını azaltmalıyız."
+      },
+      {
+        "en": "The shop ___ its prices last week.",
+        "answer": "reduced",
+        "tr": "Dükkân geçen hafta fiyatlarını düşürdü."
+      },
+      {
+        "en": "Sleep can ___ stress before an exam.",
+        "answer": "reduce",
+        "tr": "Uyku, sınav öncesi stresi azaltabilir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "reduce sth by",
+        "en": "The school reduced waste by half.",
+        "tr": "Okul çöpü yarı yarıya azalttı."
+      },
+      {
+        "pattern": "reduce speed",
+        "en": "Please reduce your speed near the school.",
+        "tr": "Lütfen okulun yakınında hızınızı düşürün."
+      }
+    ],
+    "verb": {
+      "v1": "reduce",
+      "v2": "reduced",
+      "v3": "reduced",
+      "meaning": "azaltmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "reduction",
+        "tr": "azalma, indirim"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: increase"
+      }
+    ]
+  },
+  {
+    "id": "precaution",
+    "order": 116,
+    "word": "precaution",
+    "pos": "isim",
+    "meaning": "önlem, tedbir",
+    "sentences": [
+      {
+        "en": "Wear a helmet as a safety ___.",
+        "answer": "precaution",
+        "tr": "Güvenlik önlemi olarak kask tak."
+      },
+      {
+        "en": "We took the ___ of bringing an umbrella.",
+        "answer": "precaution",
+        "tr": "Yanımıza şemsiye almak gibi bir önlem aldık."
+      },
+      {
+        "en": "Wash your hands as a ___ against germs.",
+        "answer": "precaution",
+        "tr": "Mikroplara karşı bir önlem olarak ellerini yıka."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "take precautions",
+        "en": "You should take precautions when you hike.",
+        "tr": "Doğa yürüyüşüne çıkarken önlem almalısın."
+      },
+      {
+        "pattern": "as a precaution",
+        "en": "He stayed home as a precaution.",
+        "tr": "Önlem olarak evde kaldı."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "precautionary",
+        "tr": "önleyici"
+      },
+      {
+        "word": "—",
+        "tr": "Eş anlamlısı: safety measure"
+      }
+    ]
+  },
+  {
+    "id": "burn",
+    "order": 117,
+    "word": "burn",
+    "pos": "fiil",
+    "meaning": "yakmak; yanmak",
+    "sentences": [
+      {
+        "en": "Be careful, the soup can ___ your tongue.",
+        "answer": "burn",
+        "tr": "Dikkat et, çorba dilini yakabilir."
+      },
+      {
+        "en": "Paper ___ quickly.",
+        "answer": "burns",
+        "tr": "Kâğıt çabuk yanar."
+      },
+      {
+        "en": "I ___ my hand on the hot pan.",
+        "answer": "burned",
+        "tr": "Elimi sıcak tavada yaktım."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "burn down",
+        "en": "The old barn burned down last year.",
+        "tr": "Eski ahır geçen yıl yanıp kül oldu."
+      },
+      {
+        "pattern": "burn calories",
+        "en": "Running helps you burn calories.",
+        "tr": "Koşmak kalori yakmana yardım eder."
+      }
+    ],
+    "verb": {
+      "v1": "burn",
+      "v2": "burned/burnt",
+      "v3": "burned/burnt",
+      "meaning": "yakmak; yanmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "burn",
+        "tr": "yanık"
+      },
+      {
+        "word": "—",
+        "tr": "İki geçmiş hali var: burned ve burnt"
+      }
+    ]
+  },
+  {
+    "id": "upload",
+    "order": 118,
+    "word": "upload",
+    "pos": "fiil / isim",
+    "meaning": "yüklemek (internete); yükleme",
+    "sentences": [
+      {
+        "en": "I will ___ the photos to the shared folder.",
+        "answer": "upload",
+        "tr": "Fotoğrafları ortak klasöre yükleyeceğim."
+      },
+      {
+        "en": "The video took ten minutes to ___.",
+        "answer": "upload",
+        "tr": "Videonun yüklenmesi on dakika sürdü."
+      },
+      {
+        "en": "She ___ her homework to the school website.",
+        "answer": "uploaded",
+        "tr": "Ödevini okulun internet sitesine yükledi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "upload sth to",
+        "en": "Upload the file to the website.",
+        "tr": "Dosyayı internet sitesine yükle."
+      },
+      {
+        "pattern": "upload speed",
+        "en": "My upload speed is very slow today.",
+        "tr": "Bugün yükleme hızım çok yavaş."
+      }
+    ],
+    "verb": {
+      "v1": "upload",
+      "v2": "uploaded",
+      "v3": "uploaded",
+      "meaning": "yüklemek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "download",
+        "tr": "indirmek"
+      },
+      {
+        "word": "uploader",
+        "tr": "yükleyen kişi"
+      }
+    ]
+  },
+  {
+    "id": "entertainment",
+    "order": 119,
+    "word": "entertainment",
+    "pos": "isim",
+    "meaning": "eğlence",
+    "sentences": [
+      {
+        "en": "Music and movies are my favorite ___.",
+        "answer": "entertainment",
+        "tr": "Müzik ve filmler en sevdiğim eğlencelerdir."
+      },
+      {
+        "en": "The hotel offers live ___ every night.",
+        "answer": "entertainment",
+        "tr": "Otel her akşam canlı eğlence sunuyor."
+      },
+      {
+        "en": "This TV show is good family ___.",
+        "answer": "entertainment",
+        "tr": "Bu televizyon programı iyi bir aile eğlencesi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a form of entertainment",
+        "en": "Video games are a popular form of entertainment.",
+        "tr": "Video oyunları popüler bir eğlence şeklidir."
+      },
+      {
+        "pattern": "entertainment industry",
+        "en": "He wants to work in the entertainment industry.",
+        "tr": "Eğlence sektöründe çalışmak istiyor."
+      }
+    ],
+    "verb": {
+      "v1": "entertain",
+      "v2": "entertained",
+      "v3": "entertained",
+      "meaning": "eğlendirmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "entertain",
+        "tr": "eğlendirmek"
+      },
+      {
+        "word": "entertaining",
+        "tr": "eğlenceli"
+      }
+    ]
+  },
+  {
+    "id": "protect",
+    "order": 120,
+    "word": "protect",
+    "pos": "fiil",
+    "meaning": "korumak",
+    "sentences": [
+      {
+        "en": "A helmet can ___ your head.",
+        "answer": "protect",
+        "tr": "Bir kask kafanı koruyabilir."
+      },
+      {
+        "en": "Parents ___ their children from danger.",
+        "answer": "protect",
+        "tr": "Anne babalar çocuklarını tehlikeden korur."
+      },
+      {
+        "en": "She ___ her phone with a strong case.",
+        "answer": "protected",
+        "tr": "Telefonunu sağlam bir kılıfla korudu."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "protect sb from sth",
+        "en": "Sunscreen protects your skin from the sun.",
+        "tr": "Güneş kremi cildini güneşten korur."
+      },
+      {
+        "pattern": "protect the environment",
+        "en": "We must protect the environment.",
+        "tr": "Çevreyi korumalıyız."
+      }
+    ],
+    "verb": {
+      "v1": "protect",
+      "v2": "protected",
+      "v3": "protected",
+      "meaning": "korumak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "protection",
+        "tr": "koruma"
+      },
+      {
+        "word": "protective",
+        "tr": "koruyucu"
+      }
+    ]
+  },
+  {
+    "id": "despite",
+    "order": 121,
+    "word": "despite",
+    "pos": "edat",
+    "meaning": "-e rağmen",
+    "sentences": [
+      {
+        "en": "We played football ___ the rain.",
+        "answer": "despite",
+        "tr": "Yağmura rağmen futbol oynadık."
+      },
+      {
+        "en": "___ being tired, he finished his homework.",
+        "answer": "Despite",
+        "tr": "Yorgun olmasına rağmen ödevini bitirdi."
+      },
+      {
+        "en": "She passed the exam ___ her fear.",
+        "answer": "despite",
+        "tr": "Korkusuna rağmen sınavı geçti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "despite + noun",
+        "en": "Despite the cold, we went swimming.",
+        "tr": "Soğuğa rağmen yüzmeye gittik."
+      },
+      {
+        "pattern": "despite + -ing",
+        "en": "Despite feeling sick, she went to school.",
+        "tr": "Hasta hissetmesine rağmen okula gitti."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "in spite of",
+        "tr": "-e rağmen (aynı anlam)"
+      },
+      {
+        "word": "although",
+        "tr": "-diği halde (bağlaç)"
+      }
+    ]
+  },
+  {
+    "id": "safer",
+    "order": 122,
+    "word": "safer",
+    "pos": "sıfat (karşılaştırma)",
+    "meaning": "daha güvenli",
+    "sentences": [
+      {
+        "en": "Walking is ___ than riding a bike on this road.",
+        "answer": "safer",
+        "tr": "Bu yolda yürümek bisiklete binmekten daha güvenli."
+      },
+      {
+        "en": "This area is much ___ at night now.",
+        "answer": "safer",
+        "tr": "Bu bölge artık geceleri çok daha güvenli."
+      },
+      {
+        "en": "Wearing a seat belt makes the car ___.",
+        "answer": "safer",
+        "tr": "Emniyet kemeri takmak arabayı daha güvenli yapar."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "safer than",
+        "en": "Planes are safer than cars.",
+        "tr": "Uçaklar arabalardan daha güvenlidir."
+      },
+      {
+        "pattern": "feel safer",
+        "en": "I feel safer with my friends nearby.",
+        "tr": "Arkadaşlarım yakındayken kendimi daha güvende hissediyorum."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "safe",
+        "tr": "güvenli"
+      },
+      {
+        "word": "safest",
+        "tr": "en güvenli"
+      }
+    ]
+  },
+  {
+    "id": "horrify",
+    "order": 123,
+    "word": "horrify",
+    "pos": "fiil",
+    "meaning": "dehşete düşürmek",
+    "sentences": [
+      {
+        "en": "The news about the fire will ___ everyone.",
+        "answer": "horrify",
+        "tr": "Yangın haberi herkesi dehşete düşürecek."
+      },
+      {
+        "en": "The dirty kitchen ___ the guests.",
+        "answer": "horrified",
+        "tr": "Kirli mutfak misafirleri dehşete düşürdü."
+      },
+      {
+        "en": "Violent films ___ some people.",
+        "answer": "horrify",
+        "tr": "Şiddet dolu filmler bazı insanları dehşete düşürür."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "horrify sb",
+        "en": "The loud scream horrified the whole street.",
+        "tr": "Yüksek çığlık bütün sokağı dehşete düşürdü."
+      },
+      {
+        "pattern": "be horrified by",
+        "en": "I was horrified by the accident.",
+        "tr": "Kazadan dehşete düştüm."
+      }
+    ],
+    "verb": {
+      "v1": "horrify",
+      "v2": "horrified",
+      "v3": "horrified",
+      "meaning": "dehşete düşürmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "horror",
+        "tr": "dehşet; korku"
+      },
+      {
+        "word": "horrible",
+        "tr": "korkunç, berbat"
+      }
+    ]
+  },
+  {
+    "id": "immune",
+    "order": 124,
+    "word": "immune",
+    "pos": "sıfat",
+    "meaning": "bağışık, dokunulmaz",
+    "sentences": [
+      {
+        "en": "Vaccines make you ___ to some diseases.",
+        "answer": "immune",
+        "tr": "Aşılar seni bazı hastalıklara karşı bağışık yapar."
+      },
+      {
+        "en": "She is ___ to the cold, so she never gets sick.",
+        "answer": "immune",
+        "tr": "Soğuğa karşı bağışık, o yüzden hiç hasta olmaz."
+      },
+      {
+        "en": "Some people are ___ to this virus.",
+        "answer": "immune",
+        "tr": "Bazı insanlar bu virüse karşı bağışıktır."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "immune to",
+        "en": "Some bacteria are immune to medicine.",
+        "tr": "Bazı bakteriler ilaçlara karşı bağışıktır."
+      },
+      {
+        "pattern": "immune system",
+        "en": "Sleep helps your immune system.",
+        "tr": "Uyku bağışıklık sistemine yardımcı olur."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "immunity",
+        "tr": "bağışıklık"
+      },
+      {
+        "word": "immunize",
+        "tr": "bağışıklık kazandırmak"
+      }
+    ]
+  },
+  {
+    "id": "separately",
+    "order": 125,
+    "word": "separately",
+    "pos": "zarf",
+    "meaning": "ayrı ayrı, ayrı olarak",
+    "sentences": [
+      {
+        "en": "Please pay ___ for each drink.",
+        "answer": "separately",
+        "tr": "Lütfen her içecek için ayrı ayrı ödeyin."
+      },
+      {
+        "en": "We arrived ___ because of the traffic.",
+        "answer": "separately",
+        "tr": "Trafik yüzünden ayrı ayrı geldik."
+      },
+      {
+        "en": "The teacher talked to each student ___.",
+        "answer": "separately",
+        "tr": "Öğretmen her öğrenciyle ayrı ayrı konuştu."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "pack separately",
+        "en": "Pack the shoes separately from your clothes.",
+        "tr": "Ayakkabıları kıyafetlerinden ayrı paketle."
+      },
+      {
+        "pattern": "live separately",
+        "en": "They live separately now.",
+        "tr": "Şimdi ayrı yaşıyorlar."
+      }
+    ],
+    "verb": {
+      "v1": "separate",
+      "v2": "separated",
+      "v3": "separated",
+      "meaning": "ayırmak",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "separate",
+        "tr": "ayrı; ayırmak"
+      },
+      {
+        "word": "separation",
+        "tr": "ayrılık"
+      }
+    ]
+  },
+  {
+    "id": "reasons",
+    "order": 126,
+    "word": "reasons",
+    "pos": "isim (çoğul)",
+    "meaning": "nedenler, sebepler",
+    "sentences": [
+      {
+        "en": "There are many ___ to learn English.",
+        "answer": "reasons",
+        "tr": "İngilizce öğrenmek için birçok neden var."
+      },
+      {
+        "en": "Give me three ___ for your answer.",
+        "answer": "reasons",
+        "tr": "Cevabın için bana üç sebep söyle."
+      },
+      {
+        "en": "He left early for personal ___.",
+        "answer": "reasons",
+        "tr": "Kişisel sebeplerle erken ayrıldı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "reasons for",
+        "en": "What are the reasons for the delay?",
+        "tr": "Gecikmenin nedenleri neler?"
+      },
+      {
+        "pattern": "for several reasons",
+        "en": "I stayed home for several reasons.",
+        "tr": "Birkaç nedenden dolayı evde kaldım."
+      }
+    ],
+    "verb": {
+      "v1": "reason",
+      "v2": "reasoned",
+      "v3": "reasoned",
+      "meaning": "akıl yürütmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "reason",
+        "tr": "neden (tekil)"
+      },
+      {
+        "word": "reasonable",
+        "tr": "makul"
+      }
+    ]
+  },
+  {
+    "id": "multiply",
+    "order": 127,
+    "word": "multiply",
+    "pos": "fiil",
+    "meaning": "çarpmak; çoğalmak",
+    "sentences": [
+      {
+        "en": "Please ___ five by six.",
+        "answer": "multiply",
+        "tr": "Lütfen beşi altıyla çarp."
+      },
+      {
+        "en": "Bacteria ___ very fast in warm places.",
+        "answer": "multiply",
+        "tr": "Bakteriler sıcak yerlerde çok hızlı çoğalır."
+      },
+      {
+        "en": "If you ___ ten by ten, you get one hundred.",
+        "answer": "multiply",
+        "tr": "On ile onu çarparsan yüz elde edersin."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "multiply by",
+        "en": "Multiply this number by two.",
+        "tr": "Bu sayıyı ikiyle çarp."
+      },
+      {
+        "pattern": "multiply quickly",
+        "en": "Rabbits multiply quickly in spring.",
+        "tr": "Tavşanlar ilkbaharda çabuk çoğalır."
+      }
+    ],
+    "verb": {
+      "v1": "multiply",
+      "v2": "multiplied",
+      "v3": "multiplied",
+      "meaning": "çarpmak; çoğalmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "multiplication",
+        "tr": "çarpma işlemi"
+      },
+      {
+        "word": "—",
+        "tr": "Zıt anlamlısı: divide"
+      }
+    ]
+  },
+  {
+    "id": "managing",
+    "order": 128,
+    "word": "manage",
+    "pos": "fiil",
+    "meaning": "başarmak; yönetmek; idare etmek",
+    "sentences": [
+      {
+        "en": "She ___ to finish all her homework before dinner.",
+        "answer": "managed",
+        "tr": "Akşam yemeğinden önce bütün ödevini bitirmeyi başardı."
+      },
+      {
+        "en": "He ___ a small shop with his father.",
+        "answer": "manages",
+        "tr": "Babasıyla küçük bir dükkân işletiyor."
+      },
+      {
+        "en": "I can't ___ without my phone.",
+        "answer": "manage",
+        "tr": "Telefonum olmadan idare edemem."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "manage to do",
+        "en": "We managed to catch the last bus.",
+        "tr": "Son otobüse yetişmeyi başardık."
+      },
+      {
+        "pattern": "manage a team",
+        "en": "She manages a team of five people.",
+        "tr": "Beş kişilik bir ekibi yönetiyor."
+      }
+    ],
+    "verb": {
+      "v1": "manage",
+      "v2": "managed",
+      "v3": "managed",
+      "meaning": "başarmak; yönetmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "manager",
+        "tr": "yönetici"
+      },
+      {
+        "word": "management",
+        "tr": "yönetim"
+      }
+    ]
+  },
+  {
+    "id": "scroll",
+    "order": 129,
+    "word": "scroll",
+    "pos": "fiil / isim",
+    "meaning": "kaydırmak; parşömen, tomar",
+    "sentences": [
+      {
+        "en": "I ___ through my phone before bed.",
+        "answer": "scroll",
+        "tr": "Yatmadan önce telefonumda kaydırıp duruyorum."
+      },
+      {
+        "en": "Please ___ down to see more photos.",
+        "answer": "scroll",
+        "tr": "Daha fazla fotoğraf görmek için lütfen aşağı kaydır."
+      },
+      {
+        "en": "The museum has an old ___ from Egypt.",
+        "answer": "scroll",
+        "tr": "Müzede Mısır'dan eski bir parşömen var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "scroll down",
+        "en": "Scroll down to read the whole page.",
+        "tr": "Sayfanın tamamını okumak için aşağı kaydır."
+      },
+      {
+        "pattern": "scroll through",
+        "en": "She scrolled through the messages quickly.",
+        "tr": "Mesajlara hızlıca göz gezdirdi."
+      }
+    ],
+    "verb": {
+      "v1": "scroll",
+      "v2": "scrolled",
+      "v3": "scrolled",
+      "meaning": "kaydırmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "scroll bar",
+        "tr": "kaydırma çubuğu"
+      },
+      {
+        "word": "scrolling",
+        "tr": "kaydırma"
+      }
+    ]
+  },
+  {
+    "id": "recent",
+    "order": 130,
+    "word": "recent",
+    "pos": "sıfat",
+    "meaning": "yakın zamanlı, son",
+    "sentences": [
+      {
+        "en": "Have you seen his ___ photos?",
+        "answer": "recent",
+        "tr": "Onun son fotoğraflarını gördün mü?"
+      },
+      {
+        "en": "In ___ years, phones have become faster.",
+        "answer": "recent",
+        "tr": "Son yıllarda telefonlar daha hızlı oldu."
+      },
+      {
+        "en": "This is a ___ news story from today.",
+        "answer": "recent",
+        "tr": "Bu, bugünden yeni bir haber."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "recent news",
+        "en": "Have you heard the recent news?",
+        "tr": "Son haberleri duydun mu?"
+      },
+      {
+        "pattern": "in recent years",
+        "en": "Prices have gone up in recent years.",
+        "tr": "Son yıllarda fiyatlar yükseldi."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "recently",
+        "tr": "yakın zamanda"
+      },
+      {
+        "word": "—",
+        "tr": "Eş anlamlısı: latest"
+      }
+    ]
   }
 ]
