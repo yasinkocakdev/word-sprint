@@ -109,8 +109,9 @@ function warnAnswers(w, id) {
   const prefixes = forms.filter(isText).flatMap((f) => f.toLowerCase().split(/[ /]/)).map((f) => f.slice(0, 3));
   w.sentences.forEach((s, n) => {
     if (!isText(s.answer)) return;
-    const a = s.answer.toLowerCase().slice(0, 3);
-    if (!prefixes.includes(a)) warn(id, `sentences[${n}].answer "${s.answer}" does not look like "${w.word}"`);
+    // Compare word by word, so phrases like "a cash point" are matched too.
+    const answerPrefixes = s.answer.toLowerCase().split(/[ /]/).map((f) => f.slice(0, 3));
+    if (!answerPrefixes.some((a) => prefixes.includes(a))) warn(id, `sentences[${n}].answer "${s.answer}" does not look like "${w.word}"`);
   });
 }
 
