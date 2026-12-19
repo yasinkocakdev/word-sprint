@@ -1,0 +1,11 @@
+# Private working notes (never commit)
+CLAUDE.md
+PROGRESS.md
+
+# Local reference material
+reference/
+
+# Tooling
+node_modules/
+.wrangler/
+.DS_Store

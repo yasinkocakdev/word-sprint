@@ -1,0 +1,8 @@
+{
+  "name": "word-sprint",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.js && node tests/validate-data.js"
+  }
+}
