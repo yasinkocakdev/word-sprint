@@ -28922,5 +28922,2663 @@
         "tr": "trafik sıkışıklığı"
       }
     ]
+  },
+  {
+    "id": "cabbage",
+    "order": 581,
+    "word": "cabbage",
+    "pos": "isim",
+    "meaning": "lahana",
+    "sentences": [
+      {
+        "en": "Coleslaw is made from thin pieces of raw ___.",
+        "answer": "cabbage",
+        "tr": "Coleslaw, ince doğranmış çiğ lahanadan yapılır."
+      },
+      {
+        "en": "A ___ is a round green vegetable with many layers of leaves.",
+        "answer": "cabbage",
+        "tr": "Lahana, birçok yaprak katmanı olan yuvarlak yeşil bir sebzedir."
+      },
+      {
+        "en": "My mother cooked ___ rolls filled with rice and meat.",
+        "answer": "cabbage",
+        "tr": "Annem pirinç ve etle doldurulmuş lahana sarması yaptı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "cabbage soup",
+        "en": "We had hot cabbage soup for dinner.",
+        "tr": "Akşam yemeğinde sıcak lahana çorbası içtik."
+      },
+      {
+        "pattern": "a head of cabbage",
+        "en": "She bought a head of cabbage at the market.",
+        "tr": "Pazardan bir baş lahana aldı."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "red cabbage",
+        "tr": "kırmızı lahana"
+      },
+      {
+        "word": "cauliflower",
+        "tr": "karnabahar"
+      }
+    ]
+  },
+  {
+    "id": "peas",
+    "order": 582,
+    "word": "peas",
+    "pos": "isim (çoğul)",
+    "meaning": "bezelye",
+    "sentences": [
+      {
+        "en": "Sweet ___ grow inside a long green pod.",
+        "answer": "peas",
+        "tr": "Tatlı bezelyeler uzun yeşil bir kabuğun içinde büyür."
+      },
+      {
+        "en": "The farmer opened the pod and showed us the small green ___ inside.",
+        "answer": "peas",
+        "tr": "Çiftçi kabuğu açtı ve bize içindeki küçük yeşil bezelyeleri gösterdi."
+      },
+      {
+        "en": "They look exactly the same, like two ___ in a pod.",
+        "answer": "peas",
+        "tr": "Tıpatıp aynı görünüyorlar, bir kabuktaki iki bezelye gibi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a bowl of peas",
+        "en": "He ate a bowl of peas with his rice.",
+        "tr": "Pilavının yanında bir kase bezelye yedi."
+      },
+      {
+        "pattern": "frozen peas",
+        "en": "We keep frozen peas in the freezer.",
+        "tr": "Dondurucuda donmuş bezelye bulunduruyoruz."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "pea",
+        "tr": "bezelye tanesi"
+      },
+      {
+        "word": "pod",
+        "tr": "bezelye kabuğu"
+      }
+    ]
+  },
+  {
+    "id": "pear",
+    "order": 583,
+    "word": "pear",
+    "pos": "isim",
+    "meaning": "armut",
+    "sentences": [
+      {
+        "en": "A ___ is wide at the bottom and narrow at the top.",
+        "answer": "pear",
+        "tr": "Armut altta geniş, üstte dardır."
+      },
+      {
+        "en": "Which fruit is wider at the bottom: an apple or a ___?",
+        "answer": "pear",
+        "tr": "Hangi meyve altta daha geniştir: elma mı armut mu?"
+      },
+      {
+        "en": "He drew a ___ with a thin stem and a round bottom.",
+        "answer": "pear",
+        "tr": "İnce saplı ve yuvarlak tabanlı bir armut çizdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a ripe pear",
+        "en": "This ripe pear is soft and very sweet.",
+        "tr": "Bu olgun armut yumuşak ve çok tatlı."
+      },
+      {
+        "pattern": "pear juice",
+        "en": "My little sister loves pear juice.",
+        "tr": "Küçük kız kardeşim armut suyuna bayılıyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "pears",
+        "tr": "armutlar"
+      },
+      {
+        "word": "apple",
+        "tr": "elma"
+      }
+    ]
+  },
+  {
+    "id": "magnificent",
+    "order": 584,
+    "word": "magnificent",
+    "pos": "sıfat",
+    "meaning": "muhteşem, görkemli",
+    "sentences": [
+      {
+        "en": "The king lived in a ___ palace with a hundred rooms.",
+        "answer": "magnificent",
+        "tr": "Kral, yüz odalı muhteşem bir sarayda yaşıyordu."
+      },
+      {
+        "en": "The orchestra gave a ___ performance, and everyone stood up and clapped.",
+        "answer": "magnificent",
+        "tr": "Orkestra muhteşem bir performans sergiledi ve herkes ayağa kalkıp alkışladı."
+      },
+      {
+        "en": "The view from the mountain was ___, grand and beautiful beyond words.",
+        "answer": "magnificent",
+        "tr": "Dağdan manzara muhteşemdi, anlatılamayacak kadar görkemli ve güzeldi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a magnificent view",
+        "en": "The hotel room has a magnificent view of the sea.",
+        "tr": "Otel odasından denizin muhteşem bir manzarası var."
+      },
+      {
+        "pattern": "look magnificent",
+        "en": "The old castle looks magnificent at night.",
+        "tr": "Eski kale geceleri muhteşem görünüyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "magnificence",
+        "tr": "görkem"
+      },
+      {
+        "word": "splendid",
+        "tr": "şahane"
+      }
+    ]
+  },
+  {
+    "id": "spoon",
+    "order": 585,
+    "word": "spoon",
+    "pos": "isim",
+    "meaning": "kaşık",
+    "sentences": [
+      {
+        "en": "I use a ___ to eat soup.",
+        "answer": "spoon",
+        "tr": "Çorba içmek için kaşık kullanırım."
+      },
+      {
+        "en": "Stir the tea with a small ___.",
+        "answer": "spoon",
+        "tr": "Çayı küçük bir kaşıkla karıştır."
+      },
+      {
+        "en": "She ate her cereal with a big ___.",
+        "answer": "spoon",
+        "tr": "Mısır gevreğini büyük bir kaşıkla yedi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a spoon of sugar",
+        "en": "Add a spoon of sugar to the milk.",
+        "tr": "Süte bir kaşık şeker ekle."
+      },
+      {
+        "pattern": "spoon and fork",
+        "en": "Put a spoon and a fork next to each plate.",
+        "tr": "Her tabağın yanına bir kaşık ve bir çatal koy."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "teaspoon",
+        "tr": "çay kaşığı"
+      },
+      {
+        "word": "fork",
+        "tr": "çatal"
+      }
+    ]
+  },
+  {
+    "id": "sofa",
+    "order": 586,
+    "word": "sofa",
+    "pos": "isim",
+    "meaning": "kanepe",
+    "sentences": [
+      {
+        "en": "The ___ has room for three people, but an armchair has room for one.",
+        "answer": "sofa",
+        "tr": "Kanepede üç kişilik yer var ama koltukta bir kişilik yer var."
+      },
+      {
+        "en": "My cat sleeps on the ___ all day.",
+        "answer": "sofa",
+        "tr": "Kedim bütün gün kanepede uyuyor."
+      },
+      {
+        "en": "We sat on the ___ and watched a film together.",
+        "answer": "sofa",
+        "tr": "Kanepede oturup birlikte bir film izledik."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "sit on the sofa",
+        "en": "Please sit on the sofa and wait for me.",
+        "tr": "Lütfen kanepeye otur ve beni bekle."
+      },
+      {
+        "pattern": "a comfortable sofa",
+        "en": "They bought a comfortable sofa for the living room.",
+        "tr": "Oturma odası için rahat bir kanepe aldılar."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "couch",
+        "tr": "kanepe (günlük)"
+      },
+      {
+        "word": "armchair",
+        "tr": "koltuk"
+      }
+    ]
+  },
+  {
+    "id": "refrigerator",
+    "order": 587,
+    "word": "refrigerator",
+    "pos": "isim",
+    "meaning": "buzdolabı",
+    "sentences": [
+      {
+        "en": "The ___ keeps food cold so it stays fresh.",
+        "answer": "refrigerator",
+        "tr": "Buzdolabı yiyecekleri soğuk tutar, böylece taze kalırlar."
+      },
+      {
+        "en": "The ___ is the big kitchen machine that keeps milk and cheese cold.",
+        "answer": "refrigerator",
+        "tr": "Buzdolabı, sütü ve peyniri soğuk tutan büyük mutfak makinesidir."
+      },
+      {
+        "en": "Our old ___ makes a loud noise at night.",
+        "answer": "refrigerator",
+        "tr": "Eski buzdolabımız geceleri yüksek ses çıkarıyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "put in the refrigerator",
+        "en": "Put the butter in the refrigerator after breakfast.",
+        "tr": "Kahvaltıdan sonra tereyağını buzdolabına koy."
+      },
+      {
+        "pattern": "open the refrigerator",
+        "en": "Don't keep the refrigerator open for too long.",
+        "tr": "Buzdolabının kapağını çok uzun süre açık tutma."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "fridge",
+        "tr": "buzdolabı (kısa, günlük)"
+      },
+      {
+        "word": "freezer",
+        "tr": "dondurucu"
+      }
+    ]
+  },
+  {
+    "id": "shower",
+    "order": 588,
+    "word": "shower",
+    "pos": "isim / fiil",
+    "meaning": "duş; duş almak",
+    "sentences": [
+      {
+        "en": "I take a ___ every morning before school.",
+        "answer": "shower",
+        "tr": "Her sabah okuldan önce duş alırım."
+      },
+      {
+        "en": "The water in the ___ was too hot, so I turned the handle.",
+        "answer": "shower",
+        "tr": "Duştaki su çok sıcaktı, o yüzden kolu çevirdim."
+      },
+      {
+        "en": "She ___ and got dressed in ten minutes.",
+        "answer": "showered",
+        "tr": "Duş aldı ve on dakikada giyindi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "take a shower",
+        "en": "I always take a shower after football practice.",
+        "tr": "Futbol antrenmanından sonra her zaman duş alırım."
+      },
+      {
+        "pattern": "shower gel",
+        "en": "This shower gel smells like lemon.",
+        "tr": "Bu duş jeli limon gibi kokuyor."
+      }
+    ],
+    "verb": {
+      "v1": "shower",
+      "v2": "showered",
+      "v3": "showered",
+      "meaning": "duş almak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "showers",
+        "tr": "duşlar; sağanak"
+      },
+      {
+        "word": "bath",
+        "tr": "banyo"
+      }
+    ]
+  },
+  {
+    "id": "towel",
+    "order": 589,
+    "word": "towel",
+    "pos": "isim",
+    "meaning": "havlu",
+    "sentences": [
+      {
+        "en": "After swimming, I dried myself with a ___.",
+        "answer": "towel",
+        "tr": "Yüzdükten sonra kendimi bir havluyla kuruladım."
+      },
+      {
+        "en": "Please bring a clean ___ to the bathroom.",
+        "answer": "towel",
+        "tr": "Lütfen banyoya temiz bir havlu getir."
+      },
+      {
+        "en": "She wrapped a ___ around her wet hair.",
+        "answer": "towel",
+        "tr": "Islak saçlarının etrafına bir havlu sardı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a beach towel",
+        "en": "Don't forget your beach towel and sunscreen.",
+        "tr": "Plaj havluyu ve güneş kremini unutma."
+      },
+      {
+        "pattern": "dry with a towel",
+        "en": "Dry your hands with a towel.",
+        "tr": "Ellerini bir havluyla kurula."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "towels",
+        "tr": "havlular"
+      },
+      {
+        "word": "bathroom",
+        "tr": "banyo"
+      }
+    ]
+  },
+  {
+    "id": "curtain",
+    "order": 590,
+    "word": "curtain",
+    "pos": "isim",
+    "meaning": "perde",
+    "sentences": [
+      {
+        "en": "Close the ___, because the sun is too bright.",
+        "answer": "curtain",
+        "tr": "Perdeyi kapat, çünkü güneş çok parlak."
+      },
+      {
+        "en": "She opened the ___ and let the morning light in.",
+        "answer": "curtains",
+        "tr": "Perdeleri açtı ve sabah ışığını içeri aldı."
+      },
+      {
+        "en": "The cat hid behind the long ___ in the living room.",
+        "answer": "curtain",
+        "tr": "Kedi oturma odasındaki uzun perdenin arkasına saklandı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "draw the curtains",
+        "en": "Please draw the curtains before the film starts.",
+        "tr": "Lütfen film başlamadan önce perdeleri çek."
+      },
+      {
+        "pattern": "hang a curtain",
+        "en": "Dad will hang a new curtain in my room.",
+        "tr": "Babam odama yeni bir perde asacak."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "curtains",
+        "tr": "perdeler"
+      },
+      {
+        "word": "window",
+        "tr": "pencere"
+      }
+    ]
+  },
+  {
+    "id": "armchair",
+    "order": 591,
+    "word": "armchair",
+    "pos": "isim",
+    "meaning": "koltuk",
+    "sentences": [
+      {
+        "en": "Grandpa reads his newspaper in his favorite ___.",
+        "answer": "armchair",
+        "tr": "Dedem gazetesini en sevdiği koltukta okur."
+      },
+      {
+        "en": "An ___ is a comfortable chair with arms.",
+        "answer": "armchair",
+        "tr": "Koltuk, kolçakları olan rahat bir sandalyedir."
+      },
+      {
+        "en": "There is an old ___ next to the window.",
+        "answer": "armchair",
+        "tr": "Pencerenin yanında eski bir koltuk var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "sit in an armchair",
+        "en": "She likes to sit in an armchair with a good book.",
+        "tr": "İyi bir kitapla koltukta oturmayı sever."
+      },
+      {
+        "pattern": "a leather armchair",
+        "en": "They have a brown leather armchair in the office.",
+        "tr": "Ofislerinde kahverengi bir deri koltuk var."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "chair",
+        "tr": "sandalye"
+      },
+      {
+        "word": "sofa",
+        "tr": "kanepe"
+      }
+    ]
+  },
+  {
+    "id": "bathtub",
+    "order": 592,
+    "word": "bathtub",
+    "pos": "isim",
+    "meaning": "küvet",
+    "sentences": [
+      {
+        "en": "She filled the ___ with warm water and soap bubbles.",
+        "answer": "bathtub",
+        "tr": "Küveti ılık su ve sabun köpüğüyle doldurdu."
+      },
+      {
+        "en": "Never leave a baby alone in the ___.",
+        "answer": "bathtub",
+        "tr": "Bir bebeği asla küvette yalnız bırakma."
+      },
+      {
+        "en": "I like to lie in the ___ and relax after a long day.",
+        "answer": "bathtub",
+        "tr": "Uzun bir günün ardından küvette uzanıp dinlenmeyi severim."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "fill the bathtub",
+        "en": "Fill the bathtub with hot water.",
+        "tr": "Küveti sıcak suyla doldur."
+      },
+      {
+        "pattern": "a bathtub and a shower",
+        "en": "The new flat has a bathtub and a shower.",
+        "tr": "Yeni dairede hem küvet hem duş var."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "bath",
+        "tr": "banyo yapma"
+      },
+      {
+        "word": "bathroom",
+        "tr": "banyo odası"
+      }
+    ]
+  },
+  {
+    "id": "blanket",
+    "order": 593,
+    "word": "blanket",
+    "pos": "isim",
+    "meaning": "battaniye",
+    "sentences": [
+      {
+        "en": "It is cold tonight, so bring an extra ___.",
+        "answer": "blanket",
+        "tr": "Bu gece hava soğuk, o yüzden fazladan bir battaniye getir."
+      },
+      {
+        "en": "The baby was sleeping under a soft ___.",
+        "answer": "blanket",
+        "tr": "Bebek yumuşak bir battaniyenin altında uyuyordu."
+      },
+      {
+        "en": "We spread a ___ on the grass for our picnic.",
+        "answer": "blanket",
+        "tr": "Pikniğimiz için çimlerin üzerine bir battaniye serdik."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "wrap in a blanket",
+        "en": "He wrapped himself in a warm blanket.",
+        "tr": "Kendini sıcak bir battaniyeye sardı."
+      },
+      {
+        "pattern": "a wool blanket",
+        "en": "My grandmother made me a wool blanket.",
+        "tr": "Büyükannem bana yünden bir battaniye yaptı."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "blankets",
+        "tr": "battaniyeler"
+      },
+      {
+        "word": "pillow",
+        "tr": "yastık"
+      }
+    ]
+  },
+  {
+    "id": "carpet",
+    "order": 594,
+    "word": "carpet",
+    "pos": "isim",
+    "meaning": "halı",
+    "sentences": [
+      {
+        "en": "There is a red ___ on the living room floor.",
+        "answer": "carpet",
+        "tr": "Oturma odasının zemininde kırmızı bir halı var."
+      },
+      {
+        "en": "The dog made a mess on the new ___.",
+        "answer": "carpet",
+        "tr": "Köpek yeni halının üzerini batırdı."
+      },
+      {
+        "en": "We need to vacuum the ___ every week.",
+        "answer": "carpet",
+        "tr": "Halıyı her hafta elektrikli süpürgeyle temizlememiz gerekiyor."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a thick carpet",
+        "en": "The thick carpet keeps our feet warm in winter.",
+        "tr": "Kalın halı kışın ayaklarımızı sıcak tutuyor."
+      },
+      {
+        "pattern": "clean the carpet",
+        "en": "Mom cleaned the carpet before the guests came.",
+        "tr": "Annem misafirler gelmeden önce halıyı temizledi."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "rug",
+        "tr": "kilim; küçük halı"
+      },
+      {
+        "word": "floor",
+        "tr": "zemin"
+      }
+    ]
+  },
+  {
+    "id": "microwave-oven",
+    "order": 595,
+    "word": "microwave oven",
+    "pos": "isim",
+    "meaning": "mikrodalga fırın",
+    "sentences": [
+      {
+        "en": "She heated the soup in the ___.",
+        "answer": "microwave oven",
+        "tr": "Çorbayı mikrodalga fırında ısıttı."
+      },
+      {
+        "en": "A ___ warms food very quickly.",
+        "answer": "microwave oven",
+        "tr": "Mikrodalga fırın yiyecekleri çok hızlı ısıtır."
+      },
+      {
+        "en": "Never put metal spoons in the ___.",
+        "answer": "microwave oven",
+        "tr": "Mikrodalga fırına asla metal kaşık koyma."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "use a microwave oven",
+        "en": "I use the microwave oven to make popcorn.",
+        "tr": "Patlamış mısır yapmak için mikrodalga fırını kullanırım."
+      },
+      {
+        "pattern": "heat in the microwave oven",
+        "en": "Heat the pizza in the microwave oven for one minute.",
+        "tr": "Pizzayı mikrodalga fırında bir dakika ısıt."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "microwave",
+        "tr": "mikrodalga"
+      },
+      {
+        "word": "oven",
+        "tr": "fırın"
+      }
+    ]
+  },
+  {
+    "id": "pillow",
+    "order": 596,
+    "word": "pillow",
+    "pos": "isim",
+    "meaning": "yastık",
+    "sentences": [
+      {
+        "en": "I can't sleep without my soft ___.",
+        "answer": "pillow",
+        "tr": "Yumuşak yastığım olmadan uyuyamam."
+      },
+      {
+        "en": "She put a ___ under her head and closed her eyes.",
+        "answer": "pillow",
+        "tr": "Başının altına bir yastık koydu ve gözlerini kapadı."
+      },
+      {
+        "en": "The kids had a ___ fight in the bedroom.",
+        "answer": "pillow",
+        "tr": "Çocuklar yatak odasında yastık savaşı yaptı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a soft pillow",
+        "en": "This hotel gives guests a soft pillow.",
+        "tr": "Bu otel misafirlerine yumuşak bir yastık verir."
+      },
+      {
+        "pattern": "hug a pillow",
+        "en": "He sleeps while he hugs a pillow.",
+        "tr": "Bir yastığa sarılarak uyuyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "pillowcase",
+        "tr": "yastık kılıfı"
+      },
+      {
+        "word": "blanket",
+        "tr": "battaniye"
+      }
+    ]
+  },
+  {
+    "id": "countryside",
+    "order": 597,
+    "word": "countryside",
+    "pos": "isim",
+    "meaning": "kırsal bölge, kır",
+    "sentences": [
+      {
+        "en": "We spent the weekend in the ___, far from the city.",
+        "answer": "countryside",
+        "tr": "Hafta sonunu şehirden uzakta, kırsalda geçirdik."
+      },
+      {
+        "en": "The ___ is quiet and green in spring.",
+        "answer": "countryside",
+        "tr": "Kırsal bölge ilkbaharda sessiz ve yeşildir."
+      },
+      {
+        "en": "I love walking in the ___ with my dog.",
+        "answer": "countryside",
+        "tr": "Köpeğimle kırlarda yürümeyi çok severim."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "live in the countryside",
+        "en": "My grandparents live in the countryside.",
+        "tr": "Büyükanne ve büyükbabam kırsalda yaşıyor."
+      },
+      {
+        "pattern": "beautiful countryside",
+        "en": "The train goes through beautiful countryside.",
+        "tr": "Tren çok güzel kırsal bölgelerden geçiyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "country",
+        "tr": "ülke; kır"
+      },
+      {
+        "word": "city",
+        "tr": "şehir"
+      }
+    ]
+  },
+  {
+    "id": "parsley",
+    "order": 598,
+    "word": "parsley",
+    "pos": "isim",
+    "meaning": "maydanoz",
+    "sentences": [
+      {
+        "en": "Add some chopped ___ on top of the soup.",
+        "answer": "parsley",
+        "tr": "Çorbanın üzerine biraz doğranmış maydanoz ekle."
+      },
+      {
+        "en": "___ is a green herb that people often put on food.",
+        "answer": "Parsley",
+        "tr": "Maydanoz, insanların yemeklerin üzerine sık sık koyduğu yeşil bir otdur."
+      },
+      {
+        "en": "She washed the fresh ___ and cut it into small pieces.",
+        "answer": "parsley",
+        "tr": "Taze maydanozu yıkadı ve küçük parçalara kesti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "fresh parsley",
+        "en": "Fresh parsley makes the salad taste better.",
+        "tr": "Taze maydanoz salatanın tadını güzelleştirir."
+      },
+      {
+        "pattern": "chopped parsley",
+        "en": "Sprinkle chopped parsley over the potatoes.",
+        "tr": "Patateslerin üzerine doğranmış maydanoz serp."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "herb",
+        "tr": "ot; bitki çayı otu"
+      },
+      {
+        "word": "mint",
+        "tr": "nane"
+      }
+    ]
+  },
+  {
+    "id": "grater",
+    "order": 599,
+    "word": "grater",
+    "pos": "isim",
+    "meaning": "rende",
+    "sentences": [
+      {
+        "en": "Use a ___ to make small pieces of cheese.",
+        "answer": "grater",
+        "tr": "Peyniri küçük parçalara ayırmak için rende kullan."
+      },
+      {
+        "en": "I cut my finger on the ___ while making salad.",
+        "answer": "grater",
+        "tr": "Salata yaparken parmağımı rendeyle kestim."
+      },
+      {
+        "en": "A cheese ___ is a kitchen tool with sharp holes.",
+        "answer": "grater",
+        "tr": "Peynir rendesi, keskin deliklere sahip bir mutfak aletidir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a cheese grater",
+        "en": "Pass me the cheese grater, please.",
+        "tr": "Bana peynir rendesini uzatır mısın?"
+      },
+      {
+        "pattern": "use a grater",
+        "en": "You can use a grater for carrots too.",
+        "tr": "Havuç için de rende kullanabilirsin."
+      }
+    ],
+    "verb": {
+      "v1": "grate",
+      "v2": "grated",
+      "v3": "grated",
+      "meaning": "rendelemek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "grate",
+        "tr": "rendelemek"
+      },
+      {
+        "word": "grated cheese",
+        "tr": "rendelenmiş peynir"
+      }
+    ]
+  },
+  {
+    "id": "siblings",
+    "order": 600,
+    "word": "siblings",
+    "pos": "isim (çoğul)",
+    "meaning": "kardeşler",
+    "sentences": [
+      {
+        "en": "I have two ___: an older brother and a younger sister.",
+        "answer": "siblings",
+        "tr": "İki kardeşim var: bir abim ve bir küçük kız kardeşim."
+      },
+      {
+        "en": "Brothers and sisters are called ___.",
+        "answer": "siblings",
+        "tr": "Erkek ve kız kardeşlere \"siblings\" denir."
+      },
+      {
+        "en": "Her ___ often argue about who uses the computer.",
+        "answer": "siblings",
+        "tr": "Kardeşleri bilgisayarı kimin kullanacağı konusunda sık sık tartışır."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "have siblings",
+        "en": "Do you have any siblings?",
+        "tr": "Kardeşin var mı?"
+      },
+      {
+        "pattern": "sibling rivalry",
+        "en": "Sibling rivalry is common in big families.",
+        "tr": "Kardeşler arası rekabet kalabalık ailelerde yaygındır."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "sibling",
+        "tr": "kardeş (tekil)"
+      },
+      {
+        "word": "brother",
+        "tr": "erkek kardeş"
+      }
+    ]
+  },
+  {
+    "id": "retired",
+    "order": 601,
+    "word": "retired",
+    "pos": "sıfat",
+    "meaning": "emekli",
+    "sentences": [
+      {
+        "en": "My grandfather is ___ and spends his days fishing.",
+        "answer": "retired",
+        "tr": "Dedem emekli ve günlerini balık tutarak geçiriyor."
+      },
+      {
+        "en": "A ___ teacher visited our school today.",
+        "answer": "retired",
+        "tr": "Emekli bir öğretmen bugün okulumuzu ziyaret etti."
+      },
+      {
+        "en": "She is ___ now; she stopped working last year.",
+        "answer": "retired",
+        "tr": "Artık emekli; geçen yıl çalışmayı bıraktı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a retired teacher",
+        "en": "My neighbor is a retired teacher.",
+        "tr": "Komşum emekli bir öğretmen."
+      },
+      {
+        "pattern": "be retired",
+        "en": "He has been retired for five years.",
+        "tr": "O beş yıldır emekli."
+      }
+    ],
+    "verb": {
+      "v1": "retire",
+      "v2": "retired",
+      "v3": "retired",
+      "meaning": "emekli olmak",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "retire",
+        "tr": "emekli olmak"
+      },
+      {
+        "word": "retirement",
+        "tr": "emeklilik"
+      }
+    ]
+  },
+  {
+    "id": "polite",
+    "order": 602,
+    "word": "polite",
+    "pos": "sıfat",
+    "meaning": "kibar, nazik, saygılı",
+    "sentences": [
+      {
+        "en": "It is ___ to say thank you.",
+        "answer": "polite",
+        "tr": "Teşekkür etmek kibarlıktır."
+      },
+      {
+        "en": "Be ___ to the old man on the bus.",
+        "answer": "polite",
+        "tr": "Otobüsteki yaşlı adama karşı kibar ol."
+      },
+      {
+        "en": "The waiter was very ___ and helpful.",
+        "answer": "polite",
+        "tr": "Garson çok kibar ve yardımseverdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "polite to sb",
+        "en": "You should always be polite to your teachers.",
+        "tr": "Öğretmenlerine karşı her zaman kibar olmalısın."
+      },
+      {
+        "pattern": "a polite answer",
+        "en": "He gave a polite answer, but he was angry.",
+        "tr": "Kibar bir cevap verdi ama sinirliydi."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "politely",
+        "tr": "kibarca"
+      },
+      {
+        "word": "rude",
+        "tr": "kaba (zıt anlamlısı)"
+      }
+    ]
+  },
+  {
+    "id": "marital-status",
+    "order": 603,
+    "word": "marital status",
+    "pos": "isim",
+    "meaning": "medeni durum",
+    "sentences": [
+      {
+        "en": "On the form, write your name, age, and ___.",
+        "answer": "marital status",
+        "tr": "Formda adını, yaşını ve medeni durumunu yaz."
+      },
+      {
+        "en": "Single, married, and divorced are choices for ___.",
+        "answer": "marital status",
+        "tr": "Bekâr, evli ve boşanmış, medeni durum için seçeneklerdir."
+      },
+      {
+        "en": "Employers should not ask about your ___ in an interview.",
+        "answer": "marital status",
+        "tr": "İşverenler mülakatta medeni durumunu sormamalı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "ask about marital status",
+        "en": "The form will ask about your marital status.",
+        "tr": "Form medeni durumunu soracak."
+      },
+      {
+        "pattern": "marital status",
+        "en": "What is your marital status, single or married?",
+        "tr": "Medeni durumun nedir, bekâr mı evli mi?"
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "married",
+        "tr": "evli"
+      },
+      {
+        "word": "single",
+        "tr": "bekâr"
+      }
+    ]
+  },
+  {
+    "id": "journalist",
+    "order": 604,
+    "word": "journalist",
+    "pos": "isim",
+    "meaning": "gazeteci",
+    "sentences": [
+      {
+        "en": "The ___ asked the mayor three hard questions.",
+        "answer": "journalist",
+        "tr": "Gazeteci belediye başkanına üç zor soru sordu."
+      },
+      {
+        "en": "My cousin is a ___ and writes for a newspaper.",
+        "answer": "journalist",
+        "tr": "Kuzenim gazeteci ve bir gazete için yazıyor."
+      },
+      {
+        "en": "A good ___ must check facts before publishing a story.",
+        "answer": "journalist",
+        "tr": "İyi bir gazeteci, haber yayımlamadan önce gerçekleri kontrol etmelidir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "work as a journalist",
+        "en": "She wants to work as a journalist after university.",
+        "tr": "Üniversiteden sonra gazeteci olarak çalışmak istiyor."
+      },
+      {
+        "pattern": "a news journalist",
+        "en": "A news journalist was waiting outside the stadium.",
+        "tr": "Bir haber gazetecisi stadyumun önünde bekliyordu."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "journalism",
+        "tr": "gazetecilik"
+      },
+      {
+        "word": "newspaper",
+        "tr": "gazete"
+      }
+    ]
+  },
+  {
+    "id": "funeral",
+    "order": 605,
+    "word": "funeral",
+    "pos": "isim",
+    "meaning": "cenaze töreni",
+    "sentences": [
+      {
+        "en": "Many people came to the ___ to say goodbye.",
+        "answer": "funeral",
+        "tr": "Pek çok kişi veda etmek için cenaze törenine geldi."
+      },
+      {
+        "en": "He wore a black suit to the ___.",
+        "answer": "funeral",
+        "tr": "Cenaze törenine siyah bir takım elbiseyle gitti."
+      },
+      {
+        "en": "The ___ will be held on Friday morning.",
+        "answer": "funeral",
+        "tr": "Cenaze töreni cuma sabahı yapılacak."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "go to a funeral",
+        "en": "We went to my uncle's funeral yesterday.",
+        "tr": "Dün amcamın cenaze törenine gittik."
+      },
+      {
+        "pattern": "funeral service",
+        "en": "The funeral service was short and quiet.",
+        "tr": "Cenaze töreni kısa ve sessizdi."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "funerals",
+        "tr": "cenaze törenleri"
+      },
+      {
+        "word": "bury",
+        "tr": "gömmek"
+      }
+    ]
+  },
+  {
+    "id": "belong",
+    "order": 606,
+    "word": "belong",
+    "pos": "fiil",
+    "meaning": "ait olmak; yeri olmak",
+    "sentences": [
+      {
+        "en": "Does this pen ___ to you?",
+        "answer": "belong",
+        "tr": "Bu kalem sana mı ait?"
+      },
+      {
+        "en": "These books ___ in the library, not in your room.",
+        "answer": "belong",
+        "tr": "Bu kitapların yeri kütüphane, senin odan değil."
+      },
+      {
+        "en": "He felt he ___ in the team from the first day.",
+        "answer": "belonged",
+        "tr": "İlk günden itibaren kendini takıma ait hissetti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "belong to sb",
+        "en": "That bike belongs to my neighbor.",
+        "tr": "O bisiklet komşuma ait."
+      },
+      {
+        "pattern": "belong in a place",
+        "en": "The milk belongs in the refrigerator.",
+        "tr": "Sütün yeri buzdolabı."
+      }
+    ],
+    "verb": {
+      "v1": "belong",
+      "v2": "belonged",
+      "v3": "belonged",
+      "meaning": "ait olmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "belongings",
+        "tr": "eşyalar"
+      },
+      {
+        "word": "—",
+        "tr": "Düzenli fiil"
+      }
+    ]
+  },
+  {
+    "id": "board",
+    "order": 607,
+    "word": "board",
+    "pos": "isim / fiil",
+    "meaning": "tahta; kurul; (uçağa, otobüse) binmek",
+    "sentences": [
+      {
+        "en": "The teacher wrote the homework on the ___.",
+        "answer": "board",
+        "tr": "Öğretmen ödevi tahtaya yazdı."
+      },
+      {
+        "en": "Passengers can ___ the plane now.",
+        "answer": "board",
+        "tr": "Yolcular artık uçağa binebilir."
+      },
+      {
+        "en": "The school ___ decided to change the lunch menu.",
+        "answer": "board",
+        "tr": "Okul kurulu yemek menüsünü değiştirmeye karar verdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "board a plane",
+        "en": "You must board the plane before eight o'clock.",
+        "tr": "Uçağa saat sekizden önce binmelisin."
+      },
+      {
+        "pattern": "on board",
+        "en": "Welcome on board, ladies and gentlemen.",
+        "tr": "Gemiye hoş geldiniz, bayanlar ve baylar."
+      }
+    ],
+    "verb": {
+      "v1": "board",
+      "v2": "boarded",
+      "v3": "boarded",
+      "meaning": "(uçağa, otobüse) binmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "boarding",
+        "tr": "biniş"
+      },
+      {
+        "word": "blackboard",
+        "tr": "kara tahta"
+      }
+    ]
+  },
+  {
+    "id": "accountant",
+    "order": 608,
+    "word": "accountant",
+    "pos": "isim",
+    "meaning": "muhasebeci",
+    "sentences": [
+      {
+        "en": "My uncle is an ___ and works with numbers and taxes.",
+        "answer": "accountant",
+        "tr": "Amcam muhasebeci ve sayılar ve vergilerle çalışıyor."
+      },
+      {
+        "en": "The ___ checked the company's money records.",
+        "answer": "accountant",
+        "tr": "Muhasebeci şirketin para kayıtlarını kontrol etti."
+      },
+      {
+        "en": "An ___ helps people and businesses with their money.",
+        "answer": "accountant",
+        "tr": "Muhasebeci, insanlara ve işletmelere paraları konusunda yardım eder."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "work as an accountant",
+        "en": "She works as an accountant in a bank.",
+        "tr": "Bir bankada muhasebeci olarak çalışıyor."
+      },
+      {
+        "pattern": "hire an accountant",
+        "en": "The small shop hired an accountant last year.",
+        "tr": "Küçük dükkân geçen yıl bir muhasebeci tuttu."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "accounting",
+        "tr": "muhasebe"
+      },
+      {
+        "word": "account",
+        "tr": "hesap"
+      }
+    ]
+  },
+  {
+    "id": "stubborn",
+    "order": 609,
+    "word": "stubborn",
+    "pos": "sıfat",
+    "meaning": "inatçı, dik kafalı",
+    "sentences": [
+      {
+        "en": "My little brother is so ___ that he never listens.",
+        "answer": "stubborn",
+        "tr": "Küçük kardeşim o kadar inatçı ki hiç dinlemiyor."
+      },
+      {
+        "en": "The ___ donkey refused to move.",
+        "answer": "stubborn",
+        "tr": "İnatçı eşek yerinden kıpırdamayı reddetti."
+      },
+      {
+        "en": "Don't be so ___; try to listen to other ideas.",
+        "answer": "stubborn",
+        "tr": "Bu kadar inatçı olma; diğer fikirleri dinlemeye çalış."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "as stubborn as a mule",
+        "en": "He is as stubborn as a mule.",
+        "tr": "O katır gibi inatçı."
+      },
+      {
+        "pattern": "a stubborn stain",
+        "en": "This stubborn stain will not come out.",
+        "tr": "Bu inatçı leke çıkmıyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "stubbornly",
+        "tr": "inatla"
+      },
+      {
+        "word": "stubbornness",
+        "tr": "inatçılık"
+      }
+    ]
+  },
+  {
+    "id": "letter",
+    "order": 610,
+    "word": "letter",
+    "pos": "isim",
+    "meaning": "mektup; harf",
+    "sentences": [
+      {
+        "en": "I wrote a ___ to my friend in another country.",
+        "answer": "letter",
+        "tr": "Başka bir ülkedeki arkadaşıma bir mektup yazdım."
+      },
+      {
+        "en": "The postman brought a ___ for you this morning.",
+        "answer": "letter",
+        "tr": "Postacı bu sabah sana bir mektup getirdi."
+      },
+      {
+        "en": "There are 26 ___ in the English alphabet.",
+        "answer": "letters",
+        "tr": "İngiliz alfabesinde 26 harf var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "write a letter",
+        "en": "Grandma still likes to write a letter by hand.",
+        "tr": "Büyükannem hâlâ elle mektup yazmayı sever."
+      },
+      {
+        "pattern": "a capital letter",
+        "en": "Start every sentence with a capital letter.",
+        "tr": "Her cümleye büyük harfle başla."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "letters",
+        "tr": "mektuplar; harfler"
+      },
+      {
+        "word": "envelope",
+        "tr": "zarf"
+      }
+    ]
+  },
+  {
+    "id": "begins",
+    "order": 611,
+    "word": "begin",
+    "pos": "fiil",
+    "meaning": "başlamak",
+    "sentences": [
+      {
+        "en": "The film ___ at eight o'clock.",
+        "answer": "begins",
+        "tr": "Film saat sekizde başlar."
+      },
+      {
+        "en": "The rain ___ just after we left home.",
+        "answer": "began",
+        "tr": "Yağmur biz evden çıktıktan hemen sonra başladı."
+      },
+      {
+        "en": "Let's ___ with the first question.",
+        "answer": "begin",
+        "tr": "Hadi ilk soruyla başlayalım."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "begin with",
+        "en": "The lesson begins with a short quiz.",
+        "tr": "Ders kısa bir sınavla başlar."
+      },
+      {
+        "pattern": "begin to do",
+        "en": "It began to snow in the evening.",
+        "tr": "Akşam kar yağmaya başladı."
+      }
+    ],
+    "verb": {
+      "v1": "begin",
+      "v2": "began",
+      "v3": "begun",
+      "meaning": "başlamak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "beginning",
+        "tr": "başlangıç"
+      },
+      {
+        "word": "beginner",
+        "tr": "yeni başlayan"
+      }
+    ]
+  },
+  {
+    "id": "alphabet",
+    "order": 612,
+    "word": "alphabet",
+    "pos": "isim",
+    "meaning": "alfabe",
+    "sentences": [
+      {
+        "en": "The English ___ has twenty-six letters.",
+        "answer": "alphabet",
+        "tr": "İngiliz alfabesinde yirmi altı harf var."
+      },
+      {
+        "en": "Children learn the ___ in primary school.",
+        "answer": "alphabet",
+        "tr": "Çocuklar alfabeyi ilkokulda öğrenir."
+      },
+      {
+        "en": "A, B, and C are the first three letters of the ___.",
+        "answer": "alphabet",
+        "tr": "A, B ve C alfabenin ilk üç harfidir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "in alphabetical order",
+        "en": "Write the names in alphabetical order.",
+        "tr": "İsimleri alfabetik sırayla yaz."
+      },
+      {
+        "pattern": "learn the alphabet",
+        "en": "My little sister is learning the alphabet.",
+        "tr": "Küçük kız kardeşim alfabeyi öğreniyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "alphabetical",
+        "tr": "alfabetik"
+      },
+      {
+        "word": "letter",
+        "tr": "harf"
+      }
+    ]
+  },
+  {
+    "id": "rises",
+    "order": 613,
+    "word": "rises",
+    "pos": "fiil (-s hali)",
+    "meaning": "yükselir; doğar",
+    "sentences": [
+      {
+        "en": "The sun ___ in the east.",
+        "answer": "rises",
+        "tr": "Güneş doğudan doğar."
+      },
+      {
+        "en": "The price of bread ___ every year.",
+        "answer": "rises",
+        "tr": "Ekmeğin fiyatı her yıl yükselir."
+      },
+      {
+        "en": "Smoke ___ from the chimney when it is cold.",
+        "answer": "rises",
+        "tr": "Hava soğukken bacadan duman yükselir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "the sun rises",
+        "en": "The sun rises earlier in summer.",
+        "tr": "Güneş yazın daha erken doğar."
+      },
+      {
+        "pattern": "prices rise",
+        "en": "Prices rise when there are not enough goods.",
+        "tr": "Mallar yeterli olmadığında fiyatlar yükselir."
+      }
+    ],
+    "verb": {
+      "v1": "rise",
+      "v2": "rose",
+      "v3": "risen",
+      "meaning": "yükselmek; doğmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "rise",
+        "tr": "yükselmek (temel hal)"
+      },
+      {
+        "word": "raise",
+        "tr": "yükseltmek, kaldırmak"
+      }
+    ]
+  },
+  {
+    "id": "endings",
+    "order": 614,
+    "word": "endings",
+    "pos": "isim (çoğul)",
+    "meaning": "sonlar, bitişler; (kelime) ekleri",
+    "sentences": [
+      {
+        "en": "I don't like sad ___ in films.",
+        "answer": "endings",
+        "tr": "Filmlerdeki hüzünlü sonları sevmem."
+      },
+      {
+        "en": "The story has three different ___, and you can choose one.",
+        "answer": "endings",
+        "tr": "Hikâyenin üç farklı sonu var ve birini seçebilirsin."
+      },
+      {
+        "en": "Add the correct word ___, like -s or -ed, to each verb.",
+        "answer": "endings",
+        "tr": "Her fiile -s ya da -ed gibi doğru eki ekle."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "happy endings",
+        "en": "Most fairy tales have happy endings.",
+        "tr": "Çoğu masalın mutlu sonu vardır."
+      },
+      {
+        "pattern": "verb endings",
+        "en": "English verb endings are quite simple.",
+        "tr": "İngilizce fiil ekleri oldukça basittir."
+      }
+    ],
+    "verb": {
+      "v1": "end",
+      "v2": "ended",
+      "v3": "ended",
+      "meaning": "bitmek; bitirmek",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "ending",
+        "tr": "son (tekil)"
+      },
+      {
+        "word": "end",
+        "tr": "son; bitmek"
+      }
+    ]
+  },
+  {
+    "id": "chopping-board",
+    "order": 615,
+    "word": "chopping board",
+    "pos": "isim",
+    "meaning": "kesme tahtası",
+    "sentences": [
+      {
+        "en": "Cut the onions on a ___.",
+        "answer": "chopping board",
+        "tr": "Soğanları bir kesme tahtasında doğra."
+      },
+      {
+        "en": "Wash the ___ after cutting raw meat.",
+        "answer": "chopping board",
+        "tr": "Çiğ et kestikten sonra kesme tahtasını yıka."
+      },
+      {
+        "en": "She put the bread on a wooden ___ and cut it.",
+        "answer": "chopping board",
+        "tr": "Ekmeği ahşap bir kesme tahtasının üzerine koydu ve kesti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a wooden chopping board",
+        "en": "We have a big wooden chopping board.",
+        "tr": "Büyük bir ahşap kesme tahtamız var."
+      },
+      {
+        "pattern": "use a chopping board",
+        "en": "Always use a chopping board with a sharp knife.",
+        "tr": "Keskin bir bıçakla her zaman kesme tahtası kullan."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "knife",
+        "tr": "bıçak"
+      },
+      {
+        "word": "kitchen",
+        "tr": "mutfak"
+      }
+    ]
+  },
+  {
+    "id": "drawer",
+    "order": 616,
+    "word": "drawer",
+    "pos": "isim",
+    "meaning": "çekmece",
+    "sentences": [
+      {
+        "en": "My socks are in the top ___.",
+        "answer": "drawer",
+        "tr": "Çoraplarım en üstteki çekmecede."
+      },
+      {
+        "en": "He opened the ___ and took out a pen.",
+        "answer": "drawer",
+        "tr": "Çekmeceyi açtı ve bir kalem çıkardı."
+      },
+      {
+        "en": "The knives and forks are in the kitchen ___.",
+        "answer": "drawer",
+        "tr": "Bıçaklar ve çatallar mutfak çekmecesinde."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "open a drawer",
+        "en": "Open the drawer and look for the scissors.",
+        "tr": "Çekmeceyi aç ve makası ara."
+      },
+      {
+        "pattern": "a drawer of clothes",
+        "en": "She keeps a drawer of clothes for guests.",
+        "tr": "Misafirler için bir çekmece dolusu kıyafet tutuyor."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "drawers",
+        "tr": "çekmeceler"
+      },
+      {
+        "word": "wardrobe",
+        "tr": "gardırop"
+      }
+    ]
+  },
+  {
+    "id": "tap-water",
+    "order": 617,
+    "word": "tap water",
+    "pos": "isim",
+    "meaning": "musluk suyu",
+    "sentences": [
+      {
+        "en": "In many cities, ___ is safe to drink.",
+        "answer": "tap water",
+        "tr": "Birçok şehirde musluk suyu içmek güvenlidir."
+      },
+      {
+        "en": "Do you drink bottled water or ___?",
+        "answer": "tap water",
+        "tr": "Şişe suyu mu içiyorsun yoksa musluk suyu mu?"
+      },
+      {
+        "en": "I filled my bottle with ___ from the kitchen.",
+        "answer": "tap water",
+        "tr": "Şişemi mutfaktan musluk suyuyla doldurdum."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "drink tap water",
+        "en": "Is it safe to drink tap water here?",
+        "tr": "Burada musluk suyu içmek güvenli mi?"
+      },
+      {
+        "pattern": "cold tap water",
+        "en": "Wash your face with cold tap water.",
+        "tr": "Yüzünü soğuk musluk suyuyla yıka."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "tap",
+        "tr": "musluk"
+      },
+      {
+        "word": "bottled water",
+        "tr": "şişe suyu"
+      }
+    ]
+  },
+  {
+    "id": "tap",
+    "order": 618,
+    "word": "tap",
+    "pos": "isim / fiil",
+    "meaning": "musluk; hafifçe vurmak",
+    "sentences": [
+      {
+        "en": "Please turn off the ___ when you brush your teeth.",
+        "answer": "tap",
+        "tr": "Dişlerini fırçalarken lütfen musluğu kapat."
+      },
+      {
+        "en": "She ___ me on the shoulder and smiled.",
+        "answer": "tapped",
+        "tr": "Omzuma hafifçe vurdu ve gülümsedi."
+      },
+      {
+        "en": "Hot water comes out of the left ___, and cold water comes out of the right one.",
+        "answer": "tap",
+        "tr": "Sıcak su soldaki musluktan, soğuk su sağdakinden akar."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "turn on the tap",
+        "en": "Turn on the tap and wash your hands.",
+        "tr": "Musluğu aç ve ellerini yıka."
+      },
+      {
+        "pattern": "tap on the screen",
+        "en": "Tap on the screen to start the game.",
+        "tr": "Oyunu başlatmak için ekrana dokun."
+      }
+    ],
+    "verb": {
+      "v1": "tap",
+      "v2": "tapped",
+      "v3": "tapped",
+      "meaning": "hafifçe vurmak",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "tap water",
+        "tr": "musluk suyu"
+      },
+      {
+        "word": "—",
+        "tr": "Fiilde p ikilenir: tapped"
+      }
+    ]
+  },
+  {
+    "id": "grill",
+    "order": 619,
+    "word": "grill",
+    "pos": "isim / fiil",
+    "meaning": "ızgara; ızgarada pişirmek",
+    "sentences": [
+      {
+        "en": "We cooked the chicken on a ___ in the garden.",
+        "answer": "grill",
+        "tr": "Tavuğu bahçede bir ızgarada pişirdik."
+      },
+      {
+        "en": "My dad likes to ___ fish on the weekend.",
+        "answer": "grill",
+        "tr": "Babam hafta sonu balık ızgara yapmayı sever."
+      },
+      {
+        "en": "He ___ the vegetables for ten minutes.",
+        "answer": "grilled",
+        "tr": "Sebzeleri on dakika ızgarada pişirdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "on the grill",
+        "en": "The burgers are on the grill right now.",
+        "tr": "Hamburgerler şu an ızgarada."
+      },
+      {
+        "pattern": "grilled chicken",
+        "en": "I would like grilled chicken with rice.",
+        "tr": "Pilavla ızgara tavuk istiyorum."
+      }
+    ],
+    "verb": {
+      "v1": "grill",
+      "v2": "grilled",
+      "v3": "grilled",
+      "meaning": "ızgarada pişirmek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "grilled",
+        "tr": "ızgara yapılmış"
+      },
+      {
+        "word": "barbecue",
+        "tr": "mangal"
+      }
+    ]
+  },
+  {
+    "id": "teapot",
+    "order": 620,
+    "word": "teapot",
+    "pos": "isim",
+    "meaning": "çaydanlık; demlik",
+    "sentences": [
+      {
+        "en": "She poured tea from the ___ into my cup.",
+        "answer": "teapot",
+        "tr": "Çayı demlikten fincanıma doldurdu."
+      },
+      {
+        "en": "Boil the water, then put it in the ___ with the tea leaves.",
+        "answer": "teapot",
+        "tr": "Suyu kaynat, sonra çay yapraklarıyla birlikte demlikte beklet."
+      },
+      {
+        "en": "My grandmother has a beautiful old ___ with flowers on it.",
+        "answer": "teapot",
+        "tr": "Büyükannemin üzerinde çiçekler olan güzel, eski bir çaydanlığı var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a pot of tea",
+        "en": "He made a pot of tea for the guests.",
+        "tr": "Misafirler için bir demlik çay yaptı."
+      },
+      {
+        "pattern": "fill the teapot",
+        "en": "Fill the teapot with hot water.",
+        "tr": "Çaydanlığı sıcak suyla doldur."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "tea",
+        "tr": "çay"
+      },
+      {
+        "word": "teaspoon",
+        "tr": "çay kaşığı"
+      }
+    ]
+  },
+  {
+    "id": "frying-pan",
+    "order": 621,
+    "word": "frying pan",
+    "pos": "isim",
+    "meaning": "tava",
+    "sentences": [
+      {
+        "en": "She fried two eggs in a ___.",
+        "answer": "frying pan",
+        "tr": "Bir tavada iki yumurta kızarttı."
+      },
+      {
+        "en": "The ___ is too hot, so be careful.",
+        "answer": "frying pan",
+        "tr": "Tava çok sıcak, o yüzden dikkatli ol."
+      },
+      {
+        "en": "Pour a little oil into the ___ first.",
+        "answer": "frying pan",
+        "tr": "Önce tavaya biraz yağ dök."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "heat the frying pan",
+        "en": "Heat the frying pan before you add the eggs.",
+        "tr": "Yumurtaları eklemeden önce tavayı ısıt."
+      },
+      {
+        "pattern": "a non-stick frying pan",
+        "en": "We bought a non-stick frying pan.",
+        "tr": "Yapışmaz bir tava aldık."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "fry",
+        "tr": "kızartmak"
+      },
+      {
+        "word": "saucepan",
+        "tr": "sos tenceresi"
+      }
+    ]
+  },
+  {
+    "id": "napkin",
+    "order": 622,
+    "word": "napkin",
+    "pos": "isim",
+    "meaning": "peçete",
+    "sentences": [
+      {
+        "en": "Put a ___ on your lap before you eat.",
+        "answer": "napkin",
+        "tr": "Yemekten önce dizinin üzerine bir peçete koy."
+      },
+      {
+        "en": "He wiped his mouth with a paper ___.",
+        "answer": "napkin",
+        "tr": "Ağzını bir kâğıt peçeteyle sildi."
+      },
+      {
+        "en": "Could you bring me a ___, please? I spilled my juice.",
+        "answer": "napkin",
+        "tr": "Bana bir peçete getirir misiniz lütfen? Meyve suyumu döktüm."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a paper napkin",
+        "en": "Take a paper napkin from the table.",
+        "tr": "Masadan bir kâğıt peçete al."
+      },
+      {
+        "pattern": "fold the napkin",
+        "en": "She folded the napkin next to the plate.",
+        "tr": "Peçeteyi tabağın yanına katladı."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "tissue",
+        "tr": "kâğıt mendil"
+      },
+      {
+        "word": "table",
+        "tr": "masa"
+      }
+    ]
+  },
+  {
+    "id": "bowl",
+    "order": 623,
+    "word": "bowl",
+    "pos": "isim",
+    "meaning": "kase",
+    "sentences": [
+      {
+        "en": "She poured milk and cereal into a ___.",
+        "answer": "bowl",
+        "tr": "Süt ve mısır gevreğini bir kaseye döktü."
+      },
+      {
+        "en": "A ___ of hot soup is perfect on a cold day.",
+        "answer": "bowl",
+        "tr": "Bir kase sıcak çorba soğuk bir gün için mükemmeldir."
+      },
+      {
+        "en": "The dog drank water from its ___.",
+        "answer": "bowl",
+        "tr": "Köpek suyunu kendi kabından içti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a bowl of soup",
+        "en": "I ate a bowl of soup for lunch.",
+        "tr": "Öğle yemeğinde bir kase çorba yedim."
+      },
+      {
+        "pattern": "fruit bowl",
+        "en": "There is a fruit bowl on the kitchen table.",
+        "tr": "Mutfak masasında bir meyve kasesi var."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "plate",
+        "tr": "tabak"
+      },
+      {
+        "word": "spoon",
+        "tr": "kaşık"
+      }
+    ]
+  },
+  {
+    "id": "saucepan",
+    "order": 624,
+    "word": "saucepan",
+    "pos": "isim",
+    "meaning": "sos tenceresi; küçük tencere",
+    "sentences": [
+      {
+        "en": "Heat the milk in a small ___.",
+        "answer": "saucepan",
+        "tr": "Sütü küçük bir tencerede ısıt."
+      },
+      {
+        "en": "The soup is boiling in the ___ on the stove.",
+        "answer": "saucepan",
+        "tr": "Çorba ocaktaki tencerede kaynıyor."
+      },
+      {
+        "en": "Don't touch the handle of the hot ___.",
+        "answer": "saucepan",
+        "tr": "Sıcak tencerenin sapına dokunma."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "boil in a saucepan",
+        "en": "Boil the eggs in a saucepan for ten minutes.",
+        "tr": "Yumurtaları bir tencerede on dakika haşla."
+      },
+      {
+        "pattern": "a small saucepan",
+        "en": "You only need a small saucepan for this sauce.",
+        "tr": "Bu sos için sadece küçük bir tencereye ihtiyacın var."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "pan",
+        "tr": "tava; tencere"
+      },
+      {
+        "word": "stove",
+        "tr": "ocak"
+      }
+    ]
+  },
+  {
+    "id": "plate",
+    "order": 625,
+    "word": "plate",
+    "pos": "isim",
+    "meaning": "tabak",
+    "sentences": [
+      {
+        "en": "She put the pizza on a big ___.",
+        "answer": "plate",
+        "tr": "Pizzayı büyük bir tabağa koydu."
+      },
+      {
+        "en": "He washed every ___ after dinner.",
+        "answer": "plate",
+        "tr": "Akşam yemeğinden sonra bütün tabakları yıkadı."
+      },
+      {
+        "en": "Please take your ___ to the kitchen when you finish.",
+        "answer": "plate",
+        "tr": "Bitirdiğinde lütfen tabağını mutfağa götür."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a plate of food",
+        "en": "She brought me a plate of food.",
+        "tr": "Bana bir tabak yemek getirdi."
+      },
+      {
+        "pattern": "wash the plates",
+        "en": "Can you wash the plates tonight?",
+        "tr": "Bu gece tabakları yıkayabilir misin?"
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "plates",
+        "tr": "tabaklar"
+      },
+      {
+        "word": "bowl",
+        "tr": "kase"
+      }
+    ]
+  },
+  {
+    "id": "huge",
+    "order": 626,
+    "word": "huge",
+    "pos": "sıfat",
+    "meaning": "kocaman, çok büyük",
+    "sentences": [
+      {
+        "en": "The elephant is a ___ animal.",
+        "answer": "huge",
+        "tr": "Fil kocaman bir hayvandır."
+      },
+      {
+        "en": "She got a ___ surprise on her birthday.",
+        "answer": "huge",
+        "tr": "Doğum gününde çok büyük bir sürpriz yaşadı."
+      },
+      {
+        "en": "Their house is ___; it has ten rooms.",
+        "answer": "huge",
+        "tr": "Evleri kocaman; on odası var."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a huge difference",
+        "en": "There is a huge difference between the two phones.",
+        "tr": "İki telefon arasında çok büyük bir fark var."
+      },
+      {
+        "pattern": "a huge success",
+        "en": "The concert was a huge success.",
+        "tr": "Konser çok büyük bir başarıydı."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "enormous",
+        "tr": "devasa"
+      },
+      {
+        "word": "small",
+        "tr": "küçük (zıt anlamlısı)"
+      }
+    ]
+  },
+  {
+    "id": "glad",
+    "order": 627,
+    "word": "glad",
+    "pos": "sıfat",
+    "meaning": "memnun, sevinçli",
+    "sentences": [
+      {
+        "en": "I'm ___ to see you again.",
+        "answer": "glad",
+        "tr": "Seni tekrar gördüğüme sevindim."
+      },
+      {
+        "en": "She was ___ that the exam was over.",
+        "answer": "glad",
+        "tr": "Sınavın bittiğine sevindi."
+      },
+      {
+        "en": "We are ___ you could come to the party.",
+        "answer": "glad",
+        "tr": "Partiye gelebildiğine sevindik."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "glad to do",
+        "en": "I'm glad to help you with your homework.",
+        "tr": "Ödevinde sana yardım etmekten memnunum."
+      },
+      {
+        "pattern": "glad that",
+        "en": "He was glad that his friends came.",
+        "tr": "Arkadaşlarının geldiğine sevindi."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "gladly",
+        "tr": "memnuniyetle"
+      },
+      {
+        "word": "happy",
+        "tr": "mutlu"
+      }
+    ]
+  },
+  {
+    "id": "husband",
+    "order": 628,
+    "word": "husband",
+    "pos": "isim",
+    "meaning": "koca, eş (erkek)",
+    "sentences": [
+      {
+        "en": "My aunt's ___ is a doctor.",
+        "answer": "husband",
+        "tr": "Teyzemin kocası doktor."
+      },
+      {
+        "en": "She and her ___ have two children.",
+        "answer": "husband",
+        "tr": "O ve kocasının iki çocuğu var."
+      },
+      {
+        "en": "Her ___ cooks dinner on Sundays.",
+        "answer": "husband",
+        "tr": "Kocası pazar günleri akşam yemeği pişirir."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "husband and wife",
+        "en": "The husband and wife opened a small cafe.",
+        "tr": "Karı koca küçük bir kafe açtı."
+      },
+      {
+        "pattern": "my husband",
+        "en": "This is my husband, Tom.",
+        "tr": "Bu kocam Tom."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "wife",
+        "tr": "karı, eş (kadın)"
+      },
+      {
+        "word": "married",
+        "tr": "evli"
+      }
+    ]
+  },
+  {
+    "id": "anniversary",
+    "order": 629,
+    "word": "anniversary",
+    "pos": "isim",
+    "meaning": "yıl dönümü",
+    "sentences": [
+      {
+        "en": "My parents celebrate their wedding ___ every June.",
+        "answer": "anniversary",
+        "tr": "Annemle babam her haziran evlilik yıl dönümlerini kutlar."
+      },
+      {
+        "en": "Today is the school's fiftieth ___.",
+        "answer": "anniversary",
+        "tr": "Bugün okulun ellinci yıl dönümü."
+      },
+      {
+        "en": "He bought flowers for their tenth ___.",
+        "answer": "anniversary",
+        "tr": "Onuncu yıl dönümleri için çiçek aldı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "celebrate an anniversary",
+        "en": "They celebrate their anniversary with a nice dinner.",
+        "tr": "Yıl dönümlerini güzel bir akşam yemeğiyle kutlarlar."
+      },
+      {
+        "pattern": "a wedding anniversary",
+        "en": "Tomorrow is our wedding anniversary.",
+        "tr": "Yarın evlilik yıl dönümümüz."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "wedding anniversary",
+        "tr": "evlilik yıl dönümü"
+      },
+      {
+        "word": "birthday",
+        "tr": "doğum günü"
+      }
+    ]
+  },
+  {
+    "id": "groom",
+    "order": 630,
+    "word": "groom",
+    "pos": "isim",
+    "meaning": "damat",
+    "sentences": [
+      {
+        "en": "The ___ waited at the end of the aisle.",
+        "answer": "groom",
+        "tr": "Damat koridorun sonunda bekledi."
+      },
+      {
+        "en": "The bride and ___ cut the cake together.",
+        "answer": "groom",
+        "tr": "Gelin ve damat pastayı birlikte kesti."
+      },
+      {
+        "en": "The ___ wore a dark suit and a white flower.",
+        "answer": "groom",
+        "tr": "Damat koyu renk bir takım elbise ve beyaz bir çiçek taktı."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "bride and groom",
+        "en": "The bride and groom danced to a slow song.",
+        "tr": "Gelin ve damat yavaş bir şarkıyla dans etti."
+      },
+      {
+        "pattern": "the groom's family",
+        "en": "The groom's family arrived early.",
+        "tr": "Damadın ailesi erken geldi."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "bride",
+        "tr": "gelin"
+      },
+      {
+        "word": "wedding",
+        "tr": "düğün"
+      }
+    ]
+  },
+  {
+    "id": "bride",
+    "order": 631,
+    "word": "bride",
+    "pos": "isim",
+    "meaning": "gelin",
+    "sentences": [
+      {
+        "en": "The ___ wore a long white dress.",
+        "answer": "bride",
+        "tr": "Gelin uzun beyaz bir elbise giymişti."
+      },
+      {
+        "en": "Everyone looked at the ___ as she walked in.",
+        "answer": "bride",
+        "tr": "İçeri girerken herkes geline baktı."
+      },
+      {
+        "en": "The ___ and groom danced first.",
+        "answer": "bride",
+        "tr": "Gelin ve damat ilk dansı etti."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "a beautiful bride",
+        "en": "The bride looked beautiful in her dress.",
+        "tr": "Gelin elbisesiyle çok güzel görünüyordu."
+      },
+      {
+        "pattern": "the bride's father",
+        "en": "The bride's father gave a short speech.",
+        "tr": "Gelinin babası kısa bir konuşma yaptı."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "groom",
+        "tr": "damat"
+      },
+      {
+        "word": "wedding",
+        "tr": "düğün"
+      }
+    ]
+  },
+  {
+    "id": "wedding",
+    "order": 632,
+    "word": "wedding",
+    "pos": "isim",
+    "meaning": "düğün, evlilik töreni",
+    "sentences": [
+      {
+        "en": "We were invited to my cousin's ___ next month.",
+        "answer": "wedding",
+        "tr": "Gelecek ay kuzenimin düğününe davet edildik."
+      },
+      {
+        "en": "The ___ was held in a beautiful garden.",
+        "answer": "wedding",
+        "tr": "Düğün güzel bir bahçede yapıldı."
+      },
+      {
+        "en": "She wore a long white dress at her ___.",
+        "answer": "wedding",
+        "tr": "Düğününde uzun beyaz bir elbise giydi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "go to a wedding",
+        "en": "Are you going to the wedding on Saturday?",
+        "tr": "Cumartesi günkü düğüne gidiyor musun?"
+      },
+      {
+        "pattern": "wedding dress",
+        "en": "Her wedding dress was made by her aunt.",
+        "tr": "Gelinliğini teyzesi dikti."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "marry",
+        "tr": "evlenmek"
+      },
+      {
+        "word": "wedding anniversary",
+        "tr": "evlilik yıl dönümü"
+      }
+    ]
+  },
+  {
+    "id": "divorced",
+    "order": 633,
+    "word": "divorced",
+    "pos": "sıfat",
+    "meaning": "boşanmış",
+    "sentences": [
+      {
+        "en": "My uncle is ___ and lives alone.",
+        "answer": "divorced",
+        "tr": "Amcam boşanmış ve yalnız yaşıyor."
+      },
+      {
+        "en": "They got ___ after ten years of marriage.",
+        "answer": "divorced",
+        "tr": "On yıllık evlilikten sonra boşandılar."
+      },
+      {
+        "en": "She is a ___ mother of two.",
+        "answer": "divorced",
+        "tr": "O, iki çocuklu boşanmış bir anne."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "get divorced",
+        "en": "My parents got divorced when I was small.",
+        "tr": "Ben küçükken annemle babam boşandı."
+      },
+      {
+        "pattern": "divorced from sb",
+        "en": "She was divorced from her first husband.",
+        "tr": "İlk kocasından boşanmıştı."
+      }
+    ],
+    "verb": {
+      "v1": "divorce",
+      "v2": "divorced",
+      "v3": "divorced",
+      "meaning": "boşanmak",
+      "related": true
+    },
+    "family": [
+      {
+        "word": "divorce",
+        "tr": "boşanma; boşanmak"
+      },
+      {
+        "word": "married",
+        "tr": "evli"
+      }
+    ]
+  },
+  {
+    "id": "inside-a-place",
+    "order": 634,
+    "word": "inside a place",
+    "pos": "kalıp",
+    "meaning": "bir yerin içinde, kapalı bir mekânda",
+    "sentences": [
+      {
+        "en": "It was hard to use my phone ___ with thick walls.",
+        "answer": "inside a place",
+        "tr": "Kalın duvarlı bir yerin içinde telefonumu kullanmak zordu."
+      },
+      {
+        "en": "I felt warm as soon as I stepped ___ with a fireplace.",
+        "answer": "inside a place",
+        "tr": "Şömineli bir yerin içine adım atar atmaz ısındım."
+      },
+      {
+        "en": "Being ___ with no windows made me nervous.",
+        "answer": "inside a place",
+        "tr": "Penceresiz bir yerin içinde olmak beni gerdi."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "inside a place",
+        "en": "Stay inside a place like a library when it rains.",
+        "tr": "Yağmur yağarken kütüphane gibi kapalı bir yerde kal."
+      },
+      {
+        "pattern": "go inside a place",
+        "en": "We went inside a place to get away from the cold.",
+        "tr": "Soğuktan kaçmak için kapalı bir yere girdik."
+      }
+    ],
+    "verb": null,
+    "family": [
+      {
+        "word": "inside",
+        "tr": "içinde"
+      },
+      {
+        "word": "outside",
+        "tr": "dışında"
+      }
+    ],
+    "check": true
+  },
+  {
+    "id": "spell",
+    "order": 635,
+    "word": "spell",
+    "pos": "fiil",
+    "meaning": "hecelemek; (kelimeyi) yazmak",
+    "sentences": [
+      {
+        "en": "How do you ___ your last name?",
+        "answer": "spell",
+        "tr": "Soyadını nasıl hecelersin?"
+      },
+      {
+        "en": "Can you ___ \"necessary\" for me?",
+        "answer": "spell",
+        "tr": "\"Necessary\" kelimesini benim için hecelebilir misin?"
+      },
+      {
+        "en": "Teachers often ask students to ___ difficult words out loud.",
+        "answer": "spell",
+        "tr": "Öğretmenler öğrencilerden zor kelimeleri yüksek sesle hecelemelerini sık sık ister."
+      }
+    ],
+    "usage": [
+      {
+        "pattern": "spell a word",
+        "en": "Can you spell this word for me?",
+        "tr": "Bu kelimeyi benim için heceleyebilir misin?"
+      },
+      {
+        "pattern": "spelling mistake",
+        "en": "There is a spelling mistake in your essay.",
+        "tr": "Kompozisyonunda bir yazım hatası var."
+      }
+    ],
+    "verb": {
+      "v1": "spell",
+      "v2": "spelled/spelt",
+      "v3": "spelled/spelt",
+      "meaning": "hecelemek",
+      "related": false
+    },
+    "family": [
+      {
+        "word": "spelling",
+        "tr": "yazım, imla"
+      },
+      {
+        "word": "—",
+        "tr": "Düzenli/düzensiz: spelled veya spelt"
+      }
+    ]
   }
 ]
