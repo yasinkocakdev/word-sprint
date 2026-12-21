@@ -25,6 +25,8 @@ let lessonXp = 0;        // XP earned in this lesson
 let lessonWordCount = 0; // number of words in this lesson
 let filterMode = 'all';  // word list filter: all | new | learning | learned
 let searchText = '';
+const LIST_PAGE = 50;    // how many words the home list shows at a time
+let listLimit = LIST_PAGE; // grows by LIST_PAGE with "Daha fazla göster"
 
 // ---------- Speech ----------
 let voice = null;
@@ -120,10 +122,28 @@ function renderWordList() {
   const text = searchText.trim().toLocaleLowerCase('tr');
   const shown = words.filter((w) => (filterMode === 'all' || wordStatus(w) === filterMode) && matchesSearch(w, text));
   $('#wordCount').textContent = shown.length + ' kelime';
-  $('#words').innerHTML = shown.map(wordChip).join('');
+  $('#words').innerHTML = shown.slice(0, listLimit).map(wordChip).join('');
+  renderMoreButton(shown.length - listLimit);
   for (const button of document.querySelectorAll('#filters .pill')) {
     button.classList.toggle('on', button.dataset.filter === filterMode);
   }
+}
+
+// "Daha fazla göster" button under the list; hidden when every word is already shown.
+function renderMoreButton(hiddenCount) {
+  const button = $('#moreWords');
+  button.hidden = hiddenCount <= 0;
+  button.textContent = `Daha fazla göster (${hiddenCount} kelime daha)`;
+}
+
+function showMoreWords() {
+  listLimit += LIST_PAGE;
+  renderWordList();
+}
+
+// A new search or filter starts the list from the top again.
+function resetListLimit() {
+  listLimit = LIST_PAGE;
 }
 
 function renderSettings() {
@@ -544,13 +564,15 @@ function bindEvents() {
   $('#say').addEventListener('click', speakSentence);
   $('#listen').addEventListener('click', () => speak(question.speak));
   $('#slow').addEventListener('click', () => speak(question.speak, 0.7));
-  $('#search').addEventListener('input', (e) => { searchText = e.target.value; renderWordList(); });
+  $('#search').addEventListener('input', (e) => { searchText = e.target.value; resetListLimit(); renderWordList(); });
   $('#filters').addEventListener('click', (e) => {
     const button = e.target.closest('.pill');
     if (!button) return;
     filterMode = button.dataset.filter;
+    resetListLimit();
     renderWordList();
   });
+  $('#moreWords').addEventListener('click', showMoreWords);
   $('#limit').addEventListener('change', onLimitChange);
   $('#sound').addEventListener('change', onSoundChange);
   $('#theme').addEventListener('change', onThemeChange);

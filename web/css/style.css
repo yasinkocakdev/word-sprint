@@ -44,6 +44,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .pill{min-height:44px;padding:8px 16px;border-radius:99px;background:var(--card);border:2px solid var(--line);font-weight:800;font-size:15px}
 .pill.on{background:var(--main);border-color:var(--main);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.more{display:flex;width:100%;margin-top:12px}
 .chip{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 10px}
 .chip b{display:block;font-weight:800;font-size:15px;overflow-wrap:anywhere}
 .chip small{display:block;color:var(--mut);font-size:12px;line-height:1.3;overflow-wrap:anywhere}
