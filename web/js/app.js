@@ -552,6 +552,12 @@ function onKeyDown(event) {
   }
 }
 
+// After a mouse click on a listen button, Enter should go on with the lesson, not replay the sound.
+// Keyboard "clicks" have detail 0 and keep their focus.
+function returnFocusAfterMouse(event, selector) {
+  if (event.detail > 0) $(selector).focus();
+}
+
 // ---------- Setup ----------
 function bindEvents() {
   $('#start').addEventListener('click', startLesson);
@@ -568,9 +574,9 @@ function bindEvents() {
   $('#check').addEventListener('click', checkCurrent);
   $('#skip').addEventListener('click', giveUp);
   $('#next').addEventListener('click', onNext);
-  $('#say').addEventListener('click', speakSentence);
-  $('#listen').addEventListener('click', () => speak(question.speak));
-  $('#slow').addEventListener('click', () => speak(question.speak, 0.7));
+  $('#say').addEventListener('click', (e) => { speakSentence(); returnFocusAfterMouse(e, '#next'); });
+  $('#listen').addEventListener('click', (e) => { speak(question.speak); returnFocusAfterMouse(e, '#typed'); });
+  $('#slow').addEventListener('click', (e) => { speak(question.speak, 0.7); returnFocusAfterMouse(e, '#typed'); });
   $('#search').addEventListener('input', (e) => { searchText = e.target.value; resetListLimit(); renderWordList(); });
   $('#filters').addEventListener('click', (e) => {
     const button = e.target.closest('.pill');
