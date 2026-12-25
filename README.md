@@ -2,7 +2,7 @@
 
 ## What it is
 
-A Duolingo-style vocabulary trainer with a Turkish interface for learning English words from A1 to B2. I wanted to study my own word list in short daily lessons instead of with flat flashcards: every question shows the word in a real sentence, and after each answer the app explains what the sentence means, how the word is used and, for verbs, its three forms. Spaced repetition brings back the words you keep getting wrong and spaces out the ones you already know.
+A Duolingo-style vocabulary trainer with a Turkish interface for learning English words from A1 to B2. I wanted to study my own word list in short daily lessons instead of with flat flashcards: every word comes with example sentences, and after each answer the app explains what the sentence means, how the word is used and, for verbs, its three forms. Spaced repetition brings back the words you keep getting wrong and spaces out the ones you already know.
 
 ![Word Sprint on mobile and desktop](docs/screenshot.png)
 
@@ -18,11 +18,11 @@ A Duolingo-style vocabulary trainer with a Turkish interface for learning Englis
 | D | Turkish meaning → English word, 4 choices | box 0–2 |
 | E | Listen and type the missing word (Web Speech API) | box 2+ |
 | F | Verb forms: "bring → 2nd form?" | box 3+, words with a verb |
-| G | Match 5 words with 5 meanings | once per lesson |
+| G | Match 5 words with 5 meanings | once per lesson (6+ words) |
 
 - **Spaced repetition:** Leitner boxes 0–5 with intervals of 0 / 1 / 3 / 7 / 14 / 30 days. A correct answer moves the word up one box; a wrong one sends it back to box 0 and it comes back the same day.
 - **Wrong answers come back differently:** a missed word returns at the end of the lesson with a different question type and a different sentence, so you learn the word, not the answer.
-- **Feedback after every answer:** the Turkish meaning of every option, the sentence with its translation (with a "listen" button), meaning, usage examples and the 1st/2nd/3rd verb forms.
+- **Feedback after every answer** (the match round just lists its pairs): the translation behind every option, the sentence with its translation (with a "listen" button), meaning, usage examples and the 1st/2nd/3rd verb forms.
 - **Game elements:** XP (+10 per correct answer, +5 bonus on a 3+ combo), combo counter, daily streak, progress bar, lesson summary.
 - **Your data stays in your browser** (localStorage). Export / import your progress as a JSON file to move to another device.
 - Light and dark theme, works on a 400px phone screen, keyboard shortcuts (1–4, Enter), respects `prefers-reduced-motion`.
@@ -34,7 +34,7 @@ A Duolingo-style vocabulary trainer with a Turkish interface for learning Englis
 npx serve web
 ```
 
-Then open the address it prints. Browsers block `fetch()` for pages opened straight from disk (`file://`), so double-clicking `web/index.html` shows a "could not load words" message; use a local server like the one above.
+Then open the address it prints. Browsers block JavaScript modules and `fetch()` for pages opened straight from disk (`file://`), so double-clicking `web/index.html` leaves the start button stuck on "Yükleniyor…" (loading); use a local server like the one above.
 
 Tests (Node 18+ , no dependencies):
 
@@ -50,10 +50,6 @@ node tests/validate-data.js  # checks web/data/words.json
 - Cloudflare Workers (static assets) for hosting
 
 Built with the help of Claude Code.
-
-## What I learned
-
-TODO (Yasin)
 
 ## License
 

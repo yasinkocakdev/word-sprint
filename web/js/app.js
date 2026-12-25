@@ -1,7 +1,7 @@
 // Kelime Koşusu: screens (home, lesson, feedback, done) and the lesson flow.
 // Question logic lives in quiz.js, box/date math in srs.js, saving in storage.js.
 import { todayStr, review, isDue, isLearned, newWordsLeft, countNewWord, updateStreak, currentStreak, xpForAnswer, pickLessonWords } from './srs.js';
-import { createLesson, nextQuestion, recordAnswer, lessonProgress, isChoiceCorrect, isCorrectAnswer, shuffle } from './quiz.js';
+import { createLesson, nextQuestion, recordAnswer, lessonProgress, isChoiceCorrect, isCorrectAnswer, isMatchPair, shuffle } from './quiz.js';
 import { loadState, saveState, exportState, importFile } from './storage.js';
 
 const $ = (selector) => document.querySelector(selector);
@@ -289,7 +289,10 @@ function renderMatch(q) {
 function selectOption(index) {
   if (answered || !question || question.input !== 'choice') return;
   selected = index;
-  document.querySelectorAll('#opts .opt').forEach((b, i) => b.classList.toggle('sel', i === index));
+  const options = document.querySelectorAll('#opts .opt');
+  options.forEach((b, i) => b.classList.toggle('sel', i === index));
+  // Focus follows the pick, so Enter never re-selects an option that was focused earlier.
+  if (options[index]) options[index].focus();
   $('#check').disabled = false;
 }
 
@@ -358,7 +361,8 @@ function onMatchClick(event) {
     return;
   }
   matchState.picked = null;
-  if (first.id === pick.id) markMatched(first.button, button);
+  const [en, tr] = first.side === 'en' ? [first, pick] : [pick, first];
+  if (isMatchPair(question.pairs, en.id, tr.id)) markMatched(first.button, button);
   else flashWrong(first.button, button);
 }
 
@@ -534,6 +538,9 @@ function doneNote() {
 function onKeyDown(event) {
   if ($('#lesson').hidden) return;
   if (event.key === 'Enter') {
+    // A focused button keeps its own Enter (quit, listen, match tiles, options not picked yet).
+    const button = event.target.closest('button');
+    if (button && !button.disabled && !button.closest('[hidden]') && !button.matches('#opts .opt.sel')) return;
     event.preventDefault(); // stops a focused button from also firing its click
     if (awaitingNext) onNext();
     else checkCurrent();
@@ -543,6 +550,12 @@ function onKeyDown(event) {
   if (!typing && !answered && question && question.input === 'choice' && /^[1-4]$/.test(event.key)) {
     selectOption(Number(event.key) - 1);
   }
+}
+
+// After a mouse click on a listen button, Enter should go on with the lesson, not replay the sound.
+// Keyboard "clicks" have detail 0 and keep their focus.
+function returnFocusAfterMouse(event, selector) {
+  if (event.detail > 0) $(selector).focus();
 }
 
 // ---------- Setup ----------
@@ -561,9 +574,9 @@ function bindEvents() {
   $('#check').addEventListener('click', checkCurrent);
   $('#skip').addEventListener('click', giveUp);
   $('#next').addEventListener('click', onNext);
-  $('#say').addEventListener('click', speakSentence);
-  $('#listen').addEventListener('click', () => speak(question.speak));
-  $('#slow').addEventListener('click', () => speak(question.speak, 0.7));
+  $('#say').addEventListener('click', (e) => { speakSentence(); returnFocusAfterMouse(e, '#next'); });
+  $('#listen').addEventListener('click', (e) => { speak(question.speak); returnFocusAfterMouse(e, '#typed'); });
+  $('#slow').addEventListener('click', (e) => { speak(question.speak, 0.7); returnFocusAfterMouse(e, '#typed'); });
   $('#search').addEventListener('input', (e) => { searchText = e.target.value; resetListLimit(); renderWordList(); });
   $('#filters').addEventListener('click', (e) => {
     const button = e.target.closest('.pill');

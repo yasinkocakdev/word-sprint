@@ -369,6 +369,35 @@ test('buildQuestion F: verb form prompt (own verb and related verb)', () => {
   if (alt.prompt.includes('3.')) assert.equal(quiz.isCorrectAnswer('gotten', alt.answer), true);
 });
 
+test('buildQuestion D: no distractor with the same meaning as the answer', () => {
+  const twin = makeWord(13, 'desk', 'isim', 'masa', ['desk', 'desk', 'desk']);
+  const words = [...WORDS, twin];
+  for (let i = 0; i < 50; i++) {
+    const q = quiz.buildQuestion('D', WORDS[3], 0, words);
+    assert.ok(!q.options.some((o) => o.text === 'desk'), '"desk" is also a right answer for "masa"');
+  }
+});
+
+test('buildQuestion A: no distractor with the same meaning as the answer', () => {
+  const twin = makeWord(13, 'desk', 'isim', 'masa', ['desk', 'desk', 'desk']);
+  const words = [...WORDS, twin];
+  for (let i = 0; i < 50; i++) {
+    const q = quiz.buildQuestion('A', WORDS[3], 0, words);
+    assert.ok(!q.options.some((o) => o.text === 'desk'), '"desk" means the same as "table"');
+  }
+});
+
+test('isMatchPair: words with the same meaning can swap places', () => {
+  const pairs = [
+    { id: 'nearly', en: 'nearly', tr: 'neredeyse' },
+    { id: 'almost', en: 'almost', tr: 'neredeyse' },
+    { id: 'door', en: 'door', tr: 'kapı' },
+  ];
+  assert.equal(quiz.isMatchPair(pairs, 'nearly', 'nearly'), true);
+  assert.equal(quiz.isMatchPair(pairs, 'nearly', 'almost'), true);
+  assert.equal(quiz.isMatchPair(pairs, 'nearly', 'door'), false);
+});
+
 test('buildMatchQuestion G: 5 pairs', () => {
   const q = quiz.buildMatchQuestion(WORDS.slice(0, 5));
   assert.equal(q.type, 'G');
