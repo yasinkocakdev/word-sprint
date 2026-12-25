@@ -152,6 +152,11 @@ function sameMeaning(a, b) {
   return normalize(a) === normalize(b);
 }
 
+// A synonym with the identical meaning would be a second right answer, so it cannot be a distractor.
+function withoutSynonyms(word, allWords) {
+  return allWords.filter((w) => !sameMeaning(w.meaning, word.meaning));
+}
+
 // Number of equal letters at the end of two strings (max 2).
 function sharedEnding(a, b) {
   if (a.slice(-2) === b.slice(-2)) return 2;
@@ -208,7 +213,7 @@ function buildTypeA(word, sentenceIndex, allWords) {
   q.input = 'choice';
   const correct = { text: answer, gloss: word.meaning };
   const makeOption = (w) => ({ text: answerLikeThis(w, answer), gloss: w.meaning });
-  q.options = buildOptions(word, allWords, correct, makeOption);
+  q.options = buildOptions(word, withoutSynonyms(word, allWords), correct, makeOption);
   return q;
 }
 
@@ -238,9 +243,7 @@ function buildTypeD(word, sentenceIndex, allWords) {
   q.input = 'choice';
   const correct = { text: word.word.toLowerCase(), gloss: word.meaning };
   const makeOption = (w) => ({ text: w.word.toLowerCase(), gloss: w.meaning });
-  // A synonym with the same meaning would be a second right answer.
-  const others = allWords.filter((w) => !sameMeaning(w.meaning, word.meaning));
-  q.options = buildOptions(word, others, correct, makeOption);
+  q.options = buildOptions(word, withoutSynonyms(word, allWords), correct, makeOption);
   return q;
 }
 

@@ -378,6 +378,15 @@ test('buildQuestion D: no distractor with the same meaning as the answer', () =>
   }
 });
 
+test('buildQuestion A: no distractor with the same meaning as the answer', () => {
+  const twin = makeWord(13, 'desk', 'isim', 'masa', ['desk', 'desk', 'desk']);
+  const words = [...WORDS, twin];
+  for (let i = 0; i < 50; i++) {
+    const q = quiz.buildQuestion('A', WORDS[3], 0, words);
+    assert.ok(!q.options.some((o) => o.text === 'desk'), '"desk" means the same as "table"');
+  }
+});
+
 test('isMatchPair: words with the same meaning can swap places', () => {
   const pairs = [
     { id: 'nearly', en: 'nearly', tr: 'neredeyse' },
