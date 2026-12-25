@@ -1,7 +1,7 @@
 // Kelime Koşusu: screens (home, lesson, feedback, done) and the lesson flow.
 // Question logic lives in quiz.js, box/date math in srs.js, saving in storage.js.
 import { todayStr, review, isDue, isLearned, newWordsLeft, countNewWord, updateStreak, currentStreak, xpForAnswer, pickLessonWords } from './srs.js';
-import { createLesson, nextQuestion, recordAnswer, lessonProgress, isChoiceCorrect, isCorrectAnswer, shuffle } from './quiz.js';
+import { createLesson, nextQuestion, recordAnswer, lessonProgress, isChoiceCorrect, isCorrectAnswer, isMatchPair, shuffle } from './quiz.js';
 import { loadState, saveState, exportState, importFile } from './storage.js';
 
 const $ = (selector) => document.querySelector(selector);
@@ -358,7 +358,8 @@ function onMatchClick(event) {
     return;
   }
   matchState.picked = null;
-  if (first.id === pick.id) markMatched(first.button, button);
+  const [en, tr] = first.side === 'en' ? [first, pick] : [pick, first];
+  if (isMatchPair(question.pairs, en.id, tr.id)) markMatched(first.button, button);
   else flashWrong(first.button, button);
 }
 
