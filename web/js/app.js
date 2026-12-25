@@ -537,7 +537,7 @@ function onKeyDown(event) {
   if (event.key === 'Enter') {
     // A focused button keeps its own Enter (quit, listen, match tiles, options not picked yet).
     const button = event.target.closest('button');
-    if (button && !button.closest('[hidden]') && !button.matches('#opts .opt.sel')) return;
+    if (button && !button.disabled && !button.closest('[hidden]') && !button.matches('#opts .opt.sel')) return;
     event.preventDefault(); // stops a focused button from also firing its click
     if (awaitingNext) onNext();
     else checkCurrent();
