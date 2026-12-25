@@ -34,7 +34,7 @@ A Duolingo-style vocabulary trainer with a Turkish interface for learning Englis
 npx serve web
 ```
 
-Then open the address it prints. Browsers block `fetch()` for pages opened straight from disk (`file://`), so double-clicking `web/index.html` shows a "could not load words" message; use a local server like the one above.
+Then open the address it prints. Browsers block JavaScript modules and `fetch()` for pages opened straight from disk (`file://`), so double-clicking `web/index.html` leaves the start button stuck on "Yükleniyor…" (loading); use a local server like the one above.
 
 Tests (Node 18+ , no dependencies):
 
