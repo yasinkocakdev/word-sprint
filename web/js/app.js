@@ -289,7 +289,10 @@ function renderMatch(q) {
 function selectOption(index) {
   if (answered || !question || question.input !== 'choice') return;
   selected = index;
-  document.querySelectorAll('#opts .opt').forEach((b, i) => b.classList.toggle('sel', i === index));
+  const options = document.querySelectorAll('#opts .opt');
+  options.forEach((b, i) => b.classList.toggle('sel', i === index));
+  // Focus follows the pick, so Enter never re-selects an option that was focused earlier.
+  if (options[index]) options[index].focus();
   $('#check').disabled = false;
 }
 
