@@ -34,9 +34,10 @@ const browser = inWebkit ? await webkit.launch() : await chromium.launch(chromeO
 let failed = 0;
 
 // Every test gets a fresh browser profile and must finish without console errors.
-async function test(name, fn, { saved, allowErrors = false, ...options } = {}) {
+async function test(name, fn, { saved, fakeSpeech = false, allowErrors = false, ...options } = {}) {
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, ...options });
   if (saved) await context.addInitScript(([key, value]) => localStorage.getItem(key) ?? localStorage.setItem(key, value), [KEY, saved]);
+  if (fakeSpeech) await context.addInitScript(replaceSpeech);
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -55,6 +56,14 @@ async function test(name, fn, { saved, allowErrors = false, ...options } = {}) {
 }
 
 // ---------- helpers ----------
+
+// Test machines have no sound, so this writes down what would be read aloud.
+function replaceSpeech() {
+  window.spoken = [];
+  const speech = { speak: (u) => window.spoken.push(u.text), cancel() {}, getVoices: () => [], addEventListener() {} };
+  Object.defineProperty(window, 'speechSynthesis', { value: speech });
+  window.SpeechSynthesisUtterance = function (text) { this.text = text; };
+}
 
 const text = (page, selector) => page.locator(selector).innerText();
 const savedState = (page) => page.evaluate((key) => JSON.parse(localStorage.getItem(key)), KEY);
@@ -205,7 +214,6 @@ await test('reload in the middle of a lesson loses nothing', async (page) => {
 const boxFour = Object.fromEntries(WORDS.filter((w) => !w.verb).slice(0, 3).map((w) => [w.id, { box: 4, due: '2026-01-01', right: 4, wrong: 0 }]));
 
 await test('listening can be swapped for typing without a penalty', async (page) => {
-  if (!(await page.evaluate(() => 'speechSynthesis' in window))) return console.log('  (no speech in this browser, skipped)');
   await page.locator('#limit').fill('5');
   for (let guard = 0; guard < 30; guard++) {
     await start(page);
@@ -214,11 +222,12 @@ await test('listening can be swapped for typing without a penalty', async (page)
     await page.waitForSelector('#home:not([hidden])');
   }
   const sentence = await text(page, '#qSent');
+  assert.equal((await page.evaluate(() => window.spoken)).at(-1), sentence.replace('?', await rightAnswer(page)));
   await page.click('#cantListen');
   assert.equal(await text(page, '#qTag'), 'Kelimeyi yaz');
   assert.equal(await text(page, '#qSent'), sentence);
   assert.equal(Object.values((await savedState(page))?.progress ?? {}).some((c) => c.wrong || c.unknown), false);
-}, { saved: state(boxFour) });
+}, { saved: state(boxFour), fakeSpeech: true });
 
 await test('one slip in a typed word is called close', async (page) => {
   for (let guard = 0; guard < 30; guard++) {
@@ -231,7 +240,7 @@ await test('one slip in a typed word is called close', async (page) => {
   await page.fill('#typed', answer.slice(0, -1) + 'q');
   await page.click('#check');
   assert.equal(await text(page, '#fVerdict'), 'Çok yakındı!');
-}, { saved: state(boxFour) });
+}, { saved: state(boxFour), fakeSpeech: true });
 
 await test('works offline after the first visit', async (page, context) => {
   await page.evaluate(() => navigator.serviceWorker.ready);
