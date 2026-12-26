@@ -50,7 +50,7 @@ async function test(name, fn, { saved, fakeSpeech = false, allowErrors = false, 
     console.log(`✓ ${name}`);
   } catch (error) {
     failed++;
-    console.log(`✗ ${name}\n    ${error.message.split('\n').slice(0, 6).join('\n    ')}`);
+    console.log(`✗ ${name}\n    ${error.message.split('\n').slice(0, 25).join('\n    ')}`);
   }
   await context.close();
 }
