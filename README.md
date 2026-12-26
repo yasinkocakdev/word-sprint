@@ -4,6 +4,8 @@
 
 A Duolingo-style vocabulary trainer with a Turkish interface for learning English words from A1 to B2. I wanted to study my own word list in short daily lessons instead of with flat flashcards: every word comes with example sentences, and after each answer the app explains what the sentence means, how the word is used and, for verbs, its three forms. Spaced repetition brings back the words you keep getting wrong and spaces out the ones you already know.
 
+**Live app:** https://word-sprint.yasinkocakdev.workers.dev
+
 ![Word Sprint on mobile and desktop](docs/screenshot.png)
 
 ## Features
@@ -23,8 +25,10 @@ A Duolingo-style vocabulary trainer with a Turkish interface for learning Englis
 - **Spaced repetition:** Leitner boxes 0–5 with intervals of 0 / 1 / 3 / 7 / 14 / 30 days. A correct answer moves the word up one box; a wrong one sends it back to box 0 and it comes back the same day.
 - **Wrong answers come back differently:** a missed word returns at the end of the lesson with a different question type and a different sentence, so you learn the word, not the answer.
 - **Feedback after every answer** (the match round just lists its pairs): the translation behind every option, the sentence with its translation (with a "listen" button), meaning, usage examples and the 1st/2nd/3rd verb forms.
+- **Hard words:** each lesson ends with the words you missed (one tap copies the list), and the home screen offers an extra round with the words you miss most. That round is practice, so boxes and review dates don't change.
 - **Game elements:** XP (+10 per correct answer, +5 bonus on a 3+ combo), combo counter, daily streak, progress bar, lesson summary.
 - **Your data stays in your browser** (localStorage). Export / import your progress as a JSON file to move to another device.
+- Can be added to a phone's home screen and opened like an app (needs an internet connection).
 - Light and dark theme, works on a 400px phone screen, keyboard shortcuts (1–4, Enter), respects `prefers-reduced-motion`.
 - British spellings are accepted when typing (organise = organize, colour = color).
 
