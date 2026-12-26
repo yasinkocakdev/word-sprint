@@ -6,6 +6,12 @@ export const INTERVALS = [0, 1, 3, 7, 14, 30];
 export const LESSON_SIZE = 10;
 const MAX_BOX = 5;
 
+// How a question ended. "unknown" is the "Bilmiyorum" button: the word still needs practice,
+// but not knowing is not a mistake, so it is counted apart from a wrong answer.
+export const RIGHT = 'right';
+export const WRONG = 'wrong';
+export const UNKNOWN = 'unknown';
+
 function pad(n) {
   return String(n).padStart(2, '0');
 }
@@ -24,13 +30,11 @@ export function addDays(dayStr, n) {
 }
 
 // Returns a NEW card after an answer. A new word has no card yet (undefined).
-export function review(card, correct, today) {
-  const old = card || { box: 0, due: today, right: 0, wrong: 0 };
-  if (correct) {
-    const box = Math.min(old.box + 1, MAX_BOX);
-    return { ...old, box, due: addDays(today, INTERVALS[box]), right: old.right + 1 };
-  }
-  return { ...old, box: 0, due: today, wrong: old.wrong + 1 };
+// Wrong and unknown words both start again from box 0, because both must be learned again.
+export function review(card, outcome, today) {
+  const old = { box: 0, due: today, right: 0, wrong: 0, unknown: 0, ...card };
+  const box = outcome === RIGHT ? Math.min(old.box + 1, MAX_BOX) : 0;
+  return { ...old, box, due: addDays(today, INTERVALS[box]), [outcome]: old[outcome] + 1 };
 }
 
 export function isDue(card, today) {
@@ -41,16 +45,21 @@ export function isLearned(card) {
   return !!card && card.box >= 3;
 }
 
-// Missed at least once and not learned yet.
+// Not learned yet, and answered wrong or not known again after the first meeting.
+// One "Bilmiyorum" is not enough: nobody knows a word before learning it.
 export function isHard(card) {
-  return !!card && card.wrong > 0 && !isLearned(card);
+  return !!card && !isLearned(card) && (card.wrong > 0 || card.unknown > 1);
+}
+
+function missCount(card) {
+  return card.wrong + (card.unknown || 0);
 }
 
 // Hard words, most missed first.
 export function hardWords(words, progress) {
   return words
     .filter((w) => isHard(progress[w.id]))
-    .sort((a, b) => progress[b.id].wrong - progress[a.id].wrong || a.order - b.order);
+    .sort((a, b) => missCount(progress[b.id]) - missCount(progress[a.id]) || a.order - b.order);
 }
 
 // New words started today.
@@ -83,9 +92,18 @@ export function currentStreak(stats, today) {
   return alive ? stats.streak : 0;
 }
 
+// Totals over all words: { right, wrong, unknown }.
+export function answerTotals(progress) {
+  const totals = { right: 0, wrong: 0, unknown: 0 };
+  for (const card of Object.values(progress)) {
+    for (const outcome of Object.keys(totals)) totals[outcome] += card[outcome] || 0;
+  }
+  return totals;
+}
+
 // combo = number of correct answers in a row, including this one.
-export function xpForAnswer(correct, combo) {
-  if (!correct) return 0;
+export function xpForAnswer(outcome, combo) {
+  if (outcome !== RIGHT) return 0;
   return combo >= 3 ? 15 : 10;
 }
 

@@ -4,6 +4,8 @@
 import { todayStr } from './srs.js';
 
 const STORAGE_KEY = 'word-sprint-v1';
+const BROKEN_KEY = 'word-sprint-broken'; // unreadable data is kept here instead of being overwritten
+const MAX_BOX = 5;
 
 export const DEFAULT_STATE = {
   progress: {},
@@ -11,41 +13,74 @@ export const DEFAULT_STATE = {
   settings: { dailyLimit: 30, sound: true, theme: 'auto' },
 };
 
-function copyDefaults() {
-  return JSON.parse(JSON.stringify(DEFAULT_STATE));
-}
-
 function isPlainObject(value) {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
-// Keeps settings valid even if someone edited the file by hand.
-function cleanSettings(settings) {
-  const limit = Math.round(Number(settings.dailyLimit));
-  settings.dailyLimit = Number.isFinite(limit) ? Math.min(100, Math.max(5, limit)) : 30;
-  settings.sound = settings.sound !== false;
-  if (!['auto', 'light', 'dark'].includes(settings.theme)) settings.theme = 'auto';
-  return settings;
+// ---------- cleaning: saved data can be old, damaged or edited by hand ----------
+
+function count(value) {
+  return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
 }
 
-// Puts saved data on top of the defaults, so missing fields always exist.
-function mergeWithDefaults(raw) {
-  const state = copyDefaults();
-  if (!isPlainObject(raw)) return state;
-  if (isPlainObject(raw.progress)) state.progress = raw.progress;
-  if (isPlainObject(raw.stats)) Object.assign(state.stats, raw.stats);
-  if (isPlainObject(raw.settings)) Object.assign(state.settings, raw.settings);
-  cleanSettings(state.settings);
-  return state;
+function day(value) {
+  return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : '';
 }
+
+// A card without a valid date gets '', which sorts before every date: the word is simply due now.
+function cleanCard(card) {
+  return {
+    box: Math.min(count(card.box), MAX_BOX),
+    due: day(card.due),
+    right: count(card.right),
+    wrong: count(card.wrong),
+    unknown: count(card.unknown),
+  };
+}
+
+function cleanProgress(progress) {
+  const cards = Object.entries(isPlainObject(progress) ? progress : {});
+  return Object.fromEntries(cards.filter(([, card]) => isPlainObject(card)).map(([id, card]) => [id, cleanCard(card)]));
+}
+
+function cleanStats(stats) {
+  const s = isPlainObject(stats) ? stats : {};
+  return { xp: count(s.xp), streak: count(s.streak), lastDay: day(s.lastDay), newDay: day(s.newDay), newCount: count(s.newCount) };
+}
+
+function cleanSettings(settings) {
+  const s = { ...DEFAULT_STATE.settings, ...(isPlainObject(settings) ? settings : {}) };
+  const limit = Math.round(Number(s.dailyLimit));
+  return {
+    dailyLimit: Number.isFinite(limit) ? Math.min(100, Math.max(5, limit)) : DEFAULT_STATE.settings.dailyLimit,
+    sound: s.sound !== false,
+    theme: ['auto', 'light', 'dark'].includes(s.theme) ? s.theme : 'auto',
+  };
+}
+
+function cleanState(raw) {
+  const data = isPlainObject(raw) ? raw : {};
+  return { progress: cleanProgress(data.progress), stats: cleanStats(data.stats), settings: cleanSettings(data.settings) };
+}
+
+// ---------- localStorage ----------
 
 export function loadState() {
+  let text = null;
   try {
-    const text = localStorage.getItem(STORAGE_KEY);
-    if (!text) return copyDefaults();
-    return mergeWithDefaults(JSON.parse(text));
+    text = localStorage.getItem(STORAGE_KEY);
+    return cleanState(text ? JSON.parse(text) : null);
   } catch (error) {
-    return copyDefaults();
+    keepBroken(text);
+    return cleanState(null);
+  }
+}
+
+function keepBroken(text) {
+  try {
+    if (text) localStorage.setItem(BROKEN_KEY, text);
+  } catch (error) {
+    // Storage is blocked or full: nothing more we can do.
   }
 }
 
@@ -59,18 +94,30 @@ export function saveState(state) {
   }
 }
 
+// Calls back with the new state when another tab of the app saves.
+export function onOtherTabSave(callback) {
+  window.addEventListener('storage', (event) => {
+    if (event.key === STORAGE_KEY && event.newValue) callback(loadState());
+  });
+}
+
+// Asks the browser not to delete the progress when it needs space. It may say no.
+export function askToKeepData() {
+  navigator.storage?.persist?.().catch(() => {});
+}
+
+// ---------- JSON file ----------
+
 // Pure: turns the text of an exported file into a state. Throws if it is not valid.
 export function parseImported(text) {
-  let data;
+  let data = null;
   try {
     data = JSON.parse(text);
   } catch (error) {
-    throw new Error('Geçersiz dosya');
+    // Handled below, together with valid JSON that is not a progress file.
   }
-  if (!isPlainObject(data) || !isPlainObject(data.progress)) {
-    throw new Error('Geçersiz dosya');
-  }
-  return mergeWithDefaults(data);
+  if (!isPlainObject(data) || !isPlainObject(data.progress)) throw new Error('Geçersiz dosya');
+  return cleanState(data);
 }
 
 // Browser only: downloads the state as a JSON file.
@@ -83,11 +130,10 @@ export function exportState(state) {
   document.body.appendChild(link);
   link.click();
   link.remove();
-  URL.revokeObjectURL(url);
+  setTimeout(() => URL.revokeObjectURL(url), 10000); // some browsers read the file after the click
 }
 
 // Browser only: reads a chosen file and returns a Promise of the new state.
 export async function importFile(file) {
-  const text = await file.text();
-  return parseImported(text);
+  return parseImported(await file.text());
 }
