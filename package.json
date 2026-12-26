@@ -3,6 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/run.js && node tests/validate-data.js"
+    "test": "node tests/run.js && node tests/validate-data.js",
+    "test:e2e": "node tests/e2e.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
   }
 }
