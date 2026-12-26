@@ -34,6 +34,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 #start{background:#fff;color:var(--main2);box-shadow:0 5px 0 #0f2f86;width:100%;font-size:20px}
 #start:active{box-shadow:0 1px 0 #0f2f86}
 #start[disabled]{opacity:.7;background:#fff;color:var(--main2);box-shadow:0 5px 0 #0f2f86}
+#startHard{width:100%;margin-top:14px;background:rgba(255,255,255,.16);box-shadow:0 5px 0 rgba(0,0,0,.18);font-size:17px}
+#startHard:active{box-shadow:0 1px 0 rgba(0,0,0,.18)}
 #note{font-size:14px;margin-top:12px;opacity:.9;min-height:1em}
 
 /* Home: word list */

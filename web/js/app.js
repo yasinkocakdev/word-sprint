@@ -1,6 +1,6 @@
 // Kelime Koşusu: screens (home, lesson, feedback, done) and the lesson flow.
 // Question logic lives in quiz.js, box/date math in srs.js, saving in storage.js.
-import { todayStr, review, isDue, isLearned, newWordsLeft, countNewWord, updateStreak, currentStreak, xpForAnswer, pickLessonWords } from './srs.js';
+import { todayStr, review, isDue, isLearned, isHard, hardWords, newWordsLeft, newWordsToday, countNewWord, updateStreak, currentStreak, xpForAnswer, pickLessonWords, LESSON_SIZE } from './srs.js';
 import { createLesson, nextQuestion, recordAnswer, lessonProgress, isChoiceCorrect, isCorrectAnswer, isMatchPair, shuffle } from './quiz.js';
 import { loadState, saveState, exportState, importFile } from './storage.js';
 
@@ -23,7 +23,7 @@ let selected = null;     // index of the picked option (choice questions)
 let matchState = null;   // progress of the current match question
 let lessonXp = 0;        // XP earned in this lesson
 let lessonWordCount = 0; // number of words in this lesson
-let filterMode = 'all';  // word list filter: all | new | learning | learned
+let filterMode = 'all';  // word list filter: all | new | learning | learned | hard
 let searchText = '';
 const LIST_PAGE = 50;    // how many words the home list shows at a time
 let listLimit = LIST_PAGE; // grows by LIST_PAGE with "Daha fazla göster"
@@ -96,8 +96,12 @@ function renderStats() {
   start.disabled = words.length === 0;
   start.textContent = words.length === 0 ? 'Yükleniyor…' : total > 0 ? 'Derse başla' : 'Serbest tekrar yap';
   if (words.length > 0) {
-    $('#note').textContent = total > 0 ? '' : 'Bugün bekleyen kelime yok. İstersen serbest tekrar yapabilirsin.';
+    const fresh = `Bugün ${newWordsToday(state.stats, todayStr())}/${state.settings.dailyLimit} yeni kelime.`;
+    $('#note').textContent = total > 0 ? fresh : fresh + ' Bekleyen kelime yok, istersen serbest tekrar yapabilirsin.';
   }
+  const hardCount = hardWords(words, state.progress).length;
+  $('#startHard').hidden = hardCount === 0;
+  $('#startHard').textContent = `Zor kelimeleri çalış (${hardCount})`;
 }
 
 // Status of a word for the list filter: new (no card), learning (box 0-2), learned (box 3+).
@@ -112,6 +116,12 @@ function matchesSearch(word, text) {
   return word.word.toLowerCase().includes(text) || word.meaning.toLocaleLowerCase('tr').includes(text);
 }
 
+function matchesFilter(word) {
+  if (filterMode === 'all') return true;
+  if (filterMode === 'hard') return isHard(state.progress[word.id]);
+  return wordStatus(word) === filterMode;
+}
+
 function wordChip(word) {
   const box = state.progress[word.id] ? state.progress[word.id].box : 0;
   const bars = [1, 2, 3, 4, 5].map((i) => `<i class="${i <= box ? 'on' : ''}"></i>`).join('');
@@ -120,7 +130,7 @@ function wordChip(word) {
 
 function renderWordList() {
   const text = searchText.trim().toLocaleLowerCase('tr');
-  const shown = words.filter((w) => (filterMode === 'all' || wordStatus(w) === filterMode) && matchesSearch(w, text));
+  const shown = words.filter((w) => matchesFilter(w) && matchesSearch(w, text));
   $('#wordCount').textContent = shown.length + ' kelime';
   $('#words').innerHTML = shown.slice(0, listLimit).map(wordChip).join('');
   renderMoreButton(shown.length - listLimit);
@@ -192,7 +202,16 @@ function startLesson() {
   const today = todayStr();
   const left = newWordsLeft(state.stats, today, state.settings.dailyLimit);
   const pick = pickLessonWords(words, state.progress, today, left);
-  lesson = createLesson(pick.words, pick.practice);
+  openLesson(pick.words, pick.practice);
+}
+
+// Extra round with the words missed most. It is practice: boxes and dates stay as they are.
+function startHardLesson() {
+  openLesson(hardWords(words, state.progress).slice(0, LESSON_SIZE), true);
+}
+
+function openLesson(lessonWords, practice) {
+  lesson = createLesson(lessonWords, practice);
   lessonXp = 0;
   lessonWordCount = lesson.queue.length; // createLesson may keep 9 words when there is a match round
   showScreen('lesson');
@@ -590,6 +609,7 @@ function returnFocusAfterMouse(event, selector) {
 // ---------- Setup ----------
 function bindEvents() {
   $('#start').addEventListener('click', startLesson);
+  $('#startHard').addEventListener('click', startHardLesson);
   $('#again').addEventListener('click', startLesson);
   $('#home2').addEventListener('click', goHome);
   $('#copyMissed').addEventListener('click', copyMissed);

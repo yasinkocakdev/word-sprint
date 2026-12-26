@@ -578,5 +578,17 @@ test('a lesson remembers each missed word once, and correct words never', () => 
   assert.deepEqual(lesson.missed.map((w) => w.id), [missedWord.id]);
 });
 
+test('hardWords: missed and not learned yet, most missed first', () => {
+  const [a, b, c, d] = WORDS;
+  const card = (box, wrong) => ({ box, due: '2026-05-10', right: 1, wrong });
+  const progress = { [a.id]: card(1, 1), [b.id]: card(0, 4), [c.id]: card(3, 5), [d.id]: card(1, 0) };
+  assert.deepEqual(srs.hardWords(WORDS, progress).map((w) => w.id), [b.id, a.id]);
+});
+
+test('newWordsToday is 0 on a new day', () => {
+  assert.equal(srs.newWordsToday({ newDay: '2026-05-10', newCount: 7 }, '2026-05-10'), 7);
+  assert.equal(srs.newWordsToday({ newDay: '2026-05-10', newCount: 7 }, '2026-05-11'), 0);
+});
+
 console.log(`\n${passed} passed, ${failed} failed`);
 process.exit(failed > 0 ? 1 : 0);
