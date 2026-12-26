@@ -19,7 +19,7 @@ const server = http.createServer(async (request, response) => {
   const file = path === '/' ? 'index.html' : path.slice(1);
   try {
     const body = await readFile(WEB + file);
-    response.writeHead(200, { 'Content-Type': TYPES[file.split('.').pop()] || 'text/plain', 'Content-Security-Policy': CSP });
+    response.writeHead(200, { 'Content-Type': TYPES[file.split('.').pop()] || 'text/plain', 'Content-Security-Policy': CSP, 'Cache-Control': 'no-store' });
     response.end(body);
   } catch (error) {
     response.writeHead(404).end();
