@@ -260,6 +260,7 @@ function showQuestion(q) {
   else if (q.input === 'text') renderTextInput(q);
   else renderMatch(q);
   updateTopBar();
+  window.scrollTo(0, 0);
 }
 
 function renderOptions(q) {
@@ -409,7 +410,17 @@ function openFeedback(correct) {
   fb.className = correct ? 'ok' : 'bad';
   $('#next').className = 'btn ' + (correct ? 'ok' : 'bad');
   updateTopBar();
-  setTimeout(() => $('#next').focus(), 30);
+  // Focus without the browser's own scroll, which would jump past the explanation on a phone.
+  setTimeout(() => {
+    $('#next').focus({ preventScroll: true });
+    revealFeedback();
+  }, 30);
+}
+
+// On a small screen, bring the verdict into view; on a big one there is nothing to scroll.
+function revealFeedback() {
+  const fb = $('#fb');
+  if (fb.getBoundingClientRect().bottom > window.innerHeight) fb.scrollIntoView({ block: 'start' });
 }
 
 function showFeedback(correct, input, requeued) {

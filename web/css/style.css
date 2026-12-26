@@ -92,7 +92,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .mcol .opt{font-size:17px;min-height:56px}
 
 /* Feedback panel */
-#fb{border-radius:20px;padding:18px 18px 20px;margin-top:6px}
+#fb{border-radius:20px;padding:18px 18px 20px;margin-top:6px;scroll-margin-top:10px}
 #fb.ok{background:var(--okbg)}
 #fb.bad{background:var(--badbg)}
 .verdict{font-size:24px;font-weight:900;margin:0 0 2px}
@@ -113,7 +113,7 @@ ul.use li{margin:3px 0}
 .forms b{font-size:18px;overflow-wrap:anywhere}
 .fam{margin:6px 0 0;color:var(--mut);font-size:15px}
 .chain{margin:8px 0 0;font-size:20px;font-weight:900;color:var(--main);text-align:center}
-#fb .btn{width:100%;margin-top:16px}
+#fb .btn{width:100%;margin-top:16px;position:sticky;bottom:calc(14px + env(safe-area-inset-bottom,0px))}
 
 /* Done screen */
 .big{text-align:center}
