@@ -1,7 +1,8 @@
-// Question types (A-G), choosing questions for a lesson, and checking answers.
+// Question types (A-G), choosing questions for a lesson, and keeping count of its answers.
 // No DOM and no storage here: app.js draws the questions this file builds.
 
-import { LESSON_SIZE } from './srs.js';
+import { LESSON_SIZE, RIGHT, WRONG } from './srs.js';
+import { normalize } from './answers.js';
 
 const TAGS = {
   A: 'Boşluğu doldur',
@@ -30,67 +31,6 @@ export function shuffle(array) {
 
 function pickRandom(array) {
   return array[Math.floor(Math.random() * array.length)];
-}
-
-// ---------- answer checking ----------
-
-// Trim, lowercase, collapse spaces, and turn the curly apostrophe into a normal one.
-export function normalize(s) {
-  return String(s).replace(/’/g, "'").trim().toLowerCase().replace(/\s+/g, ' ');
-}
-
-// Each rule turns an American word into its British spelling (or returns the same word).
-const BRITISH_RULES = [
-  // organize -> organise, realization -> realisation (needs 3+ letters before "iz")
-  (w) => w.replace(/^(\w{3,})iz(e|ed|es|ing|ation|ations)$/, '$1is$2'),
-  // analyze -> analyse
-  (w) => w.replace(/yz(e|ed|es|ing)$/, 'ys$1'),
-  // color -> colour (only words of 5+ letters, so "for" never becomes "four")
-  (w) => (w.length >= 5 ? w.replace(/or(s|ed)?$/, 'our$1') : w),
-  // center -> centre, fiber -> fibre (a short list, so "better" stays "better")
-  (w) => w.replace(/^(cen|me|thea|li)ter(s|ed)?$/, '$1tre$2').replace(/^(fi)ber(s)?$/, '$1bre$2'),
-  // license -> licence, defense -> defence
-  (w) => w.replace(/^(licen|defen|offen|preten)se(s|d)?$/, '$1ce$2'),
-  // traveled -> travelled (a short list of common verbs that double the l)
-  (w) => w.replace(/^(travel|cancel|label|model|level|signal|fuel|counsel)(ed|ing|er|ers)$/, '$1l$2'),
-  // gray -> grey
-  (w) => w.replace(/^gray/, 'grey'),
-];
-
-// All accepted spellings of ONE word (the word itself + British versions).
-function wordVariants(word) {
-  const variants = new Set([word]);
-  for (const rule of BRITISH_RULES) {
-    for (const v of [...variants]) variants.add(rule(v));
-  }
-  return [...variants];
-}
-
-// All accepted spellings of a phrase: every word can be American or British.
-function phraseVariants(phrase) {
-  let results = [''];
-  for (const word of phrase.split(' ')) {
-    const next = [];
-    for (const start of results) {
-      for (const v of wordVariants(word)) next.push(start ? `${start} ${v}` : v);
-    }
-    results = next;
-  }
-  return results;
-}
-
-// Set of normalized spellings accepted for an answer. "a/b" means a or b.
-export function acceptedSpellings(answer) {
-  const accepted = new Set();
-  for (const alternative of String(answer).split('/')) {
-    const clean = normalize(alternative);
-    if (clean) phraseVariants(clean).forEach((v) => accepted.add(v));
-  }
-  return accepted;
-}
-
-export function isCorrectAnswer(input, answer) {
-  return acceptedSpellings(answer).has(normalize(input));
 }
 
 // For choice questions: did the learner tap the right option text?
@@ -152,9 +92,15 @@ function sameMeaning(a, b) {
   return normalize(a) === normalize(b);
 }
 
-// A synonym with the identical meaning would be a second right answer, so it cannot be a distractor.
+// "yani, bu yüzden (resmî)" -> ['yani', 'bu yüzden']
+function meaningParts(meaning) {
+  return meaning.replace(/\([^)]*\)/g, '').split(/[,;/]/).map(normalize).filter(Boolean);
+}
+
+// Words that share a meaning (thus / therefore) would both be right, so one can't be a wrong option.
 function withoutSynonyms(word, allWords) {
-  return allWords.filter((w) => !sameMeaning(w.meaning, word.meaning));
+  const mine = new Set(meaningParts(word.meaning));
+  return allWords.filter((w) => !meaningParts(w.meaning).some((part) => mine.has(part)));
 }
 
 // Number of equal letters at the end of two strings (max 2).
@@ -232,7 +178,7 @@ function buildTypeC(word, sentenceIndex, allWords) {
   q.input = 'choice';
   const correct = { text: word.meaning, gloss: word.word };
   const makeOption = (w) => ({ text: w.meaning, gloss: w.word });
-  q.options = buildOptions(word, allWords, correct, makeOption);
+  q.options = buildOptions(word, withoutSynonyms(word, allWords), correct, makeOption);
   return q;
 }
 
@@ -275,6 +221,7 @@ export function buildQuestion(type, word, sentenceIndex, allWords) {
 export function buildMatchQuestion(words) {
   const q = baseQuestion('G', null, null);
   q.input = 'match';
+  q.prompt = 'Kelimeleri anlamlarıyla eşleştir';
   q.pairs = words.map((w) => ({ id: w.id, en: w.word, tr: w.meaning }));
   return q;
 }
@@ -297,14 +244,15 @@ export function createLesson(words, practice) {
     asked: 0,
     slots: LESSON_SIZE,
     total: kept.length + (hasMatch ? 1 : 0),
-    correctFirstTry: 0,
+    firstTry: { right: 0, wrong: 0, unknown: 0 }, // how each question ended the first time it was asked
     answered: 0,
     combo: 0,
     practice: !!practice,
     hasMatch,
     matchDone: false,
+    noAudio: false,
     firstFive: [],
-    missed: [], // words answered wrong at least once, in the order they were missed
+    missed: [], // { word, outcome } of each word not answered right the first time
   };
 }
 
@@ -346,7 +294,7 @@ export function nextQuestion(lesson, allWords, ctx) {
   if (!item) return null;
   const word = item.word;
   const used = usedFor(lesson, word.id);
-  const type = chooseType(word, ctx.getBox(word.id), ctx, used.types);
+  const type = chooseType(word, ctx.getBox(word.id), { tts: ctx.tts && !lesson.noAudio }, used.types);
   const sentenceIndex = chooseSentence(word, used.sentences);
   used.types.push(type);
   used.sentences.push(sentenceIndex);
@@ -355,25 +303,41 @@ export function nextQuestion(lesson, allWords, ctx) {
   return buildQuestion(type, word, sentenceIndex, allWords);
 }
 
-// Call after every answer. A wrong answer sends the word to the end of the queue
+// "Şu an dinleyemiyorum": the same sentence as a typing question, and no more listening in this lesson.
+export function replaceListening(lesson, question) {
+  lesson.noAudio = true;
+  usedFor(lesson, question.word.id).types.push('B');
+  return buildTypeB(question.word, question.sentenceIndex);
+}
+
+// Call after every answer. A wrong or unknown word goes to the end of the queue
 // (at most MAX_RETRIES times). Returns { requeued }.
-export function recordAnswer(lesson, question, correct) {
+export function recordAnswer(lesson, question, outcome) {
   lesson.answered++;
-  lesson.combo = correct ? lesson.combo + 1 : 0;
+  // "Bilmiyorum" leaves the combo as it is: saying so should not cost more than a lucky guess.
+  if (outcome === RIGHT) lesson.combo++;
+  else if (outcome === WRONG) lesson.combo = 0;
+
   if (question.type === 'G') {
     lesson.matchDone = true;
-    if (correct) lesson.correctFirstTry++;
+    lesson.firstTry[outcome]++;
     return { requeued: false };
   }
-  const timesAsked = usedFor(lesson, question.word.id).types.length;
-  if (correct) {
-    if (timesAsked === 1) lesson.correctFirstTry++;
-    return { requeued: false };
+  const timesAsked = usedFor(lesson, question.word.id).sentences.length;
+  if (timesAsked === 1) {
+    lesson.firstTry[outcome]++;
+    if (outcome !== RIGHT) lesson.missed.push({ word: question.word, outcome });
   }
-  if (!lesson.missed.includes(question.word)) lesson.missed.push(question.word);
-  if (timesAsked - 1 >= MAX_RETRIES) return { requeued: false };
+  if (outcome === RIGHT || timesAsked > MAX_RETRIES) return { requeued: false };
   lesson.queue.push({ word: question.word, retry: timesAsked });
   return { requeued: true };
+}
+
+// Share of right answers among the questions the learner tried to answer, 0..100.
+// null when every question was "Bilmiyorum": there is nothing to measure.
+export function triedAccuracy({ right, wrong }) {
+  const tried = right + wrong;
+  return tried === 0 ? null : Math.round((right / tried) * 100);
 }
 
 // 0..1 for the progress bar.

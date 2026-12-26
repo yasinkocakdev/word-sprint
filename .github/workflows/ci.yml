@@ -11,10 +11,16 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+      - run: npm ci
       - run: npm test
+      - run: npm run test:e2e # uses the Chrome that is already on the runner
+      - run: npx playwright-core install --with-deps webkit
+      - run: npm run test:e2e # the engine of Safari and every iPhone browser
+        env:
+          BROWSER: webkit
