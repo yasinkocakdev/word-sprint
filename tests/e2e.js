@@ -198,7 +198,10 @@ await test('back button leaves the lesson, not the app, and keeps the answers', 
   await page.goBack();
   assert.equal(await page.isVisible('#home'), true);
   assert.match(await text(page, '#note'), /Bugün 1\/30/);
-  for (let i = 0; i < 5; i++) { // leaving and starting again quickly must work every time
+  await start(page); // and it works a second time
+  await page.goBack();
+  assert.equal(await page.isVisible('#home'), true);
+  for (let i = 0; i < 20; i++) { // leaving and starting again quickly must work every time
     await start(page);
     await page.click('#quit');
     await page.waitForSelector('#home:not([hidden])');

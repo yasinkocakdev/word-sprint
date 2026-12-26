@@ -12,15 +12,11 @@ function goHome() {
   showScreen('home');
 }
 
-// A lesson gets its own history entry, so the phone's back button goes home instead of leaving the app.
+// One extra history entry, so the phone's back button goes home from a lesson instead of leaving the app.
+// "×" does not use history.back(): it answers late in Safari and could close the next lesson.
 function openLesson(start) {
-  if (!history.state?.lesson) history.pushState({ lesson: true }, '');
+  if (!history.state?.inApp) history.pushState({ inApp: true }, '');
   start();
-}
-
-function leaveLesson() {
-  if (history.state?.lesson) history.back(); // "popstate" then calls goHome
-  else goHome();
 }
 
 async function loadWords() {
@@ -49,14 +45,10 @@ function init() {
   $('#start').addEventListener('click', () => openLesson(startLesson));
   $('#startHard').addEventListener('click', () => openLesson(startHardLesson));
   $('#again').addEventListener('click', () => openLesson(startLesson));
-  $('#home2').addEventListener('click', leaveLesson);
-  $('#quit').addEventListener('click', leaveLesson);
+  $('#home2').addEventListener('click', goHome);
+  $('#quit').addEventListener('click', goHome);
   $('#retry').addEventListener('click', loadWords);
-  window.addEventListener('popstate', () => {
-    // Safari can report the last "back" after a new lesson has already started: stay in that lesson.
-    if (!history.state?.lesson) goHome();
-  });
-  if (history.state) history.replaceState(null, ''); // page reloaded during a lesson
+  window.addEventListener('popstate', goHome);
   followOtherTabs(() => {
     applyTheme();
     if (!$('#home').hidden && session.words.length > 0) renderHome();

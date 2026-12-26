@@ -21,6 +21,6 @@ jobs:
       - run: npm test
       - run: npm run test:e2e # uses the Chrome that is already on the runner
       - run: npx playwright-core install --with-deps webkit
-      - run: npm run test:e2e # the engine of Safari and every iPhone browser
+      - run: for i in 1 2 3 4 5; do npm run test:e2e || exit 1; done # the engine of Safari and every iPhone browser
         env:
           BROWSER: webkit
