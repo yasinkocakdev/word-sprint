@@ -537,7 +537,25 @@ function finishLesson() {
   $('#dStreak').textContent = currentStreak(state.stats, todayStr());
   $('#dTitle').textContent = accuracy >= 90 ? 'Mükemmel ders!' : accuracy >= 60 ? 'Güzel gidiyor!' : 'Tekrar zamanı, devam!';
   $('#dNote').textContent = doneNote();
+  renderMissed();
   showScreen('done');
+}
+
+// Words missed in this lesson, so the learner knows what to look at again.
+function renderMissed() {
+  $('#missedBox').hidden = lesson.missed.length === 0;
+  $('#missed').innerHTML = lesson.missed.map((w) => `<li><b>${esc(w.word)}</b>: ${esc(w.meaning)}</li>`).join('');
+  $('#copyMsg').textContent = '';
+}
+
+async function copyMissed() {
+  const text = lesson.missed.map((w) => `${w.word}: ${w.meaning}`).join('\n');
+  try {
+    await navigator.clipboard.writeText(text);
+    $('#copyMsg').textContent = 'Kopyalandı.';
+  } catch (error) {
+    $('#copyMsg').textContent = 'Kopyalanamadı. Listeyi seçip elle kopyalayabilirsin.';
+  }
 }
 
 function doneNote() {
@@ -574,6 +592,7 @@ function bindEvents() {
   $('#start').addEventListener('click', startLesson);
   $('#again').addEventListener('click', startLesson);
   $('#home2').addEventListener('click', goHome);
+  $('#copyMissed').addEventListener('click', copyMissed);
   $('#quit').addEventListener('click', goHome);
   $('#opts').addEventListener('click', (e) => {
     const button = e.target.closest('.opt');

@@ -304,6 +304,7 @@ export function createLesson(words, practice) {
     hasMatch,
     matchDone: false,
     firstFive: [],
+    missed: [], // words answered wrong at least once, in the order they were missed
   };
 }
 
@@ -369,6 +370,7 @@ export function recordAnswer(lesson, question, correct) {
     if (timesAsked === 1) lesson.correctFirstTry++;
     return { requeued: false };
   }
+  if (!lesson.missed.includes(question.word)) lesson.missed.push(question.word);
   if (timesAsked - 1 >= MAX_RETRIES) return { requeued: false };
   lesson.queue.push({ word: question.word, retry: timesAsked });
   return { requeued: true };

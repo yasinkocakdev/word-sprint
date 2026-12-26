@@ -123,6 +123,11 @@ ul.use li{margin:3px 0}
 .trophy{font-size:64px;line-height:1;font-weight:900;color:var(--acc)}
 .doneTitle{margin-top:12px}
 .foot{color:var(--mut);font-size:14px}
+.missed{background:var(--card);border-radius:16px;padding:16px 18px;margin-top:20px;text-align:left}
+.missed h3{font-size:17px;font-weight:900;margin:0 0 6px}
+.missed .btn{margin-top:12px;background:var(--bg)}
+.missed .legend{margin:12px 0 0}
+.missed .legend:empty{display:none}
 .notfound{padding-block:10vh}
 .notfound .hint{margin-bottom:20px}
 

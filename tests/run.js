@@ -566,5 +566,17 @@ test('loadState/saveState do not crash without localStorage (Node)', () => {
   assert.equal(storage.saveState(storage.DEFAULT_STATE), false);
 });
 
+test('a lesson remembers each missed word once, and correct words never', () => {
+  const lesson = quiz.createLesson(WORDS.slice(0, 2), false);
+  const ctx = { tts: false, getBox: () => 0 };
+  const missedWord = WORDS[0];
+  let question = quiz.nextQuestion(lesson, WORDS, ctx);
+  while (question) {
+    quiz.recordAnswer(lesson, question, question.word !== missedWord);
+    question = quiz.nextQuestion(lesson, WORDS, ctx);
+  }
+  assert.deepEqual(lesson.missed.map((w) => w.id), [missedWord.id]);
+});
+
 console.log(`\n${passed} passed, ${failed} failed`);
 process.exit(failed > 0 ? 1 : 0);
