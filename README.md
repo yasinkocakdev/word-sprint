@@ -1,12 +1,16 @@
+<img src="docs/cover.png" alt="Word Sprint: letter tiles racing on a running track. I don't know is a perfectly good answer" width="100%">
+
 # Word Sprint (Kelime Koşusu)
 
-## What it is
+[![CI](https://github.com/yasinkocakdev/word-sprint/actions/workflows/ci.yml/badge.svg)](https://github.com/yasinkocakdev/word-sprint/actions/workflows/ci.yml)
 
-A Duolingo-style vocabulary trainer with a Turkish interface for learning English words from A1 to B2. I wanted to study my own word list in short daily lessons instead of with flat flashcards: every word comes with example sentences, and after each answer the app explains what the sentence means, how the word is used and, for verbs, its three forms. Spaced repetition brings back the words you keep getting wrong and spaces out the ones you already know.
+English vocabulary in short daily lessons, for Turkish speakers. A1 to B2, 634 words, spaced repetition, works offline.
 
-**Live app:** https://word-sprint.yasinkocakdev.workers.dev
+**Try it:** https://word-sprint.yasinkocakdev.workers.dev
 
 ![Home screen, the "I do not know" panel and the lesson summary on a phone](docs/screenshot.png)
+
+I wanted to study my own word list in short lessons instead of with flat flashcards. Every word comes with example sentences, and after each answer the app explains what the sentence means, how the word is used and, for verbs, its three forms. Words you keep getting wrong come back; the ones you know wait longer.
 
 ## Features
 
