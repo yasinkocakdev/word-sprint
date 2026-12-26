@@ -1,7 +1,7 @@
 // Kelime Koşusu: screens (home, lesson, feedback, done) and the lesson flow.
 // Question logic lives in quiz.js, box/date math in srs.js, saving in storage.js.
-import { todayStr, review, isDue, isLearned, newWordsLeft, countNewWord, updateStreak, currentStreak, xpForAnswer, pickLessonWords } from './srs.js';
-import { createLesson, nextQuestion, recordAnswer, lessonProgress, isChoiceCorrect, isCorrectAnswer, shuffle } from './quiz.js';
+import { todayStr, review, isDue, isLearned, isHard, hardWords, newWordsLeft, newWordsToday, countNewWord, updateStreak, currentStreak, xpForAnswer, pickLessonWords, LESSON_SIZE } from './srs.js';
+import { createLesson, nextQuestion, recordAnswer, lessonProgress, isChoiceCorrect, isCorrectAnswer, isMatchPair, shuffle } from './quiz.js';
 import { loadState, saveState, exportState, importFile } from './storage.js';
 
 const $ = (selector) => document.querySelector(selector);
@@ -23,7 +23,7 @@ let selected = null;     // index of the picked option (choice questions)
 let matchState = null;   // progress of the current match question
 let lessonXp = 0;        // XP earned in this lesson
 let lessonWordCount = 0; // number of words in this lesson
-let filterMode = 'all';  // word list filter: all | new | learning | learned
+let filterMode = 'all';  // word list filter: all | new | learning | learned | hard
 let searchText = '';
 const LIST_PAGE = 50;    // how many words the home list shows at a time
 let listLimit = LIST_PAGE; // grows by LIST_PAGE with "Daha fazla göster"
@@ -96,8 +96,12 @@ function renderStats() {
   start.disabled = words.length === 0;
   start.textContent = words.length === 0 ? 'Yükleniyor…' : total > 0 ? 'Derse başla' : 'Serbest tekrar yap';
   if (words.length > 0) {
-    $('#note').textContent = total > 0 ? '' : 'Bugün bekleyen kelime yok. İstersen serbest tekrar yapabilirsin.';
+    const fresh = `Bugün ${newWordsToday(state.stats, todayStr())}/${state.settings.dailyLimit} yeni kelime.`;
+    $('#note').textContent = total > 0 ? fresh : fresh + ' Bekleyen kelime yok, istersen serbest tekrar yapabilirsin.';
   }
+  const hardCount = hardWords(words, state.progress).length;
+  $('#startHard').hidden = hardCount === 0;
+  $('#startHard').textContent = `Zor kelimeleri çalış (${hardCount})`;
 }
 
 // Status of a word for the list filter: new (no card), learning (box 0-2), learned (box 3+).
@@ -112,6 +116,12 @@ function matchesSearch(word, text) {
   return word.word.toLowerCase().includes(text) || word.meaning.toLocaleLowerCase('tr').includes(text);
 }
 
+function matchesFilter(word) {
+  if (filterMode === 'all') return true;
+  if (filterMode === 'hard') return isHard(state.progress[word.id]);
+  return wordStatus(word) === filterMode;
+}
+
 function wordChip(word) {
   const box = state.progress[word.id] ? state.progress[word.id].box : 0;
   const bars = [1, 2, 3, 4, 5].map((i) => `<i class="${i <= box ? 'on' : ''}"></i>`).join('');
@@ -120,7 +130,7 @@ function wordChip(word) {
 
 function renderWordList() {
   const text = searchText.trim().toLocaleLowerCase('tr');
-  const shown = words.filter((w) => (filterMode === 'all' || wordStatus(w) === filterMode) && matchesSearch(w, text));
+  const shown = words.filter((w) => matchesFilter(w) && matchesSearch(w, text));
   $('#wordCount').textContent = shown.length + ' kelime';
   $('#words').innerHTML = shown.slice(0, listLimit).map(wordChip).join('');
   renderMoreButton(shown.length - listLimit);
@@ -192,7 +202,16 @@ function startLesson() {
   const today = todayStr();
   const left = newWordsLeft(state.stats, today, state.settings.dailyLimit);
   const pick = pickLessonWords(words, state.progress, today, left);
-  lesson = createLesson(pick.words, pick.practice);
+  openLesson(pick.words, pick.practice);
+}
+
+// Extra round with the words missed most. It is practice: boxes and dates stay as they are.
+function startHardLesson() {
+  openLesson(hardWords(words, state.progress).slice(0, LESSON_SIZE), true);
+}
+
+function openLesson(lessonWords, practice) {
+  lesson = createLesson(lessonWords, practice);
   lessonXp = 0;
   lessonWordCount = lesson.queue.length; // createLesson may keep 9 words when there is a match round
   showScreen('lesson');
@@ -260,6 +279,7 @@ function showQuestion(q) {
   else if (q.input === 'text') renderTextInput(q);
   else renderMatch(q);
   updateTopBar();
+  window.scrollTo(0, 0);
 }
 
 function renderOptions(q) {
@@ -289,7 +309,10 @@ function renderMatch(q) {
 function selectOption(index) {
   if (answered || !question || question.input !== 'choice') return;
   selected = index;
-  document.querySelectorAll('#opts .opt').forEach((b, i) => b.classList.toggle('sel', i === index));
+  const options = document.querySelectorAll('#opts .opt');
+  options.forEach((b, i) => b.classList.toggle('sel', i === index));
+  // Focus follows the pick, so Enter never re-selects an option that was focused earlier.
+  if (options[index]) options[index].focus();
   $('#check').disabled = false;
 }
 
@@ -358,7 +381,8 @@ function onMatchClick(event) {
     return;
   }
   matchState.picked = null;
-  if (first.id === pick.id) markMatched(first.button, button);
+  const [en, tr] = first.side === 'en' ? [first, pick] : [pick, first];
+  if (isMatchPair(question.pairs, en.id, tr.id)) markMatched(first.button, button);
   else flashWrong(first.button, button);
 }
 
@@ -405,7 +429,17 @@ function openFeedback(correct) {
   fb.className = correct ? 'ok' : 'bad';
   $('#next').className = 'btn ' + (correct ? 'ok' : 'bad');
   updateTopBar();
-  setTimeout(() => $('#next').focus(), 30);
+  // Focus without the browser's own scroll, which would jump past the explanation on a phone.
+  setTimeout(() => {
+    $('#next').focus({ preventScroll: true });
+    revealFeedback();
+  }, 30);
+}
+
+// On a small screen, bring the verdict into view; on a big one there is nothing to scroll.
+function revealFeedback() {
+  const fb = $('#fb');
+  if (fb.getBoundingClientRect().bottom > window.innerHeight) fb.scrollIntoView({ block: 'start' });
 }
 
 function showFeedback(correct, input, requeued) {
@@ -522,7 +556,25 @@ function finishLesson() {
   $('#dStreak').textContent = currentStreak(state.stats, todayStr());
   $('#dTitle').textContent = accuracy >= 90 ? 'Mükemmel ders!' : accuracy >= 60 ? 'Güzel gidiyor!' : 'Tekrar zamanı, devam!';
   $('#dNote').textContent = doneNote();
+  renderMissed();
   showScreen('done');
+}
+
+// Words missed in this lesson, so the learner knows what to look at again.
+function renderMissed() {
+  $('#missedBox').hidden = lesson.missed.length === 0;
+  $('#missed').innerHTML = lesson.missed.map((w) => `<li><b>${esc(w.word)}</b>: ${esc(w.meaning)}</li>`).join('');
+  $('#copyMsg').textContent = '';
+}
+
+async function copyMissed() {
+  const text = lesson.missed.map((w) => `${w.word}: ${w.meaning}`).join('\n');
+  try {
+    await navigator.clipboard.writeText(text);
+    $('#copyMsg').textContent = 'Kopyalandı.';
+  } catch (error) {
+    $('#copyMsg').textContent = 'Kopyalanamadı. Listeyi seçip elle kopyalayabilirsin.';
+  }
 }
 
 function doneNote() {
@@ -534,6 +586,9 @@ function doneNote() {
 function onKeyDown(event) {
   if ($('#lesson').hidden) return;
   if (event.key === 'Enter') {
+    // A focused button keeps its own Enter (quit, listen, match tiles, options not picked yet).
+    const button = event.target.closest('button');
+    if (button && !button.disabled && !button.closest('[hidden]') && !button.matches('#opts .opt.sel')) return;
     event.preventDefault(); // stops a focused button from also firing its click
     if (awaitingNext) onNext();
     else checkCurrent();
@@ -545,11 +600,19 @@ function onKeyDown(event) {
   }
 }
 
+// After a mouse click on a listen button, Enter should go on with the lesson, not replay the sound.
+// Keyboard "clicks" have detail 0 and keep their focus.
+function returnFocusAfterMouse(event, selector) {
+  if (event.detail > 0) $(selector).focus();
+}
+
 // ---------- Setup ----------
 function bindEvents() {
   $('#start').addEventListener('click', startLesson);
+  $('#startHard').addEventListener('click', startHardLesson);
   $('#again').addEventListener('click', startLesson);
   $('#home2').addEventListener('click', goHome);
+  $('#copyMissed').addEventListener('click', copyMissed);
   $('#quit').addEventListener('click', goHome);
   $('#opts').addEventListener('click', (e) => {
     const button = e.target.closest('.opt');
@@ -561,9 +624,9 @@ function bindEvents() {
   $('#check').addEventListener('click', checkCurrent);
   $('#skip').addEventListener('click', giveUp);
   $('#next').addEventListener('click', onNext);
-  $('#say').addEventListener('click', speakSentence);
-  $('#listen').addEventListener('click', () => speak(question.speak));
-  $('#slow').addEventListener('click', () => speak(question.speak, 0.7));
+  $('#say').addEventListener('click', (e) => { speakSentence(); returnFocusAfterMouse(e, '#next'); });
+  $('#listen').addEventListener('click', (e) => { speak(question.speak); returnFocusAfterMouse(e, '#typed'); });
+  $('#slow').addEventListener('click', (e) => { speak(question.speak, 0.7); returnFocusAfterMouse(e, '#typed'); });
   $('#search').addEventListener('input', (e) => { searchText = e.target.value; resetListLimit(); renderWordList(); });
   $('#filters').addEventListener('click', (e) => {
     const button = e.target.closest('.pill');

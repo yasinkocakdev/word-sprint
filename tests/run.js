@@ -369,6 +369,35 @@ test('buildQuestion F: verb form prompt (own verb and related verb)', () => {
   if (alt.prompt.includes('3.')) assert.equal(quiz.isCorrectAnswer('gotten', alt.answer), true);
 });
 
+test('buildQuestion D: no distractor with the same meaning as the answer', () => {
+  const twin = makeWord(13, 'desk', 'isim', 'masa', ['desk', 'desk', 'desk']);
+  const words = [...WORDS, twin];
+  for (let i = 0; i < 50; i++) {
+    const q = quiz.buildQuestion('D', WORDS[3], 0, words);
+    assert.ok(!q.options.some((o) => o.text === 'desk'), '"desk" is also a right answer for "masa"');
+  }
+});
+
+test('buildQuestion A: no distractor with the same meaning as the answer', () => {
+  const twin = makeWord(13, 'desk', 'isim', 'masa', ['desk', 'desk', 'desk']);
+  const words = [...WORDS, twin];
+  for (let i = 0; i < 50; i++) {
+    const q = quiz.buildQuestion('A', WORDS[3], 0, words);
+    assert.ok(!q.options.some((o) => o.text === 'desk'), '"desk" means the same as "table"');
+  }
+});
+
+test('isMatchPair: words with the same meaning can swap places', () => {
+  const pairs = [
+    { id: 'nearly', en: 'nearly', tr: 'neredeyse' },
+    { id: 'almost', en: 'almost', tr: 'neredeyse' },
+    { id: 'door', en: 'door', tr: 'kapı' },
+  ];
+  assert.equal(quiz.isMatchPair(pairs, 'nearly', 'nearly'), true);
+  assert.equal(quiz.isMatchPair(pairs, 'nearly', 'almost'), true);
+  assert.equal(quiz.isMatchPair(pairs, 'nearly', 'door'), false);
+});
+
 test('buildMatchQuestion G: 5 pairs', () => {
   const q = quiz.buildMatchQuestion(WORDS.slice(0, 5));
   assert.equal(q.type, 'G');
@@ -535,6 +564,30 @@ test('parseImported throws on invalid input', () => {
 test('loadState/saveState do not crash without localStorage (Node)', () => {
   assert.deepEqual(storage.loadState(), storage.DEFAULT_STATE);
   assert.equal(storage.saveState(storage.DEFAULT_STATE), false);
+});
+
+test('a lesson remembers each missed word once, and correct words never', () => {
+  const lesson = quiz.createLesson(WORDS.slice(0, 2), false);
+  const ctx = { tts: false, getBox: () => 0 };
+  const missedWord = WORDS[0];
+  let question = quiz.nextQuestion(lesson, WORDS, ctx);
+  while (question) {
+    quiz.recordAnswer(lesson, question, question.word !== missedWord);
+    question = quiz.nextQuestion(lesson, WORDS, ctx);
+  }
+  assert.deepEqual(lesson.missed.map((w) => w.id), [missedWord.id]);
+});
+
+test('hardWords: missed and not learned yet, most missed first', () => {
+  const [a, b, c, d] = WORDS;
+  const card = (box, wrong) => ({ box, due: '2026-05-10', right: 1, wrong });
+  const progress = { [a.id]: card(1, 1), [b.id]: card(0, 4), [c.id]: card(3, 5), [d.id]: card(1, 0) };
+  assert.deepEqual(srs.hardWords(WORDS, progress).map((w) => w.id), [b.id, a.id]);
+});
+
+test('newWordsToday is 0 on a new day', () => {
+  assert.equal(srs.newWordsToday({ newDay: '2026-05-10', newCount: 7 }, '2026-05-10'), 7);
+  assert.equal(srs.newWordsToday({ newDay: '2026-05-10', newCount: 7 }, '2026-05-11'), 0);
 });
 
 console.log(`\n${passed} passed, ${failed} failed`);

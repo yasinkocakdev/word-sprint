@@ -9628,7 +9628,7 @@
       {
         "en": "She put the groceries on the kitchen ___.",
         "answer": "counter",
-        "tr": "Market alışverişini mutfak tezgâhına koydu."
+        "tr": "Aldığı market ürünlerini mutfak tezgâhına koydu."
       },
       {
         "en": "Please pay at the ___ near the door.",
@@ -9663,8 +9663,7 @@
         "word": "—",
         "tr": "Çoğul: counters"
       }
-    ],
-    "check": true
+    ]
   },
   {
     "id": "endless",
@@ -14484,12 +14483,12 @@
     "order": 293,
     "word": "lots of invaluable",
     "pos": "kalıp",
-    "meaning": "çok sayıda paha biçilmez (değerli)",
+    "meaning": "çok sayıda çok değerli (son derece yararlı)",
     "sentences": [
       {
-        "en": "The museum keeps ___ paintings in its basement.",
+        "en": "Our coach gave us ___ tips before the match.",
         "answer": "lots of invaluable",
-        "tr": "Müze bodrumunda çok sayıda paha biçilmez tablo saklıyor."
+        "tr": "Antrenörümüz maçtan önce bize son derece yararlı pek çok ipucu verdi."
       },
       {
         "en": "My grandfather gave me ___ advice before the exam.",
@@ -14497,16 +14496,16 @@
         "tr": "Dedem sınavdan önce bana çok değerli tavsiyeler verdi."
       },
       {
-        "en": "The old library has ___ books from the 1700s.",
+        "en": "This website has ___ information for new students.",
         "answer": "lots of invaluable",
-        "tr": "Eski kütüphanede 1700'lerden kalma çok sayıda paha biçilmez kitap var."
+        "tr": "Bu internet sitesinde yeni öğrenciler için son derece yararlı pek çok bilgi var."
       }
     ],
     "usage": [
       {
         "pattern": "lots of invaluable + noun",
-        "en": "The trip gave us lots of invaluable memories.",
-        "tr": "Gezi bize çok değerli anılar kazandırdı."
+        "en": "The project taught us lots of invaluable lessons.",
+        "tr": "Proje bize çok değerli pek çok ders verdi."
       },
       {
         "pattern": "invaluable experience",
@@ -14518,14 +14517,13 @@
     "family": [
       {
         "word": "invaluable",
-        "tr": "paha biçilmez"
+        "tr": "çok değerli, son derece yararlı"
       },
       {
         "word": "valuable",
         "tr": "değerli"
       }
-    ],
-    "check": true
+    ]
   },
   {
     "id": "received-countless",
@@ -14537,7 +14535,7 @@
       {
         "en": "After the video went viral, she ___ messages.",
         "answer": "received countless",
-        "tr": "Video viral olduktan sonra sayısız mesaj aldı."
+        "tr": "Video çok yayıldıktan sonra sayısız mesaj aldı."
       },
       {
         "en": "The school ___ thank-you letters from students.",
@@ -14547,7 +14545,7 @@
       {
         "en": "On his birthday, he ___ wishes from friends.",
         "answer": "received countless",
-        "tr": "Doğum gününde arkadaşlarından sayısız dilek aldı."
+        "tr": "Doğum gününde arkadaşlarından sayısız iyi dilek mesajı aldı."
       }
     ],
     "usage": [
@@ -14578,8 +14576,7 @@
         "word": "receive",
         "tr": "almak"
       }
-    ],
-    "check": true
+    ]
   },
   {
     "id": "even-when",
@@ -16822,12 +16819,12 @@
       {
         "en": "The restaurant follows a ___ idea and buys from local farms.",
         "answer": "field to table",
-        "tr": "Restoran tarladan sofraya anlayışını izliyor ve yerel çiftliklerden alışveriş yapıyor."
+        "tr": "Restoran tarladan sofraya anlayışını benimsiyor ve yerel çiftliklerden alışveriş yapıyor."
       },
       {
         "en": "Our school cafeteria has a new ___ menu.",
         "answer": "field to table",
-        "tr": "Okul kantinimizin yeni bir tarladan sofraya menüsü var."
+        "tr": "Okul yemekhanemizin yeni bir tarladan sofraya menüsü var."
       },
       {
         "en": "The farmer explained the ___ journey of fresh vegetables.",
@@ -16851,14 +16848,13 @@
     "family": [
       {
         "word": "farm to table",
-        "tr": "çiftlikten sofraya (aynı fikir)"
+        "tr": "çiftlikten sofraya (daha yaygın söyleyiş)"
       },
       {
         "word": "fresh",
         "tr": "taze"
       }
-    ],
-    "check": true
+    ]
   },
   {
     "id": "tuition",
@@ -20353,7 +20349,7 @@
     "order": 410,
     "word": "back in",
     "pos": "kalıp",
-    "meaning": "(geçmişte) ...de/...da; eskiden; ...e geri dönünce",
+    "meaning": "(geçmişte) -de/-da; o zamanlar; (bir yere) dönünce",
     "sentences": [
       {
         "en": "___ 2015, I was only nine years old.",
@@ -20398,8 +20394,7 @@
         "word": "in the past",
         "tr": "geçmişte"
       }
-    ],
-    "check": true
+    ]
   },
   {
     "id": "last",
@@ -20474,7 +20469,7 @@
       {
         "en": "I remember ___ when we got lost in the forest.",
         "answer": "that time",
-        "tr": "Ormanda kaybolduğumuz o seferi hatırlıyorum."
+        "tr": "Ormanda kaybolduğumuz o zamanı hatırlıyorum."
       },
       {
         "en": "I was only eleven at ___, so I don't remember much.",
@@ -20491,7 +20486,7 @@
       {
         "pattern": "that time when",
         "en": "Do you remember that time when we saw a bear?",
-        "tr": "Bir ayı gördüğümüz o seferi hatırlıyor musun?"
+        "tr": "Bir ayı gördüğümüz o zamanı hatırlıyor musun?"
       }
     ],
     "verb": null,
@@ -20504,8 +20499,7 @@
         "word": "this time",
         "tr": "bu sefer"
       }
-    ],
-    "check": true
+    ]
   },
   {
     "id": "previous-years",
@@ -31500,7 +31494,7 @@
       {
         "en": "Being ___ with no windows made me nervous.",
         "answer": "inside a place",
-        "tr": "Penceresiz bir yerin içinde olmak beni gerdi."
+        "tr": "Penceresiz bir yerin içinde olmak beni tedirgin etti."
       }
     ],
     "usage": [

@@ -1,0 +1,14 @@
+{
+  "name": "Kelime Koşusu",
+  "short_name": "Kelime Koşusu",
+  "description": "Türkçe arayüzlü İngilizce kelime çalışma uygulaması.",
+  "lang": "tr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2c63e8",
+  "theme_color": "#2c63e8",
+  "icons": [
+    { "src": "/images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

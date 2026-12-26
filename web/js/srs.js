@@ -41,6 +41,23 @@ export function isLearned(card) {
   return !!card && card.box >= 3;
 }
 
+// Missed at least once and not learned yet.
+export function isHard(card) {
+  return !!card && card.wrong > 0 && !isLearned(card);
+}
+
+// Hard words, most missed first.
+export function hardWords(words, progress) {
+  return words
+    .filter((w) => isHard(progress[w.id]))
+    .sort((a, b) => progress[b.id].wrong - progress[a.id].wrong || a.order - b.order);
+}
+
+// New words started today.
+export function newWordsToday(stats, today) {
+  return stats.newDay === today ? stats.newCount : 0;
+}
+
 // How many NEW words may still be started today.
 export function newWordsLeft(stats, today, dailyLimit) {
   if (stats.newDay === today) return Math.max(0, dailyLimit - stats.newCount);
