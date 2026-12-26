@@ -13,7 +13,7 @@ function goHome() {
 }
 
 // One extra history entry, so the phone's back button goes home from a lesson instead of leaving the app.
-// "×" does not use history.back(): it answers late in Safari and could close the next lesson.
+// "×" does not call history.back(), which answers later and could close a lesson started in between.
 function openLesson(start) {
   if (!history.state?.inApp) history.pushState({ inApp: true }, '');
   start();

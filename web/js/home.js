@@ -3,7 +3,7 @@ import { todayStr, isDue, isLearned, isHard, hardWords, newWordsLeft, newWordsTo
 import { exportState, importFile } from './storage.js';
 import { session, save } from './session.js';
 import { searchKey } from './answers.js';
-import { $, esc } from './dom.js';
+import { $, esc, setText } from './dom.js';
 
 const LIST_PAGE = 50; // how many words the list shows at a time
 
@@ -45,11 +45,11 @@ function renderStats() {
   $('#sDue').textContent = pending;
   $('#sLearn').textContent = words.filter((w) => isLearned(state.progress[w.id])).length + '/' + words.length;
   $('#start').disabled = false;
-  $('#start').textContent = pending > 0 ? 'Derse başla' : 'Serbest tekrar yap';
+  setText('#start', pending > 0 ? 'Derse başla' : 'Serbest tekrar yap');
   $('#note').textContent = todayNote(pending);
   const hardCount = hardWords(words, state.progress).length;
   $('#startHard').hidden = hardCount === 0;
-  $('#startHard').textContent = `Zor kelimeleri çalış (${hardCount})`;
+  setText('#startHard', `Zor kelimeleri çalış (${hardCount})`);
   renderTotals();
 }
 

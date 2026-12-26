@@ -208,6 +208,14 @@ await test('back button leaves the lesson, not the app, and keeps the answers', 
   }
 });
 
+await test('the first tap on "Derse başla" counts right after changing a setting', async (page) => {
+  await page.waitForSelector('#start:enabled');
+  await page.fill('#limit', '5'); // saved when the field loses focus, which is during the tap below
+  await page.click('#start');
+  assert.equal(await page.isVisible('#lesson'), true);
+  assert.equal((await savedState(page)).settings.dailyLimit, 5);
+});
+
 await test('reload in the middle of a lesson loses nothing', async (page) => {
   await start(page);
   await answerRight(page);
@@ -219,7 +227,6 @@ await test('reload in the middle of a lesson loses nothing', async (page) => {
 const boxFour = Object.fromEntries(WORDS.filter((w) => !w.verb).slice(0, 3).map((w) => [w.id, { box: 4, due: '2026-01-01', right: 4, wrong: 0 }]));
 
 await test('listening can be swapped for typing without a penalty', async (page) => {
-  await page.locator('#limit').fill('5');
   for (let guard = 0; guard < 30; guard++) {
     await start(page);
     if ((await text(page, '#qTag')) === 'Dinle ve yaz') break;
