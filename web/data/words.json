@@ -31475,56 +31475,8 @@
     ]
   },
   {
-    "id": "inside-a-place",
-    "order": 634,
-    "word": "inside a place",
-    "pos": "kalıp",
-    "meaning": "bir yerin içinde, kapalı bir mekânda",
-    "sentences": [
-      {
-        "en": "It was hard to use my phone ___ with thick walls.",
-        "answer": "inside a place",
-        "tr": "Kalın duvarlı bir yerin içinde telefonumu kullanmak zordu."
-      },
-      {
-        "en": "I felt warm as soon as I stepped ___ with a fireplace.",
-        "answer": "inside a place",
-        "tr": "Şömineli bir yerin içine adım atar atmaz ısındım."
-      },
-      {
-        "en": "Being ___ with no windows made me nervous.",
-        "answer": "inside a place",
-        "tr": "Penceresiz bir yerin içinde olmak beni tedirgin etti."
-      }
-    ],
-    "usage": [
-      {
-        "pattern": "inside a place",
-        "en": "Stay inside a place like a library when it rains.",
-        "tr": "Yağmur yağarken kütüphane gibi kapalı bir yerde kal."
-      },
-      {
-        "pattern": "go inside a place",
-        "en": "We went inside a place to get away from the cold.",
-        "tr": "Soğuktan kaçmak için kapalı bir yere girdik."
-      }
-    ],
-    "verb": null,
-    "family": [
-      {
-        "word": "inside",
-        "tr": "içinde"
-      },
-      {
-        "word": "outside",
-        "tr": "dışında"
-      }
-    ],
-    "check": true
-  },
-  {
     "id": "spell",
-    "order": 635,
+    "order": 634,
     "word": "spell",
     "pos": "fiil",
     "meaning": "hecelemek; (kelimeyi) yazmak",
