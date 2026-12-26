@@ -1,3 +1,5 @@
+<img src="docs/cover.png" alt="Word Sprint: letter tiles racing on a running track. I don't know is a perfectly good answer" width="100%">
+
 # Word Sprint (Kelime Koşusu)
 
 [![CI](https://github.com/yasinkocakdev/word-sprint/actions/workflows/ci.yml/badge.svg)](https://github.com/yasinkocakdev/word-sprint/actions/workflows/ci.yml)
