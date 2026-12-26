@@ -1,11 +1,12 @@
 // Plays the app in a real browser, the way a learner would.
 // Run: npm ci && npm run test:e2e   (needs Google Chrome; set CHROME_PATH if it is somewhere unusual)
+// Safari's engine: npx playwright-core install webkit && BROWSER=webkit npm run test:e2e
 
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { chromium } from 'playwright-core';
+import { chromium, webkit } from 'playwright-core';
 
 const WEB = fileURLToPath(new URL('../web/', import.meta.url));
 const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', woff2: 'font/woff2', webmanifest: 'application/manifest+json' };
@@ -26,7 +27,9 @@ const server = http.createServer(async (request, response) => {
 });
 await new Promise((resolve) => server.listen(0, resolve));
 const URL_ = `http://localhost:${server.address().port}/`;
-const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' });
+const inWebkit = process.env.BROWSER === 'webkit';
+const chromeOptions = process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' };
+const browser = inWebkit ? await webkit.launch() : await chromium.launch(chromeOptions);
 
 let failed = 0;
 
@@ -202,6 +205,7 @@ await test('reload in the middle of a lesson loses nothing', async (page) => {
 const boxFour = Object.fromEntries(WORDS.filter((w) => !w.verb).slice(0, 3).map((w) => [w.id, { box: 4, due: '2026-01-01', right: 4, wrong: 0 }]));
 
 await test('listening can be swapped for typing without a penalty', async (page) => {
+  if (!(await page.evaluate(() => 'speechSynthesis' in window))) return console.log('  (no speech in this browser, skipped)');
   await page.locator('#limit').fill('5');
   for (let guard = 0; guard < 30; guard++) {
     await start(page);
