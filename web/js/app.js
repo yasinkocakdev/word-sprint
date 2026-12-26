@@ -52,7 +52,10 @@ function init() {
   $('#home2').addEventListener('click', leaveLesson);
   $('#quit').addEventListener('click', leaveLesson);
   $('#retry').addEventListener('click', loadWords);
-  window.addEventListener('popstate', goHome);
+  window.addEventListener('popstate', () => {
+    // Safari can report the last "back" after a new lesson has already started: stay in that lesson.
+    if (!history.state?.lesson) goHome();
+  });
   if (history.state) history.replaceState(null, ''); // page reloaded during a lesson
   followOtherTabs(() => {
     applyTheme();

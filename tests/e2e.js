@@ -198,9 +198,11 @@ await test('back button leaves the lesson, not the app, and keeps the answers', 
   await page.goBack();
   assert.equal(await page.isVisible('#home'), true);
   assert.match(await text(page, '#note'), /Bugün 1\/30/);
-  await start(page);
-  await page.click('#quit');
-  await page.waitForSelector('#home:not([hidden])');
+  for (let i = 0; i < 5; i++) { // leaving and starting again quickly must work every time
+    await start(page);
+    await page.click('#quit');
+    await page.waitForSelector('#home:not([hidden])');
+  }
 });
 
 await test('reload in the middle of a lesson loses nothing', async (page) => {
